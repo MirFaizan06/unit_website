@@ -11,10 +11,12 @@ const FIRST = 5;
 
 /** A few names at first. The rest open in a box that scrolls, so the page never gets long. */
 function Names({
+  kind,
   title,
   icon: Icon,
   items,
 }: {
+  kind: 'universities' | 'colleges';
   title: string;
   icon: typeof School;
   items: Listed;
@@ -38,9 +40,14 @@ function Names({
         className={cn('mt-2 divide-y', open && 'max-h-80 overflow-y-auto overscroll-contain pe-2')}
       >
         {(open ? items : items.slice(0, FIRST)).map((item) => (
-          <li key={item.name} className="flex items-center justify-between gap-3 py-2.5">
+          <li key={item.slug} className="flex items-center justify-between gap-3 py-1.5">
             <span className="min-w-0 leading-snug break-words">
-              <bdi>{item.name}</bdi>
+              <Link
+                to={`/${kind}/${item.slug}`}
+                className="inline-block py-1 underline-offset-4 hover:underline"
+              >
+                <bdi>{item.name}</bdi>
+              </Link>
             </span>
             {item.member ? (
               <span className="flex shrink-0 items-center gap-1 text-sm font-semibold text-primary">
@@ -69,14 +76,16 @@ function Names({
   );
 }
 
-/** Which institutions are here, and a way in for the next one. Left out if it did not load. */
+/** Which institutions we have material for, and a way in for the next one. Left out if it did not load. */
 export function HomeInstitutions() {
   const { t } = useTranslation();
   const { data } = useHomeInstitutions();
   if (!data) return null;
-  const listed = data.universities.length + data.colleges.length > 0;
+  const listed = data.shown && data.universities.length + data.colleges.length > 0;
   return (
-    <section className={cn('wrap grid gap-8 pt-10', listed && 'lg:grid-cols-[1.9fr_1fr]')}>
+    <section
+      className={cn('wrap grid grid-cols-1 gap-8 pt-10', listed && 'lg:grid-cols-[1.9fr_1fr]')}
+    >
       {listed ? (
         <div className="min-w-0">
           <h2 className="title-section">{t('institutions.listTitle')}</h2>
@@ -85,18 +94,24 @@ export function HomeInstitutions() {
           </p>
           <div className="mt-5 grid gap-x-10 gap-y-7 sm:grid-cols-2">
             <Names
+              kind="universities"
               title={t('institutions.universities')}
               icon={Landmark}
               items={data.universities}
             />
-            <Names title={t('institutions.colleges')} icon={School} items={data.colleges} />
+            <Names
+              kind="colleges"
+              title={t('institutions.colleges')}
+              icon={School}
+              items={data.colleges}
+            />
           </div>
         </div>
       ) : null}
-      <div className="flex flex-col items-start rounded-3xl bg-foreground p-6 text-background lg:self-start">
+      <div className="flex flex-col items-start rounded-3xl bg-foreground p-5 text-background lg:self-start">
         <h2 className="text-2xl font-extrabold">{t('institutions.ctaTitle')}</h2>
         <p className="mt-2 max-w-prose">{t('institutions.ctaText')}</p>
-        <Button asChild className="mt-6 max-w-full">
+        <Button asChild className="mt-6 h-auto min-h-12 max-w-full py-2 whitespace-normal">
           <Link to="/institutions">
             {t('institutions.join')}
             <ArrowRight aria-hidden className="rtl:rotate-180" />

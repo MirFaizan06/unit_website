@@ -2,8 +2,8 @@ import type { PGlite } from '@electric-sql/pglite';
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { createDatabase, queryAs, seedSql } from './database';
 
-type Listed = { name: string; member: boolean };
-type Home = { universities: Listed[]; colleges: Listed[] };
+type Listed = { name: string; slug: string; member: boolean };
+type Home = { shown: boolean; universities: Listed[]; colleges: Listed[] };
 
 let db: PGlite;
 let admin: string;
@@ -57,7 +57,12 @@ const mine = (user: string) =>
     display_name: string;
     can_upload: boolean;
     onboarded: boolean;
-    institution: { status: string; name: string; review_note: string | null };
+    institution: {
+      status: string;
+      name: string;
+      university_id: string;
+      review_note: string | null;
+    };
   }>(user, 'my_account', {});
 const details = (changes: object = {}) => ({
   title: 'Paper of 2025',
@@ -76,6 +81,32 @@ const begin = (user: string, changes: object = {}) =>
     JSON.stringify(details(changes)),
   );
 
+/** Something published, or in another state, for the college of this test. */
+const publish = (changes: Record<string, unknown> = {}) => {
+  const row: Record<string, unknown> = {
+    slug: crypto.randomUUID(),
+    title: 'Paper of 2025',
+    material_type: 'pyq',
+    university_id: university,
+    college_id: college,
+    subject_id: subject,
+    semester: 1,
+    uploader_display: 'Asha',
+    object_key: crypto.randomUUID(),
+    mime_type: 'application/pdf',
+    file_size_bytes: 1000,
+    status: 'published',
+    published_at: new Date().toISOString(),
+    ...changes,
+  };
+  const names = Object.keys(row);
+  return value<string>(
+    `insert into materials (${names.join(', ')})
+     values (${names.map((_, index) => `$${index + 1}`).join(', ')}) returning id v`,
+    ...Object.values(row),
+  );
+};
+
 beforeAll(async () => {
   db = await createDatabase();
   await db.exec(seedSql());
@@ -92,35 +123,106 @@ beforeEach(async () => {
   college = rows[0]!.id;
   collegeName = rows[0]!.name;
   account = await person(null);
+  await db.exec('delete from materials');
 });
 
 describe('the list on the home page', () => {
-  it('shows visitors every name once, without anything else', async () => {
+  const listed = async (name = collegeName) =>
+    (await home()).colleges.some((item) => item.name === name);
+
+  it('names only places that have published material right now', async () => {
+    expect(await home()).toEqual({ shown: true, universities: [], colleges: [] });
+    const material = await publish({ status: 'pending_review' });
+    expect(await listed()).toBe(false);
+    await db.query(`update materials set status = 'published' where id = $1`, [material]);
     const list = await home();
-    const names = list.colleges.map((item) => item.name.toLowerCase());
-    expect(new Set(names).size).toBe(names.length);
-    expect(list.universities.length).toBeGreaterThan(10);
-    expect(Object.keys(list.colleges[0]!).sort()).toEqual(['member', 'name']);
+    expect(list.colleges).toHaveLength(1);
+    expect(list.colleges[0]).toMatchObject({ name: collegeName, member: false });
+    expect(list.universities).toHaveLength(1);
+    expect(Object.keys(list.colleges[0]!).sort()).toEqual(['member', 'name', 'slug']);
+    await db.query(`update materials set status = 'hidden' where id = $1`, [material]);
+    expect((await home()).universities).toEqual([]);
+  });
+
+  it('shows two entries with one name once, and leads to the one with more', async () => {
+    const twin = await value<string>(
+      `insert into colleges (name, slug, status) values (upper($1), 'twin', 'active') returning id v`,
+      collegeName,
+    );
+    await publish();
+    await publish({ college_id: twin });
+    await publish({ college_id: twin });
+    const same = (await home()).colleges.filter(
+      (item) => item.name.toLowerCase() === collegeName.toLowerCase(),
+    );
+    expect(same.map((item) => item.slug)).toEqual(['twin']);
   });
 
   it('follows what an admin chooses', async () => {
-    const shown = async () => (await home()).colleges.some((item) => item.name === collegeName);
-    expect(await shown()).toBe(true);
+    await publish();
+    expect(await listed()).toBe(true);
+    const entries = async () =>
+      (await call<{ entries: { id: string; materials: number }[] }>(admin, 'admin_home_list', {}))
+        .entries;
+    expect((await entries()).find((item) => item.id === college)?.materials).toBe(1);
     await call(admin, 'admin_set_on_home', {
       p_kind: 'college',
       p_ids: [college],
       p_shown: false,
     });
-    expect(await shown()).toBe(false);
+    expect(await listed()).toBe(false);
     await call(admin, 'admin_set_on_home', { p_kind: 'college', p_ids: [college], p_shown: true });
-    expect(await shown()).toBe(true);
+    expect(await listed()).toBe(true);
     await call(admin, 'admin_show_home_list', { p_shown: false });
-    expect(await home()).toEqual({ universities: [], colleges: [] });
+    expect((await home()).shown).toBe(false);
     await call(admin, 'admin_show_home_list', { p_shown: true });
-    expect(await shown()).toBe(true);
+    expect((await home()).shown).toBe(true);
     await expect(
       call(admin, 'admin_set_on_home', { p_kind: 'subject', p_ids: [subject], p_shown: true }),
     ).rejects.toThrow('DETAILS_INVALID');
+  });
+});
+
+describe('names', () => {
+  const rename = (user: string, name: string) =>
+    queryAs(db, user, `update profiles set display_name = $2 where id = $1`, [user, name]);
+  const nameOf = (user: string) =>
+    value<string>(`select display_name v from profiles where id = $1`, user);
+
+  it('keeps the names of universities and colleges for the institutions', async () => {
+    const student = await person('student');
+    await expect(rename(student, `  ${collegeName.toUpperCase()} `)).rejects.toThrow(
+      'NAME_RESERVED',
+    );
+    await rename(student, 'Asha K');
+    expect(await nameOf(student)).toBe('Asha K');
+    // Signing up must not fail because of it.
+    const id = await value<string>(
+      `insert into auth.users (email, raw_user_meta_data) values ('x@y.test', $1) returning id v`,
+      JSON.stringify({ display_name: collegeName }),
+    );
+    expect(await nameOf(id)).toBe('New member');
+  });
+
+  it('can still turn down somebody who typed the college as their own name', async () => {
+    await register(account, { p_contact_name: collegeName });
+    await decide(account, 'reject', { p_note: 'Not you' });
+    expect(await nameOf(account)).toBe('New member');
+  });
+
+  it('takes the tick from a student who changes their name, but not for other changes', async () => {
+    const student = await person('student');
+    const tick = () => value<boolean>(`select is_verified v from profiles where id = $1`, student);
+    await db.query(`update profiles set is_verified = true where id = $1`, [student]);
+    await queryAs(
+      db,
+      student,
+      `update profiles set bio = 'Hello', display_name = display_name where id = $1`,
+      [student],
+    );
+    expect(await tick()).toBe(true);
+    await rename(student, 'Somebody Else');
+    expect(await tick()).toBe(false);
   });
 });
 
@@ -138,6 +240,7 @@ describe('registering', () => {
     await queryAs(db, account, `update profiles set is_public = true where id = $1`, [account]);
     const student = await person('student');
     expect(await call(student, 'person_profile', { p_user: account })).toBeNull();
+    await publish();
     expect((await home()).colleges.find((item) => item.name === collegeName)?.member).toBe(false);
   });
 
@@ -207,6 +310,7 @@ describe('a verified institution', () => {
       account,
     ]);
     expect(await mine(account)).toMatchObject({ display_name: collegeName, can_upload: true });
+    await publish();
     expect((await home()).colleges.find((item) => item.name === collegeName)?.member).toBe(true);
     const student = await person('student');
     expect(await call(student, 'person_profile', { p_user: account })).toMatchObject({
@@ -290,6 +394,7 @@ describe('a verified institution', () => {
       can_upload: false,
       institution: { status: 'revoked', review_note: 'The college asked us to' },
     });
+    await publish();
     expect((await home()).colleges.find((item) => item.name === collegeName)?.member).toBe(false);
     await expect(begin(account)).rejects.toThrow('NOT_ALLOWED');
   });
@@ -300,6 +405,7 @@ describe('a verified institution', () => {
       p_change: 'suspend',
       p_reason: 'Spam',
     });
+    await publish();
     expect((await home()).colleges.find((item) => item.name === collegeName)?.member).toBe(false);
   });
 });
@@ -332,6 +438,7 @@ describe('deciding', () => {
     await register(account, typed);
     await decide(account, 'verify');
     expect((await mine(account)).display_name).toBe('New Valley College');
+    await publish();
     expect((await home()).colleges[0]).toBeDefined();
     const second = await person(null);
     await register(second, { ...typed, p_college_other: 'Valley Coll.' });
@@ -346,7 +453,10 @@ describe('deciding', () => {
     expect(
       await value('select count(*)::int v from institution_profiles where user_id = $1', account),
     ).toBe(0);
-    expect((await home()).colleges).toContainEqual({ name: collegeName, member: false });
+    await publish();
+    expect((await home()).colleges).toContainEqual(
+      expect.objectContaining({ name: collegeName, member: false }),
+    );
   });
 
   it('accepts a university that is not listed', async () => {
@@ -361,10 +471,13 @@ describe('deciding', () => {
       `select university_id v from institution_profiles where user_id = $1`,
       account,
     );
-    expect((await home()).universities).toContainEqual({
-      name: 'Far Away University',
-      member: true,
+    await publish({
+      university_id: (await mine(account)).institution.university_id,
+      college_id: null,
     });
+    expect((await home()).universities).toContainEqual(
+      expect.objectContaining({ name: 'Far Away University', member: true }),
+    );
     await begin(account, { university_id: place, college_id: null });
   });
 });

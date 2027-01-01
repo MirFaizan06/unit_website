@@ -97,6 +97,8 @@ export const en = {
     reasonRequired: 'Give a reason first.',
     sourceRequired: 'Say where you learnt this, so others can check it.',
     nameTaken: 'This name is already on the list.',
+    nameReserved:
+      'That is the name of a university or college. Please use your own name. Institutions register on their own page.',
     institutionTaken:
       'This institution already has a verified account. Write to us if that is a mistake.',
     changeNotPossible: 'This change does not fit the current state. Reload the page.',
@@ -260,6 +262,7 @@ export const en = {
   profile: {
     about: 'About you',
     bio: 'Bio',
+    nameTick: 'If you change your name, the tick goes away until an admin checks it again.',
     studies: 'Your studies',
     saved: 'Saved.',
   },
@@ -583,9 +586,11 @@ export const en = {
       },
       open: 'Open the registration',
       homeText:
-        'The names shown below the first section of the home page. Retired entries are never shown.',
+        'A name appears on the home page and in the search lists by itself once it has published material. Untick a name to keep it off.',
       showSection: 'Show this list on the home page',
       shownCount: 'Shown: {{shown}} of {{number}}',
+      published: 'Published: {{number}}',
+      noMaterial: 'No material yet',
       showThese: 'Show all of these',
       hideThese: 'Hide all of these',
     },
@@ -739,9 +744,9 @@ export const en = {
     },
   },
   institutions: {
-    listTitle: 'Universities and colleges here',
+    listTitle: 'Material from these places',
     listText:
-      'A tick marks the ones that have joined us as members. Being listed does not mean an institution runs or approves this site.',
+      'The universities and colleges we have material for right now. A tick marks the ones that have joined us as members. Being listed does not mean an institution runs or approves this site.',
     universities: 'Universities',
     colleges: 'Colleges',
     showAll: 'Show all {{number}}',

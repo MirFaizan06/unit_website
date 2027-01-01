@@ -27,7 +27,10 @@ vi.mock('@/features/auth/secondStep', () => ({
 }));
 vi.mock('@/lib/supabase', () => {
   const lists: Record<string, unknown[]> = {
-    universities: [{ id: 'uni-1', name: 'Uni One', slug: 'uni-one', status: 'active' }],
+    universities: [
+      { id: 'uni-1', name: 'Uni One', slug: 'uni-one', status: 'active' },
+      { id: 'uni-2', name: 'Uni Two', slug: 'uni-two', status: 'active' },
+    ],
     subjects: [{ id: 'sub-1', name: 'Botany', slug: 'botany' }],
   };
   const query = (rows: unknown[]) => {
@@ -68,14 +71,18 @@ beforeEach(() => {
 describe('home page', () => {
   it('lists the institutions, marks members and leads to the registration', async () => {
     data.home_institutions = {
-      universities: [{ name: 'Uni One', member: true }],
+      shown: true,
+      universities: [{ name: 'Uni One', slug: 'uni-one', member: true }],
       colleges: Array.from({ length: 7 }, (_, index) => ({
         name: `College ${index + 1}`,
+        slug: `college-${index + 1}`,
         member: false,
       })),
     };
     open('/');
-    const first = (await screen.findByText('Uni One')).closest('li');
+    const name = await screen.findByRole('link', { name: 'Uni One' });
+    expect(name).toHaveAttribute('href', '/universities/uni-one');
+    const first = name.closest('li');
     expect(within(first as HTMLElement).getByText(text.member)).toBeInTheDocument();
     expect(screen.queryByText('College 7')).not.toBeInTheDocument();
     await userEvent.click(await button('Show all 7'));
@@ -87,10 +94,37 @@ describe('home page', () => {
   });
 
   it('keeps the invitation when the admin hides the list', async () => {
-    data.home_institutions = { universities: [], colleges: [] };
+    data.home_institutions = {
+      shown: false,
+      universities: [{ name: 'Uni One', slug: 'uni-one', member: false }],
+      colleges: [],
+    };
     open('/');
     expect(await screen.findByText(text.ctaTitle)).toBeInTheDocument();
     expect(screen.queryByText(text.listTitle)).not.toBeInTheDocument();
+  });
+
+  it('names no university anywhere while there is no material', async () => {
+    data.home_institutions = { shown: true, universities: [], colleges: [] };
+    open('/');
+    expect(await screen.findByText(text.ctaTitle)).toBeInTheDocument();
+    expect(screen.queryByText(text.listTitle)).not.toBeInTheDocument();
+    expect(screen.queryByRole('combobox')).not.toBeInTheDocument();
+  });
+
+  it('offers only places with material in the filters', async () => {
+    data.home_institutions = {
+      shown: true,
+      universities: [{ name: 'Uni Two', slug: 'uni-two', member: false }],
+      colleges: [],
+    };
+    data.search_materials = [];
+    data.colleges_for_university = [];
+    open('/explore');
+    await userEvent.click(await button(en.catalogue.filters));
+    await userEvent.click(await screen.findByLabelText(en.place.university));
+    expect(await screen.findByRole('option', { name: 'Uni Two' })).toBeInTheDocument();
+    expect(screen.queryByRole('option', { name: 'Uni One' })).not.toBeInTheDocument();
   });
 });
 
@@ -222,10 +256,10 @@ describe('admin', () => {
   it('chooses what the home page shows', async () => {
     data.admin_home_list = {
       shown: true,
-      entries: [{ kind: 'university', id: 'uni-1', name: 'Uni One', on_home: true }],
+      entries: [{ kind: 'university', id: 'uni-1', name: 'Uni One', on_home: true, materials: 2 }],
     };
     open('/admin/institutions?view=home');
-    await userEvent.click(await screen.findByLabelText('Uni One'));
+    await userEvent.click(await screen.findByLabelText(/^Uni One/));
     expect(calls.rpc).toHaveBeenCalledWith('admin_set_on_home', {
       p_kind: 'university',
       p_ids: ['uni-1'],

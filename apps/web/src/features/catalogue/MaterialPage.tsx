@@ -101,7 +101,8 @@ export function MaterialPage() {
   ];
   const when = [material.exam_session, material.exam_year].filter(Boolean).join(' ');
   return (
-    <article>
+    // The key keeps a download or report of one material from carrying over to the next.
+    <article key={material.id}>
       <PageHeader
         title={<bdi className="font-sans">{material.title}</bdi>}
         text={

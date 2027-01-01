@@ -360,7 +360,15 @@ describe('helpers', () => {
   it('only returns to addresses inside the app after sign in', async () => {
     const { safeNext } = await import('@/features/auth/redirect');
     expect(safeNext('/saved?x=1')).toBe('/saved?x=1');
-    for (const bad of [null, '', 'https://evil.test', '//evil.test', '/\\evil.test']) {
+    for (const bad of [
+      null,
+      '',
+      'https://evil.test',
+      '//evil.test',
+      '/\\evil.test',
+      '/.//evil.test',
+      '//',
+    ]) {
       expect(safeNext(bad)).toBe('/feed');
     }
   });

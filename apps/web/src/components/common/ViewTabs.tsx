@@ -3,7 +3,7 @@ import { cn } from '@/lib/utils';
 
 /** A tab, here and on the admin pages. The open one is underlined like the main menu. */
 export const tabClass =
-  'flex min-h-12 shrink-0 items-center border-b-3 font-semibold whitespace-nowrap hover:text-foreground focus-visible:-outline-offset-3';
+  'flex min-h-12 min-w-8 shrink-0 items-center justify-center border-b-3 font-semibold whitespace-nowrap hover:text-foreground focus-visible:-outline-offset-3';
 
 type ViewTabsProps<V extends string> = {
   label: string;

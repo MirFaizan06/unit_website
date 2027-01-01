@@ -14,11 +14,10 @@ import { noFilters } from '@/features/catalogue/filters';
 import { typeLooks } from '@/features/catalogue/MaterialCover';
 import { MaterialList } from '@/features/catalogue/MaterialList';
 import { isPractice } from '@/features/catalogue/TypeBadge';
-import { UniversityList } from '@/features/catalogue/UniversityList';
 import { useContributors } from '@/features/contributors/api';
 import { useFormat } from '@/features/files/format';
+import { useHomeInstitutions } from '@/features/institutions/api';
 import { HomeInstitutions } from '@/features/institutions/HomeInstitutions';
-import { useUniversities } from '@/features/taxonomy/api';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { parseEnv } from '@/lib/env';
 import { cn } from '@/lib/utils';
@@ -30,9 +29,9 @@ const arrow = 'size-4.5 shrink-0 rtl:rotate-180';
 function HeroSearch() {
   const { t } = useTranslation();
   const navigate = useNavigate();
-  const universities = useUniversities();
+  const universities = useHomeInstitutions().data?.universities ?? [];
   const [university, setUniversity] = useState<string | null>(null);
-  const chosen = universities.data?.find((item) => item.slug === university)?.name;
+  const chosen = universities.find((item) => item.slug === university)?.name;
 
   function handleSearch(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -55,21 +54,23 @@ function HeroSearch() {
         placeholder={t('common.search')}
         className={cn(pill, 'flex-1 px-5 text-start placeholder:text-muted-foreground')}
       />
-      <Combobox
-        aria-label={[t('place.university'), chosen].filter(Boolean).join(': ')}
-        className={cn(pill, 'w-28 shrink-0 ps-4 pe-3 font-semibold min-[22rem]:w-34 sm:w-40')}
-        groups={[
-          {
-            options: (universities.data ?? []).map((item) => ({ id: item.slug, name: item.name })),
-          },
-        ]}
-        value={university}
-        placeholder={t('place.university')}
-        searchPlaceholder={t('place.searchUniversity')}
-        clearLabel={t('catalogue.any')}
-        onSelect={setUniversity}
-        onClear={() => setUniversity(null)}
-      />
+      {universities.length > 0 ? (
+        <Combobox
+          aria-label={[t('place.university'), chosen].filter(Boolean).join(': ')}
+          className={cn(pill, 'w-28 shrink-0 ps-4 pe-3 font-semibold min-[22rem]:w-34 sm:w-40')}
+          groups={[
+            {
+              options: universities.map((item) => ({ id: item.slug, name: item.name })),
+            },
+          ]}
+          value={university}
+          placeholder={t('place.university')}
+          searchPlaceholder={t('place.searchUniversity')}
+          clearLabel={t('catalogue.any')}
+          onSelect={setUniversity}
+          onClear={() => setUniversity(null)}
+        />
+      ) : null}
       <Button type="submit" variant="dark" className="max-sm:size-12 max-sm:px-0">
         <Search aria-hidden className="sm:hidden" />
         <span className="max-sm:sr-only">{t('common.search')}</span>
@@ -311,8 +312,9 @@ export function HomePage() {
             ))}
           </ol>
         </section>
-        <UniversityList className="mt-12 mb-10" />
-        <Contribute />
+        <div className="mt-12">
+          <Contribute />
+        </div>
         <div className="mt-6 grid gap-3 sm:grid-cols-2">
           <Link
             to="/requests"

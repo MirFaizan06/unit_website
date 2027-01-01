@@ -14,7 +14,9 @@ Open Admin. The overview shows what is waiting.
 3. **Institutions.** A university or college that wants to upload in its own name waits here. Find its
    phone number or email address on its own website, not in the registration, and ask there whether
    this person acts for it. Verify only after a clear yes. An address such as Gmail proves nothing.
-   **Home page list** on the same page decides which names visitors see on the home page.
+   **Home page list** on the same page shows which names visitors see on the home page and
+   in the search lists. A name appears by itself once it has published material; untick it to keep
+   it off.
 
 Files are checked for size and for being a real PDF. They are **not** scanned for viruses, so a
 person looking at each file is the protection. Open files in the browser, not in a PDF program.

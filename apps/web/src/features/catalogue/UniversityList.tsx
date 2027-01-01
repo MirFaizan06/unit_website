@@ -1,19 +1,19 @@
 import { ArrowRight, Landmark } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
-import { useUniversities } from '@/features/taxonomy/api';
+import { useHomeInstitutions } from '@/features/institutions/api';
 
-/** Every university as a way into its material. Left out while the list is not there. */
+/** The universities with material, as a way into it. Left out while there are none. */
 export function UniversityList({ className }: { className?: string }) {
   const { t } = useTranslation();
-  const { data } = useUniversities();
-  if (!data || data.length === 0) return null;
+  const { data } = useHomeInstitutions();
+  if (!data || data.universities.length === 0) return null;
   return (
     <section className={className}>
       <h2 className="title-section">{t('home.byUniversity')}</h2>
       <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {data.map((item) => (
-          <li key={item.id}>
+        {data.universities.map((item) => (
+          <li key={item.slug}>
             <Link
               to={`/universities/${item.slug}`}
               className="surface lift flex h-full items-center gap-3.5 px-4 py-3 leading-snug font-extrabold"

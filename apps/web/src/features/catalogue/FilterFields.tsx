@@ -3,6 +3,7 @@ import { Notice } from '@/components/common/Notice';
 import { Field } from '@/components/forms/Field';
 import { Combobox } from '@/components/ui/combobox';
 import { useColleges, useSubjects, useUniversities, type Named } from '@/features/taxonomy/api';
+import { useStocked } from '@/features/institutions/api';
 import { Select } from '@/components/ui/select';
 import { useSemesters } from '@/features/taxonomy/useSemesters';
 import { materialTypes } from './api';
@@ -18,14 +19,16 @@ export function FilterFields({ filters, onChange }: FilterFieldsProps) {
   const semesters = useSemesters();
   const universities = useUniversities();
   const subjects = useSubjects();
+  const stocked = useStocked();
   const university = universities.data?.find((item) => item.slug === filters.university);
   // Waits for the university's id, so the list does not load twice.
   const colleges = useColleges(
     university?.id ?? null,
-    filters.university === null || university !== undefined,
+    filters.university === null || universities.data !== undefined,
   );
-  const linked = (colleges.data ?? []).filter((college) => college.link !== 'other');
-  const other = (colleges.data ?? []).filter((college) => college.link === 'other');
+  const offered = stocked('colleges', colleges.data, filters.college);
+  const linked = offered.filter((college) => college.link !== 'other');
+  const other = offered.filter((college) => college.link === 'other');
   const thisYear = new Date().getFullYear();
   const years = Array.from(
     { length: thisYear - FIRST_LISTED_YEAR + 1 },
@@ -48,7 +51,9 @@ export function FilterFields({ filters, onChange }: FilterFieldsProps) {
         {(props) => (
           <Combobox
             {...props}
-            groups={[{ options: bySlug(universities.data) }]}
+            groups={[
+              { options: bySlug(stocked('universities', universities.data, filters.university)) },
+            ]}
             value={filters.university}
             placeholder={t('catalogue.any')}
             searchPlaceholder={t('place.searchUniversity')}

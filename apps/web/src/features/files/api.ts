@@ -24,6 +24,11 @@ async function callFiles<T>(path: string, body: object, schema: z.ZodType<T>): P
   return schema.parse(json);
 }
 
+const PDF = 'application/pdf';
+/** Some phones do not say what kind of file it is. The file service looks inside it anyway. */
+export const isPdf = (file: File) =>
+  file.type === PDF || (file.type === '' && /\.pdf$/i.test(file.name));
+
 export type UploadMetadata = {
   title: string;
   description?: string;
@@ -70,7 +75,7 @@ export async function uploadMaterial(
 ) {
   const prepared = await callFiles(
     'uploads/prepare',
-    { contentType: file.type, sizeBytes: file.size, metadata },
+    { contentType: PDF, sizeBytes: file.size, metadata },
     z.object({
       uploadId: z.string(),
       uploadUrl: z.url(),

@@ -3,5 +3,8 @@ import { servePage } from '../apps/web/server/hosted.ts';
 
 export default {
   fetch: (request: Request) =>
-    servePage(request, `/${new URL(request.url).searchParams.get('path') ?? ''}`),
+    servePage(
+      request,
+      `/${(new URL(request.url).searchParams.get('path') ?? '').replace(/^\/+/, '')}`,
+    ),
 };

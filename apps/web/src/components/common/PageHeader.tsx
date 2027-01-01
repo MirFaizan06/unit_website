@@ -29,14 +29,21 @@ export function PageHeader({ lead, title, text, action, crumbs, children }: Page
         <nav aria-label={crumbs.label} className="mt-3 text-sm text-muted-foreground">
           <ol className="flex flex-wrap gap-x-2">
             {crumbs.items.map(({ to, label }, index) => (
-              <li key={index} className="flex min-w-0 gap-2">
-                {index > 0 ? <span aria-hidden>/</span> : null}
+              <li key={index} className="flex min-w-0 gap-2 py-0.5">
+                {index > 0 ? (
+                  <span aria-hidden className="py-0.5">
+                    /
+                  </span>
+                ) : null}
                 {to ? (
-                  <Link to={to} className="underline underline-offset-2 hover:text-primary">
+                  <Link
+                    to={to}
+                    className="inline-block min-w-6 py-0.5 underline underline-offset-2 hover:text-primary"
+                  >
                     {label}
                   </Link>
                 ) : (
-                  <span aria-current="location" className="break-words">
+                  <span aria-current="location" className="min-w-0 py-0.5 break-words">
                     {label}
                   </span>
                 )}

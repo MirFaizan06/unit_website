@@ -72,7 +72,13 @@ export function ProfilePage() {
             defaultValue={account.display_name}
             label={t('auth.name')}
             readOnly={verified}
-            hint={verified ? t('institutions.nameFixed') : undefined}
+            hint={
+              verified
+                ? t('institutions.nameFixed')
+                : account.is_verified && account.student
+                  ? t('profile.nameTick')
+                  : undefined
+            }
             error={message(form.errors.displayName)}
           />
           <Field

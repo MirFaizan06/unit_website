@@ -85,6 +85,7 @@ export function SignInPage() {
 export function SignUpPage() {
   const { t } = useTranslation();
   const message = useMessage();
+  const [params] = useSearchParams();
   const [sentTo, setSentTo] = useState<string | null>(null);
   const form = useForm(signUpSchema, async ({ displayName, email, password }) => {
     if (!(await signUp(displayName, email, password))) setSentTo(email);
@@ -129,7 +130,7 @@ export function SignUpPage() {
       </form>
       <p className="mt-6 text-sm text-muted-foreground">
         {t('auth.haveAccount')}{' '}
-        <Link to="/sign-in" className={linkClass}>
+        <Link to={{ pathname: '/sign-in', search: params.toString() }} className={linkClass}>
           {t('auth.signIn')}
         </Link>
       </p>

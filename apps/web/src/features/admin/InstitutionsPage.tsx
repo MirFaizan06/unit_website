@@ -224,7 +224,7 @@ function HomeList() {
   return (
     <div className="space-y-5">
       <p className="text-muted-foreground">{t('admin.institution.homeText')}</p>
-      <label className="surface flex min-h-13 items-center gap-3 px-5 font-semibold">
+      <label className="surface flex min-h-13 items-center gap-3 px-5 py-3 font-semibold">
         <input
           type="checkbox"
           className="size-5 shrink-0 accent-primary"
@@ -263,7 +263,9 @@ function HomeList() {
       <div className="flex flex-wrap items-center gap-3">
         <p role="status" className="me-auto text-sm text-muted-foreground">
           {t('admin.institution.shownCount', {
-            shown: format.number(entries.filter((entry) => entry.on_home).length),
+            shown: format.number(
+              entries.filter((entry) => entry.on_home && entry.materials > 0).length,
+            ),
             number: format.number(entries.length),
           })}
         </p>
@@ -299,8 +301,13 @@ function HomeList() {
                   disabled={pending}
                   onChange={(event) => set([entry.id], event.target.checked)}
                 />
-                <span className="min-w-0 break-words">
+                <span className="min-w-0 flex-1 justify-between gap-3 break-words sm:flex">
                   <bdi>{entry.name}</bdi>
+                  <span className="block shrink-0 text-sm text-muted-foreground">
+                    {entry.materials > 0
+                      ? t('admin.institution.published', { number: format.number(entry.materials) })
+                      : t('admin.institution.noMaterial')}
+                  </span>
                 </span>
               </label>
             </li>

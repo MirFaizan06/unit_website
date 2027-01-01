@@ -125,6 +125,8 @@ const homeEntry = z.object({
   id: z.string(),
   name: z.string(),
   on_home: z.boolean(),
+  /** How much published material it has. Without any it is not on the home page. */
+  materials: z.number(),
 });
 export type HomeEntry = z.infer<typeof homeEntry>;
 export const useHomeList = () =>

@@ -4,6 +4,7 @@ import { EmptyState } from '@/components/common/EmptyState';
 import { PageHeader } from '@/components/common/PageHeader';
 import { PageLoading } from '@/components/common/PageLoading';
 import { Button } from '@/components/ui/button';
+import { useStocked } from '@/features/institutions/api';
 import { useColleges } from '@/features/taxonomy/api';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { useInstitution } from './api';
@@ -12,7 +13,10 @@ import { MaterialList } from './MaterialList';
 
 function LinkedColleges({ universityId }: { universityId: string }) {
   const { t } = useTranslation();
-  const linked = (useColleges(universityId).data ?? []).filter((item) => item.link === 'linked');
+  const stocked = useStocked();
+  const linked = stocked('colleges', useColleges(universityId).data).filter(
+    (item) => item.link === 'linked',
+  );
   if (linked.length === 0) return null;
   return (
     <section className="mt-8">
@@ -23,7 +27,7 @@ function LinkedColleges({ universityId }: { universityId: string }) {
           <li key={college.id}>
             <Link
               to={`/colleges/${college.slug}`}
-              className="inline-flex min-h-11 items-center rounded-full border bg-card px-4.5 text-sm font-semibold hover:border-foreground"
+              className="inline-flex min-h-11 items-center rounded-3xl border bg-card px-4 py-2.5 text-sm font-semibold hover:border-foreground"
             >
               <bdi>{college.name}</bdi>
             </Link>

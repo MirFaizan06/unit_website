@@ -15,7 +15,7 @@ import { PlacePicker } from '@/features/taxonomy/PlacePicker';
 import { cn } from '@/lib/utils';
 import { Select } from '@/components/ui/select';
 import { useSemesters } from '@/features/taxonomy/useSemesters';
-import { uploadMaterial } from './api';
+import { isPdf, uploadMaterial } from './api';
 import { useFormat } from './format';
 
 const firstYear = 1950;
@@ -57,7 +57,7 @@ export function UploadForm({ types, maxBytes, institution = null }: UploadFormPr
   const errors = {
     file: !file
       ? t('files.fileRequired')
-      : file.type !== 'application/pdf'
+      : !isPdf(file)
         ? t('errors.fileType')
         : file.size > maxBytes || file.size === 0
           ? t('errors.fileSize')
