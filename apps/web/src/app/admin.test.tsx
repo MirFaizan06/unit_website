@@ -50,14 +50,12 @@ const person = {
   id: 'user-2',
   display_name: 'Bilal',
   email: 'b•••@example.test',
-  account_type: 'teacher',
+  account_type: 'student',
   account_status: 'active',
-  activation_status: 'pending_activation',
   is_verified: false,
   can_upload: false,
   created_at: '2026-01-01T00:00:00Z',
   bio: null,
-  professional_bio: null,
   status_reason: null,
   semester: null,
   places: ['Uni One: Botany'],
@@ -83,7 +81,7 @@ beforeEach(() => {
   data = {
     admin_overview: {
       pending_review: 3,
-      teachers_waiting: 1,
+      institutions_waiting: 1,
       applications: 0,
       reports: 0,
       published: 45,
@@ -138,15 +136,15 @@ it('shows what is waiting and the latest changes in words', async () => {
   expect(screen.getByText('Spam')).toBeInTheDocument();
 });
 
-it('approves a teacher only after a second press', async () => {
+it('lets somebody upload only after a second press', async () => {
   open('/admin/people/user-2');
-  await userEvent.click(await button(en.admin.changes.activate));
+  await userEvent.click(await button(en.admin.changes.grant_upload));
   expect(rpc).not.toHaveBeenCalledWith('admin_change_user', expect.anything());
-  expect(screen.getByText(en.admin.explain.activate)).toBeInTheDocument();
-  await userEvent.click(await button(en.admin.changes.activate));
+  expect(screen.getByText(en.admin.explain.grant_upload)).toBeInTheDocument();
+  await userEvent.click(await button(en.admin.changes.grant_upload));
   expect(rpc).toHaveBeenCalledWith('admin_change_user', {
     p_user: 'user-2',
-    p_change: 'activate',
+    p_change: 'grant_upload',
     p_reason: null,
   });
 });
@@ -223,5 +221,5 @@ describe('for everyone', () => {
 it('has words in both languages for every action the database records', () => {
   const recorded = Object.keys(en.admin.actions);
   expect(Object.keys(ur.admin.actions)).toEqual(recorded);
-  expect(recorded).toHaveLength(32);
+  expect(recorded).toHaveLength(37);
 });

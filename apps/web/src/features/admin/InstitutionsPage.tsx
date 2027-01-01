@@ -5,9 +5,10 @@ import { EmptyState } from '@/components/common/EmptyState';
 import { Notice } from '@/components/common/Notice';
 import { PageLoading } from '@/components/common/PageLoading';
 import { ViewTabs } from '@/components/common/ViewTabs';
-import { controlClass, Field, TextField } from '@/components/forms/Field';
+import { Field, TextField } from '@/components/forms/Field';
 import { Button } from '@/components/ui/button';
 import { Combobox } from '@/components/ui/combobox';
+import { Select } from '@/components/ui/select';
 import { useFormat } from '@/features/files/format';
 import { matchesSearch } from '@/features/taxonomy/search';
 import {
@@ -160,18 +161,19 @@ function Registrations() {
       <div className="mb-5 max-w-xs">
         <Field label={t('admin.show')}>
           {(props) => (
-            <select
+            <Select
               {...props}
-              className={controlClass}
+              groups={[
+                {
+                  options: institutionStatuses.map((item) => ({
+                    id: item,
+                    name: t(`admin.institution.status.${item}`),
+                  })),
+                },
+              ]}
               value={status}
-              onChange={(event) => setStatus(event.target.value as InstitutionStatus)}
-            >
-              {institutionStatuses.map((item) => (
-                <option key={item} value={item}>
-                  {t(`admin.institution.status.${item}`)}
-                </option>
-              ))}
-            </select>
+              onSelect={(id) => setStatus(id as InstitutionStatus)}
+            />
           )}
         </Field>
       </div>
@@ -235,18 +237,19 @@ function HomeList() {
       <div className="grid gap-4 sm:grid-cols-[14rem_minmax(0,1fr)]">
         <Field label={t('admin.list')}>
           {(props) => (
-            <select
+            <Select
               {...props}
-              className={controlClass}
+              groups={[
+                {
+                  options: (['university', 'college'] as const).map((item) => ({
+                    id: item,
+                    name: t(`admin.kinds.${item}`),
+                  })),
+                },
+              ]}
               value={kind}
-              onChange={(event) => setKind(event.target.value as HomeEntry['kind'])}
-            >
-              {(['university', 'college'] as const).map((item) => (
-                <option key={item} value={item}>
-                  {t(`admin.kinds.${item}`)}
-                </option>
-              ))}
-            </select>
+              onSelect={(id) => setKind(id as HomeEntry['kind'])}
+            />
           )}
         </Field>
         <TextField

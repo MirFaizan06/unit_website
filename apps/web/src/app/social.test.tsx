@@ -39,14 +39,14 @@ const id = '11111111-1111-4111-8111-111111111111';
 const bilal = {
   id,
   display_name: 'Bilal',
-  account_type: 'teacher',
+  account_type: 'student',
   is_verified: true,
   university_name: 'Uni One',
   following: false,
 };
 const profile = {
   ...bilal,
-  bio: 'Teaches botany',
+  bio: 'Studies botany',
   is_public: true,
   followers: 3,
   following_count: 0,
@@ -139,7 +139,7 @@ const called = (name: string) => calls.rpc.mock.calls.filter(([fn]) => fn === na
 describe('a person', () => {
   it('shows what they published and earned, and can be followed', async () => {
     open(`/people/${id}`);
-    expect(await screen.findByText('Teaches botany')).toBeInTheDocument();
+    expect(await screen.findByText('Studies botany')).toBeInTheDocument();
     expect(screen.getByText(en.badges.names.first_contribution)).toBeInTheDocument();
     expect(screen.getByText(en.people.verified)).toBeInTheDocument();
     expect(await screen.findByRole('link', { name: 'Paper 1' })).toBeInTheDocument();

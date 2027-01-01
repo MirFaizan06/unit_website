@@ -222,22 +222,6 @@ describe('feed', () => {
       'Paper 1\nhttp://localhost:5173/materials/paper-1',
     );
   });
-
-  it('tells a waiting teacher about the approval', async () => {
-    account = {
-      ...studentAccount,
-      account_type: 'teacher',
-      student: null,
-      teacher: {
-        activation_status: 'pending_activation',
-        verification_status: 'not_verified',
-        bio: null,
-        places: [],
-      },
-    };
-    open('/feed');
-    expect(await screen.findByText(en.profile.teacherPending)).toBeInTheDocument();
-  });
 });
 
 describe('saving', () => {

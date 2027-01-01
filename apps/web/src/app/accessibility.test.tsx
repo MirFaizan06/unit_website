@@ -25,6 +25,7 @@ it.each([
   ['/explore', ''],
   ['/guidelines', ''],
   ['/contributors', ''],
+  ['/institutions', ''],
   ['/profile', '#member'],
   ['/following', '#member'],
 ])('finds no accessibility problems on %s', async (path, hash) => {

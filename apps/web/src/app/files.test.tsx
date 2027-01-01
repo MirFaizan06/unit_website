@@ -5,7 +5,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type * as authApi from '@/features/auth/api';
 import { runAdStep } from '@/features/files/adGate';
 import { en } from '@/i18n/en';
-import { studentAccount } from '@/test/fakes';
+import { institutionAccount, studentAccount } from '@/test/fakes';
 import { choose } from '@/test/choose';
 import { Providers } from './Providers';
 import { routes } from './routes';
@@ -227,20 +227,10 @@ describe('upload page', () => {
   const pdf = (size = 100) =>
     new File(['x'.repeat(size)], 'notes.pdf', { type: 'application/pdf' });
 
-  it('is closed to accounts that may not upload', async () => {
-    account = {
-      ...studentAccount,
-      account_type: 'teacher',
-      student: null,
-      teacher: {
-        activation_status: 'pending_activation',
-        verification_status: 'not_verified',
-        bio: null,
-        places: [],
-      },
-    };
+  it('is closed to an institution that is not checked yet', async () => {
+    account = institutionAccount;
     open('/upload');
-    expect(await screen.findByText(en.files.noAccessTitle)).toBeInTheDocument();
+    expect(await screen.findByText(en.institutions.pendingTitle)).toBeInTheDocument();
     expect(screen.queryByLabelText(en.files.file)).not.toBeInTheDocument();
   });
 

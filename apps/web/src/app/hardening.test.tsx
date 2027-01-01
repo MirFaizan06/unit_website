@@ -67,7 +67,7 @@ vi.mock('@/lib/supabase', () => {
 
 const overview = {
   pending_review: 0,
-  teachers_waiting: 0,
+  institutions_waiting: 0,
   applications: 0,
   reports: 0,
   published: 7,

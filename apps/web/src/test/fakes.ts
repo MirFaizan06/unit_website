@@ -31,3 +31,25 @@ export const newAccount: Account = {
   onboarded: false,
   student: null,
 };
+/** A college that registered and waits for an admin. */
+export const institutionAccount: Account = {
+  ...newAccount,
+  display_name: 'GDC Sopore',
+  account_type: 'institution',
+  onboarded: true,
+  institution: {
+    kind: 'college',
+    status: 'pending',
+    review_note: null,
+    name: 'GDC Sopore',
+    university_id: 'uni-1',
+    university_other: null,
+    university_name: 'Uni One',
+    college_id: null,
+    college_other: 'GDC Sopore',
+    website: null,
+    contact_name: 'Asha',
+    contact_role: 'Principal',
+    message: null,
+  },
+};

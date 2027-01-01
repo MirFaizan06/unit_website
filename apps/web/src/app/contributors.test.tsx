@@ -32,11 +32,11 @@ const open = (people: object[]) => {
   );
 };
 
-it('thanks teachers and students apart, and links only where a profile may be opened', async () => {
-  open([person('Bilal', 'teacher', null), person('Asha', 'student', 'user-2')]);
+it('thanks institutions and students apart, and links only where a profile may be opened', async () => {
+  open([person('Bilal', 'institution', null), person('Asha', 'student', 'user-2')]);
   await screen.findByRole('heading', { level: 1, name: en.contributors.title });
   expect(
-    screen.getByRole('heading', { name: en.contributors.groups.teacher.title }),
+    screen.getByRole('heading', { name: en.contributors.groups.institution.title }),
   ).toBeInTheDocument();
   expect(screen.getByRole('link', { name: 'Asha' })).toHaveAttribute('href', '/people/user-2');
   const bilal = screen.getByRole('heading', { name: 'Bilal' });

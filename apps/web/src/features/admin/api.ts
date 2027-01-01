@@ -54,13 +54,7 @@ const overview = z.object({
 });
 export const useOverview = () => useAdminQuery('admin_overview', {}, overview);
 
-export const peopleFilters = [
-  'all',
-  'institutions',
-  'uploaders',
-  'suspended',
-  'admins',
-] as const;
+export const peopleFilters = ['all', 'institutions', 'uploaders', 'suspended', 'admins'] as const;
 export type PeopleFilter = (typeof peopleFilters)[number];
 const accountType = z.enum(['student', 'institution', 'admin']).nullable();
 const accountStatus = z.enum(['active', 'suspended', 'deleted']);
