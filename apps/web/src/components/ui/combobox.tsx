@@ -97,11 +97,12 @@ export function Combobox({
             // On a phone the keyboard would cover the list, so it waits for a tap on the search.
             if (!window.matchMedia?.('(pointer: coarse)').matches) return;
             event.preventDefault();
-            (event.currentTarget as HTMLElement).focus();
+            // The list itself, so that arrow keys still work with a keyboard attached.
+            (event.currentTarget as HTMLElement).querySelector<HTMLElement>('[cmdk-root]')?.focus();
           }}
           className={cn(menuClass, 'w-(--radix-popover-trigger-width) min-w-72 outline-none')}
         >
-          <Command shouldFilter={false} label={searchPlaceholder}>
+          <Command shouldFilter={false} label={searchPlaceholder} className="outline-none">
             <Command.Input
               dir="auto"
               value={search}
