@@ -117,7 +117,7 @@ const checkPassword = (id, password) => {
 
 // Accounts for trying uploads and review. They exist only in this local copy.
 const TEST_PASSWORD = 'local-testing-only';
-for (const type of isNew ? ['admin', 'teacher'] : []) {
+for (const type of isNew ? ['admin', 'student', 'institution'] : []) {
   const { rows } = await db.query(
     `insert into auth.users (email, raw_user_meta_data) values ($1, $2) returning id`,
     [`${type}@example.test`, JSON.stringify({ display_name: `Test ${type}` })],
@@ -125,9 +125,27 @@ for (const type of isNew ? ['admin', 'teacher'] : []) {
   const { id } = rows[0];
   setPassword(id, TEST_PASSWORD);
   await db.query(`update public.profiles set account_type = $2 where id = $1`, [id, type]);
-  if (type === 'teacher') {
+  if (type === 'student') {
     await db.query(
-      `insert into public.teacher_profiles (user_id, activation_status) values ($1, 'active')`,
+      `insert into public.student_academic_profiles (user_id, university_id, semester, onboarding_completed_at)
+       select $1, id, 1, now() from public.universities order by name limit 1`,
+      [id],
+    );
+    await db.query(
+      `insert into public.user_capabilities (user_id, capability) values ($1, 'upload')`,
+      [id],
+    );
+  }
+  if (type === 'institution') {
+    await db.query(
+      `insert into public.institution_profiles
+         (user_id, kind, university_id, contact_name, contact_role, status)
+       select $1, 'university', id, 'Test contact', 'Librarian', 'verified'
+       from public.universities order by name limit 1`,
+      [id],
+    );
+    await db.query(
+      `update public.profiles set is_verified = true, is_public = true where id = $1`,
       [id],
     );
   }
@@ -135,9 +153,7 @@ for (const type of isNew ? ['admin', 'teacher'] : []) {
 
 // Invented people for the contributors page. Nobody can sign in as them.
 const demoPeople = [
-  ['Demo Teacher One', 'teacher', true, 9],
-  ['Demo Teacher Two', 'teacher', false, 5],
-  ['Demo Student One', 'student', true, 6],
+  ['Demo Student One', 'student', true, 9],
   ['Demo Student Two', 'student', true, 3],
   ['Demo Student Three', 'student', false, 1],
 ];
@@ -149,7 +165,7 @@ for (const [display_name, type, isPublic, share] of isNew ? demoPeople : []) {
   const { id } = rows[0];
   await db.query(
     `update public.profiles set account_type = $2, is_public = $3, is_verified = $4 where id = $1`,
-    [id, type, isPublic, type === 'teacher'],
+    [id, type, isPublic, false],
   );
   await db.query(
     `update public.materials set uploader_id = $1, uploader_display = $2 where id in (

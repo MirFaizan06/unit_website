@@ -10,7 +10,6 @@ import { useForm } from '@/components/forms/useForm';
 import { Button } from '@/components/ui/button';
 import { InstitutionForm } from '@/features/institutions/InstitutionForm';
 import { StudentForm } from '@/features/onboarding/StudentForm';
-import { TeacherForm } from '@/features/onboarding/TeacherForm';
 import { VisibilitySetting } from '@/features/people/VisibilitySetting';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { useMessage } from '@/i18n/useMessage';
@@ -62,9 +61,6 @@ export function ProfilePage() {
           </Button>
         }
       />
-      {account.teacher && account.teacher.activation_status !== 'active' ? (
-        <Notice tone="warning">{t('profile.teacherPending')}</Notice>
-      ) : null}
 
       <section className="surface p-5 sm:p-6">
         <h2 className="mb-5 text-2xl font-extrabold">{t('profile.about')}</h2>
@@ -108,18 +104,10 @@ export function ProfilePage() {
       {account.account_type === 'admin' ? null : (
         <section className="surface p-5 sm:p-6">
           <h2 className="mb-5 text-2xl font-extrabold">
-            {t(
-              account.institution
-                ? 'institutions.profile'
-                : account.teacher
-                  ? 'profile.teaching'
-                  : 'profile.studies',
-            )}
+            {t(account.institution ? 'institutions.profile' : 'profile.studies')}
           </h2>
           {account.institution ? (
             <InstitutionForm saved={account.institution} onSaved={() => setSaved('academic')} />
-          ) : account.teacher ? (
-            <TeacherForm saved={account.teacher} onSaved={() => setSaved('academic')} />
           ) : (
             <StudentForm saved={account.student} onSaved={() => setSaved('academic')} />
           )}

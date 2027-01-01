@@ -71,7 +71,7 @@ beforeAll(async () => {
 beforeEach(async () => {
   admin = await person('Admin', 'admin');
   asha = await person('Asha');
-  bilal = await person('Bilal', 'teacher');
+  bilal = await person('Bilal');
   hidden = await person('Hidden', 'student', false);
   [material] = (await uploads(bilal, 1, 'published')) as [string];
 });
@@ -243,17 +243,6 @@ describe('notifications', () => {
     await call(bilal, 'mark_notifications_read', seen[0]!.created_at);
     expect(await value(bilal, 'check_in')).toBe(0);
     expect(await inbox(asha)).toEqual([]);
-  });
-
-  it('tell students and teachers about their accounts', async () => {
-    const teacher = await person('Teacher', 'teacher');
-    await db.query(`insert into teacher_profiles (user_id) values ($1)`, [teacher]);
-    await call(admin, 'admin_change_user', teacher, 'activate');
-    await call(admin, 'admin_change_user', teacher, 'deactivate', 'Left');
-    expect((await inbox(teacher)).map((item) => item.type)).toEqual([
-      'teacher_deactivated',
-      'teacher_activated',
-    ]);
   });
 
   it('carry announcements to everyone, but not old ones to new members as unread', async () => {

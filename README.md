@@ -15,7 +15,7 @@ are kept when it stops, and `npm run dev:reset` erases them. Sign up skips the c
 email, and password reset links are printed in the terminal. The material listed is invented (titles
 start with "Demo:") and comes from `supabase/demo.sql`, which is never sent to a real project.
 
-To try uploads and review, sign in as `teacher@example.test` or `admin@example.test`. The password is
+To try uploads and review, sign in as `student@example.test`, `institution@example.test` or `admin@example.test`. The password is
 `TEST_PASSWORD` in `scripts/dev-backend.mjs`. These accounts exist only in the local copy.
 
 Admin pages also ask for a code from an authenticator app. In the local copy it is always `000000`.

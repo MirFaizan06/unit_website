@@ -249,9 +249,6 @@ export function FeedPage() {
             </Link>
           </Notice>
         ) : null}
-        {account.account_type === 'teacher' && !account.can_upload ? (
-          <Notice tone="warning">{t('profile.teacherPending')}</Notice>
-        ) : null}
         {institution && !account.can_upload ? (
           <Notice tone="warning">
             <Link to="/upload" className="font-semibold underline underline-offset-4">

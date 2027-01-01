@@ -1,5 +1,14 @@
 -- Universities and colleges as members: the list on the home page, their own registration, and
--- uploads in the institution's name once an admin has checked who is asking.
+-- uploads in the institution's name once an admin has checked who is asking. Institutions take the
+-- place of teacher accounts, which are removed completely.
+
+do $$
+begin
+  if exists (select 1 from public.profiles where account_type = 'teacher')
+    or exists (select 1 from public.teacher_profiles) then
+    raise exception 'There are teacher accounts. Decide what happens to them first.';
+  end if;
+end $$;
 
 -- The home page list ---------------------------------------------------------------
 
@@ -14,7 +23,7 @@ insert into public.platform_settings (key, value) values
 
 alter table public.profiles drop constraint profiles_account_type_check;
 alter table public.profiles add constraint profiles_account_type_check
-  check (account_type in ('student', 'teacher', 'admin', 'institution'));
+  check (account_type in ('student', 'admin', 'institution'));
 -- A verified institution goes by its full name, which can be longer than a person's.
 alter table public.profiles drop constraint profiles_display_name_check;
 alter table public.profiles add constraint profiles_display_name_check
@@ -114,7 +123,8 @@ create trigger institution_material before insert on public.materials
   for each row when (new.provenance_status = 'unverified' and new.uploader_id is not null)
   execute function private.mark_institution_material();
 
--- Functions that now know about institutions. Only the lines about them are new. -----
+-- Functions that now know about institutions and no longer about teachers. Nothing else in them
+-- has changed. ---------------------------------------------------------------------------
 
 create or replace function private.claim_account_type(p_type text, p_accept_terms boolean) returns uuid
 language plpgsql security definer set search_path = '' as $$
@@ -126,7 +136,7 @@ begin
   if v_profile.id is null or v_profile.account_status <> 'active' then
     raise exception 'NOT_ALLOWED';
   end if;
-  if p_type not in ('student', 'teacher', 'institution')
+  if p_type not in ('student', 'institution')
     or (v_profile.account_type is not null and v_profile.account_type <> p_type) then
     raise exception 'ACCOUNT_TYPE_FIXED';
   end if;
@@ -147,9 +157,6 @@ language sql stable security definer set search_path = '' as $$
     select 1 from public.profiles p
     where p.id = p_user and p.account_status = 'active' and (
       p.account_type = 'admin'
-      or (p.account_type = 'teacher' and exists (
-        select 1 from public.teacher_profiles t
-        where t.user_id = p.id and t.activation_status = 'active'))
       or (p.account_type = 'institution' and exists (
         select 1 from public.institution_profiles i
         where i.user_id = p.id and i.status = 'verified'))
@@ -219,7 +226,7 @@ language sql stable security definer set search_path = '' as $$
     'is_public', p.is_public,
     'can_upload', private.user_can_upload(p.id),
     'onboarded', p.account_type = 'admin' or s.onboarding_completed_at is not null
-      or t.user_id is not null or i.user_id is not null,
+      or i.user_id is not null,
     'student', case when s.user_id is not null then jsonb_build_object(
       'university_id', s.university_id, 'university_name', u.name,
       'college_id', s.college_id, 'college_name', coalesce(c.name, s.college_other),
@@ -230,21 +237,6 @@ language sql stable security definer set search_path = '' as $$
       'slots', jsonb_strip_nulls(jsonb_build_object(
         'MINOR', s.minor_subject_id, 'VAC1', s.vac1_subject_id, 'VAC2', s.vac2_subject_id,
         'MD', s.md_subject_id, 'AEC', s.aec_subject_id, 'SKILL', s.skill_subject_id))) end,
-    'teacher', case when t.user_id is not null then jsonb_build_object(
-      'activation_status', t.activation_status, 'verification_status', t.verification_status,
-      'bio', t.professional_bio,
-      'places', (
-        select jsonb_agg(place) from (
-          select jsonb_build_object(
-            'university_id', ts.university_id, 'university_name', min(tu.name),
-            'college_id', ts.college_id, 'college_other', ts.college_other,
-            'college_name', coalesce(min(tc.name), ts.college_other),
-            'subject_ids', jsonb_agg(ts.subject_id order by ts.subject_id)) as place
-          from public.teacher_subjects ts
-          join public.universities tu on tu.id = ts.university_id
-          left join public.colleges tc on tc.id = ts.college_id
-          where ts.teacher_id = p.id
-          group by ts.university_id, ts.college_id, ts.college_other) places)) end,
     'institution', case when i.user_id is not null then jsonb_build_object(
       'kind', i.kind, 'status', i.status, 'review_note', i.review_note,
       'name', private.institution_name(p.id),
@@ -257,7 +249,6 @@ language sql stable security definer set search_path = '' as $$
   left join public.student_academic_profiles s on s.user_id = p.id
   left join public.universities u on u.id = s.university_id
   left join public.colleges c on c.id = s.college_id
-  left join public.teacher_profiles t on t.user_id = p.id
   left join public.institution_profiles i on i.user_id = p.id
   left join public.universities iu on iu.id = i.university_id
   where p.id = (select auth.uid());
@@ -269,9 +260,6 @@ begin
   perform private.require_admin();
   return jsonb_build_object(
     'pending_review', (select count(*) from public.materials where status = 'pending_review'),
-    'teachers_waiting', (select count(*) from public.teacher_profiles t
-      join public.profiles p on p.id = t.user_id
-      where t.activation_status = 'pending_activation' and p.account_status = 'active'),
     'applications', (select count(*) from public.contributor_applications where status = 'pending'),
     'institutions_waiting', (select count(*) from public.institution_profiles i
       join public.profiles p on p.id = i.user_id
@@ -296,7 +284,7 @@ begin
       join public.subjects s on s.id = m.subject_id
       join public.profiles p on p.id = m.uploader_id
       where m.status = 'published' and m.provenance_status <> 'team_created'
-        and p.account_status = 'active' and p.account_type in ('student', 'teacher', 'institution')
+        and p.account_status = 'active' and p.account_type in ('student', 'institution')
         and (v_viewer is null or not private.is_blocked(v_viewer, p.id))),
     people as (
       select w.uploader_id, (array_agg(w.uploader_display order by w.published_at desc))[1] as name,
@@ -320,6 +308,248 @@ begin
             group by w.subject order by count(*) desc, w.subject limit 3) y))
         order by x.published desc, x.downloads desc, x.name, x.uploader_id) from shown x), '[]')));
 end $$;
+
+create or replace function private.person_card(p_viewer uuid, p_user uuid) returns jsonb
+language sql stable security definer set search_path = '' as $$
+  select jsonb_build_object('id', p.id, 'display_name', p.display_name,
+    'account_type', p.account_type, 'is_verified', p.is_verified or p.account_type = 'admin',
+    'university_name', coalesce(
+      (select u.name from public.student_academic_profiles s
+        join public.universities u on u.id = s.university_id where s.user_id = p.id),
+      (select u.name from public.institution_profiles i
+        join public.universities u on u.id = i.university_id
+        where i.user_id = p.id and i.kind = 'college')),
+    'following', exists (select 1 from public.follows
+      where follower_id = p_viewer and following_id = p.id))
+  from public.profiles p where p.id = p_user;
+$$;
+
+create or replace function private.award_badges(p_user uuid) returns void
+language plpgsql security definer set search_path = '' as $$
+declare
+  v_published int;
+  v_trouble boolean;
+  v_days int;
+  v_helped int;
+begin
+  if not exists (select 1 from public.profiles
+      where id = p_user and account_type = 'student' and account_status = 'active')
+  then return; end if;
+  -- Two changes at once must not both decide on an old count.
+  perform pg_advisory_xact_lock(hashtextextended('badges:' || p_user::text, 0));
+  select count(*) filter (where status = 'published'),
+    coalesce(bool_or(status in ('hidden', 'removed') and reviewed_at > now() - interval '180 days'),
+      false)
+  into v_published, v_trouble
+  from public.materials where uploader_id = p_user;
+  select count(*) into v_days from public.user_active_days where user_id = p_user;
+  -- Answering your own request does not count.
+  select count(*) into v_helped from public.material_requests r
+  join public.materials m on m.id = r.fulfilled_material_id and m.status = 'published'
+  where r.status = 'fulfilled' and m.uploader_id = p_user and r.requester_id <> p_user;
+  insert into public.user_badges (user_id, badge_id)
+  select p_user, d.id from public.badge_definitions d
+  where d.active and d.threshold <= case d.criteria_type
+    when 'published' then v_published
+    when 'published_clean' then case when v_trouble then 0 else v_published end
+    when 'active_days' then v_days
+    when 'requests_helped' then v_helped end
+  on conflict do nothing;
+end $$;
+
+create or replace function public.my_feed(p_as_of timestamptz default null, p_after_score numeric default null,
+  p_after_id uuid default null, p_limit int default 20, p_type text default null,
+  p_semester int default null, p_college uuid default null, p_latest boolean default false)
+returns table (id uuid, slug text, title text, material_type text, semester smallint,
+  exam_year smallint, exam_session text, subject_name text, college_name text,
+  university_name text, uploader_display text, download_count bigint, cursor_at text,
+  score numeric, reasons text[], as_of text, description text, page_count int,
+  like_count bigint, liked boolean, saved boolean, uploader_id uuid, uploader_verified boolean)
+language plpgsql stable security definer set search_path = '' as $$
+#variable_conflict use_column
+declare
+  v_user uuid := private.require_active();
+  v_as_of timestamptz := least(coalesce(p_as_of, now()), now());
+begin
+  return query
+  with me as (
+    select s.university_id, s.college_id, s.semester, s.programme_id, s.major_subject_id as major,
+      array_remove(array[s.minor_subject_id, s.vac1_subject_id, s.vac2_subject_id,
+        s.md_subject_id, s.aec_subject_id, s.skill_subject_id], null) as subjects
+    from public.student_academic_profiles s where s.user_id = v_user),
+  known as (select exists (select 1 from me where major is not null or cardinality(subjects) > 0) as subjects),
+  matched as (
+    select m.*,
+      exists (select 1 from me where me.major = m.subject_id) as by_major,
+      exists (select 1 from me where m.subject_id = any (me.subjects)) as by_subject,
+      exists (select 1 from me where me.semester = m.semester) as by_semester,
+      exists (select 1 from me where me.college_id = m.college_id) as by_college,
+      exists (select 1 from me where me.university_id = m.university_id) as by_university,
+      exists (select 1 from me where me.programme_id = m.programme_id) as by_programme,
+      (private.credited_uploader(m.uploader_id) is not null
+        and m.provenance_status <> 'team_created'
+        and exists (select 1 from public.follows f
+          where f.follower_id = v_user and f.following_id = m.uploader_id)
+        and private.can_see(v_user, m.uploader_id)) as by_following,
+      exists (select 1 from public.material_download_events d
+        where d.user_id = v_user and d.material_id = m.id and d.status = 'started'
+          and d.created_at <= v_as_of) as downloaded
+    from public.materials m
+    where m.status = 'published' and m.published_at <= v_as_of
+      and m.uploader_id is distinct from v_user
+      and (p_type is null or m.material_type = p_type)
+      and (p_semester is null or m.semester = p_semester)
+      and (p_college is null or m.college_id = p_college)
+      and not exists (select 1 from public.material_dismissals x
+        where x.user_id = v_user and x.material_id = m.id)),
+  scored as (
+    select matched.*,
+      (case when p_latest then extract(epoch from published_at) else
+        case when by_major then 45 when by_subject then 35 else 0 end
+        + case when by_semester then 25 else 0 end
+        + case when by_college then 20 when by_university then 12 else 0 end
+        + case when by_programme then 10 else 0 end
+        + case when by_following then 12 else 0 end - case when downloaded then 15 else 0 end
+        + greatest(0, 10 - extract(epoch from v_as_of - published_at) / 86400 / 9)
+        end)::numeric(20, 4) as points
+    from matched, known
+    where p_latest or by_major or by_subject or by_programme or by_following
+      or ((by_college or by_university) and not known.subjects)),
+  page as (
+    select * from scored r
+    where p_after_score is null or (r.points, r.id) < (p_after_score, p_after_id)
+    order by r.points desc, r.id desc
+    limit least(greatest(coalesce(p_limit, 20), 1), 50))
+  select r.id, r.slug, r.title, r.material_type, r.semester, r.exam_year, r.exam_session,
+    s.name, c.name, u.name, r.uploader_display, r.download_count, r.published_at::text, r.points,
+    array_remove(array[
+      case when r.by_major then 'major' when r.by_subject then 'subject' end,
+      case when r.by_semester then 'semester' end,
+      case when r.by_college then 'college' when r.by_university then 'university' end,
+      case when r.by_programme then 'programme' end,
+      case when r.by_following then 'following' end], null),
+    v_as_of::text, r.description, r.page_count::int, r.like_count::bigint,
+    exists (select 1 from public.material_likes l
+      where l.user_id = v_user and l.material_id = r.id),
+    exists (select 1 from public.material_saves k
+      where k.user_id = v_user and k.material_id = r.id),
+    person.id, coalesce(person.is_verified, false)
+  from page r
+  join public.subjects s on s.id = r.subject_id
+  join public.universities u on u.id = r.university_id
+  left join public.colleges c on c.id = r.college_id
+  left join public.profiles person on person.id = private.credited_uploader(r.uploader_id)
+    and r.provenance_status <> 'team_created' and private.can_see(v_user, person.id)
+  order by r.points desc, r.id desc;
+end $$;
+
+drop function public.admin_users(text, text);
+create function public.admin_users(p_query text default null, p_filter text default 'all')
+returns table (id uuid, display_name text, email text, account_type text, account_status text,
+  is_verified boolean, can_upload boolean, created_at timestamptz)
+language plpgsql stable security definer set search_path = '' as $$
+declare
+  v_query text := nullif(lower(btrim(p_query)), '');
+begin
+  perform private.require_admin();
+  return query
+  select p.id, p.display_name, private.mask_email(u.email::text), p.account_type,
+    p.account_status, p.is_verified, private.user_can_upload(p.id),
+    p.created_at
+  from public.profiles p
+  join auth.users u on u.id = p.id
+  where (v_query is null or position(v_query in lower(p.display_name)) > 0
+      or lower(u.email::text) = v_query or p.id::text = v_query)
+    and case p_filter
+      when 'institutions' then p.account_type = 'institution'
+      when 'uploaders' then private.user_can_upload(p.id)
+      when 'suspended' then p.account_status = 'suspended'
+      when 'admins' then p.account_type = 'admin'
+      else true end
+  order by p.created_at desc
+  limit 50;
+end $$;
+
+create or replace function public.admin_user(p_user uuid) returns jsonb
+language plpgsql stable security definer set search_path = '' as $$
+begin
+  perform private.require_admin();
+  return (select jsonb_build_object(
+    'id', p.id, 'display_name', p.display_name, 'email', private.mask_email(u.email::text),
+    'bio', p.bio, 'account_type', p.account_type, 'account_status', p.account_status,
+    'status_reason', p.status_reason, 'is_verified', p.is_verified, 'created_at', p.created_at,
+    'can_upload', private.user_can_upload(p.id),
+    'semester', s.semester,
+    'places', coalesce((select jsonb_agg(x.place order by x.place) from (
+      select un.name || coalesce(', ' || coalesce(c.name, s.college_other), '') as place
+      from public.universities un left join public.colleges c on c.id = s.college_id
+      where un.id = s.university_id
+      union all
+      select private.institution_name(p.id) where p.account_type = 'institution') x), '[]'),
+    'uploads', (select count(*) from public.materials where uploader_id = p.id),
+    'history', coalesce((select jsonb_agg(jsonb_build_object('status', h.new_status,
+        'reason', h.reason, 'at', h.created_at) order by h.created_at desc)
+      from public.user_status_history h where h.user_id = p.id), '[]'))
+  from public.profiles p
+  join auth.users u on u.id = p.id
+  left join public.student_academic_profiles s on s.user_id = p.id
+  where p.id = p_user);
+end $$;
+
+create or replace function public.admin_change_user(p_user uuid, p_change text, p_reason text default null)
+returns void
+language plpgsql security definer set search_path = '' as $$
+declare
+  v public.profiles;
+  v_reason text := nullif(left(btrim(p_reason), 500), '');
+begin
+  perform private.require_admin();
+  select * into v from public.profiles where id = p_user for update;
+  if v.id is null then raise exception 'USER_UNKNOWN'; end if;
+  if v.id = auth.uid() then raise exception 'NOT_YOURSELF'; end if;
+  if v_reason is null
+    and p_change in ('unverify', 'revoke_upload', 'suspend') then
+    raise exception 'REASON_REQUIRED';
+  end if;
+
+  if p_change in ('verify', 'unverify') and v.account_type = 'student' then
+    -- The tick means "we checked this contributor", so only people who can upload may get it.
+    if p_change = 'verify' and not private.user_can_upload(p_user) then
+      raise exception 'CHANGE_NOT_POSSIBLE';
+    end if;
+    update public.profiles set is_verified = p_change = 'verify' where id = p_user;
+  elsif p_change in ('grant_upload', 'revoke_upload') and v.account_type = 'student' then
+    if p_change = 'grant_upload' then
+      insert into public.user_capabilities (user_id, capability, granted_by)
+      values (p_user, 'upload', auth.uid())
+      on conflict (user_id, capability)
+      do update set revoked_at = null, granted_by = auth.uid(), granted_at = now();
+    else
+      update public.user_capabilities set revoked_at = now()
+      where user_id = p_user and capability = 'upload' and revoked_at is null;
+    end if;
+  elsif (p_change = 'suspend' and v.account_status = 'active')
+    or (p_change = 'unsuspend' and v.account_status = 'suspended') then
+    update public.profiles set
+      account_status = case p_change when 'suspend' then 'suspended' else 'active' end,
+      status_reason = case p_change when 'suspend' then v_reason end
+    where id = p_user;
+    insert into public.user_status_history (user_id, old_status, new_status, reason, changed_by)
+    values (p_user, v.account_status,
+      case p_change when 'suspend' then 'suspended' else 'active' end, v_reason, auth.uid());
+  else
+    raise exception 'CHANGE_NOT_POSSIBLE';
+  end if;
+  perform private.audit('user.' || p_change, 'profile', p_user,
+    jsonb_build_object('name', v.display_name, 'reason', v_reason));
+end $$;
+
+-- Nothing refers to these any more, and they are empty (checked at the top).
+drop function public.save_teacher_profile(jsonb, text, boolean);
+drop table public.teacher_subjects;
+drop table public.teacher_profiles;
+drop function private.on_teacher_status();
+delete from public.platform_settings where key = 'teacher_upload_types';
 
 -- Registering ------------------------------------------------------------------------
 
@@ -538,9 +768,8 @@ end $$;
 alter table public.notifications drop constraint notifications_type_check;
 alter table public.notifications add constraint notifications_type_check check (type in (
   'request_fulfilled', 'request_rejected', 'application_approved', 'application_rejected',
-  'teacher_activated', 'teacher_deactivated', 'material_published', 'material_rejected',
-  'material_taken_down', 'material_shared', 'badge_earned', 'institution_verified',
-  'institution_rejected', 'institution_revoked'));
+  'material_published', 'material_rejected', 'material_taken_down', 'material_shared',
+  'badge_earned', 'institution_verified', 'institution_rejected', 'institution_revoked'));
 
 create function private.on_institution_status() returns trigger
 language plpgsql security definer set search_path = '' as $$
@@ -558,10 +787,10 @@ revoke execute on all functions in schema private from public;
 revoke execute on function private.institution_name, private.keep_institution_name,
   private.rename_institution, private.mark_institution_material, private.on_institution_status
   from anon, authenticated;
-revoke execute on function public.save_institution_profile, public.home_institutions,
+revoke execute on function public.admin_users, public.save_institution_profile, public.home_institutions,
   public.admin_institutions, public.admin_review_institution, public.admin_home_list,
   public.admin_show_home_list, public.admin_set_on_home from public, anon, authenticated;
 grant execute on function public.home_institutions to anon, authenticated;
-grant execute on function public.save_institution_profile, public.admin_institutions,
+grant execute on function public.admin_users, public.save_institution_profile, public.admin_institutions,
   public.admin_review_institution, public.admin_home_list, public.admin_show_home_list,
   public.admin_set_on_home to authenticated;

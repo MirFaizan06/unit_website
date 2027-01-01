@@ -4,7 +4,7 @@ import { createDatabase, queryAs, seedSql } from './database';
 
 let db: PGlite;
 let admin: string;
-let teacher: string;
+let helper: string;
 let student: string;
 let details: Record<string, unknown>;
 
@@ -71,37 +71,33 @@ beforeAll(async () => {
 
 beforeEach(async () => {
   admin = await person('admin');
-  teacher = await person('teacher');
+  helper = await person('student');
   student = await person('student');
-  await db.query(
-    `insert into teacher_profiles (user_id, activation_status) values ($1, 'active')`,
-    [teacher],
-  );
+  await db.query(`insert into user_capabilities (user_id, capability) values ($1, 'upload')`, [
+    helper,
+  ]);
 });
 
 describe('uploading', () => {
   it('goes to review, under an unguessable key that names nobody', async () => {
-    const { upload_id, object_key } = await begin(teacher);
+    const { upload_id, object_key } = await begin(helper);
     expect(object_key).toMatch(/^materials\/\d{4}\/[0-9a-f-]{36}\/original\.pdf$/);
-    const first = await service('service_finish_upload', teacher, upload_id, 1000, 'e');
+    const first = await service('service_finish_upload', helper, upload_id, 1000, 'e');
     expect(first).toMatchObject({ status: 'pending_review' });
     // A repeated call must not create a second material.
-    expect(await service('service_finish_upload', teacher, upload_id, 1000, 'e')).toEqual(first);
+    expect(await service('service_finish_upload', helper, upload_id, 1000, 'e')).toEqual(first);
   });
 
   it('is refused to people without permission', async () => {
     await expect(begin(student)).rejects.toThrow('NOT_ALLOWED');
-    await db.query(
-      `update teacher_profiles set activation_status = 'pending_activation' where user_id = $1`,
-      [teacher],
-    );
-    await expect(begin(teacher)).rejects.toThrow('NOT_ALLOWED');
+    await db.query(`update user_capabilities set revoked_at = now() where user_id = $1`, [helper]);
+    await expect(begin(helper)).rejects.toThrow('NOT_ALLOWED');
   });
 
   it('is refused if permission is withdrawn between start and finish', async () => {
-    const { upload_id } = await begin(teacher);
-    await db.query(`update profiles set account_status = 'suspended' where id = $1`, [teacher]);
-    await expect(service('service_finish_upload', teacher, upload_id, 1000, 'e')).rejects.toThrow(
+    const { upload_id } = await begin(helper);
+    await db.query(`update profiles set account_status = 'suspended' where id = $1`, [helper]);
+    await expect(service('service_finish_upload', helper, upload_id, 1000, 'e')).rejects.toThrow(
       'NOT_ALLOWED',
     );
   });
@@ -120,26 +116,26 @@ describe('uploading', () => {
     ['FILE_SIZE', {}, 0, 'application/pdf'],
     ['FILE_TYPE', {}, 1000, 'text/html'],
   ])('refuses with %s: %j', async (code, changes, size, type) => {
-    await expect(begin(teacher, changes, size, type)).rejects.toThrow(code);
+    await expect(begin(helper, changes, size, type)).rejects.toThrow(code);
   });
 
   it('cannot be finished by someone else, late, or with a different size', async () => {
-    const { upload_id } = await begin(teacher);
+    const { upload_id } = await begin(helper);
     await expect(service('service_finish_upload', admin, upload_id, 1000, 'e')).rejects.toThrow(
       'UPLOAD_UNKNOWN',
     );
-    await expect(service('service_finish_upload', teacher, upload_id, 999, 'e')).rejects.toThrow(
+    await expect(service('service_finish_upload', helper, upload_id, 999, 'e')).rejects.toThrow(
       'FILE_SIZE',
     );
     await db.query(`update upload_intents set expires_at = now() - interval '1 second'`);
-    await expect(service('service_finish_upload', teacher, upload_id, 1000, 'e')).rejects.toThrow(
+    await expect(service('service_finish_upload', helper, upload_id, 1000, 'e')).rejects.toThrow(
       'UPLOAD_EXPIRED',
     );
   });
 
   it('has a daily limit', async () => {
-    for (let count = 0; count < 20; count += 1) await begin(teacher);
-    await expect(begin(teacher)).rejects.toThrow('RATE_LIMITED');
+    for (let count = 0; count < 20; count += 1) await begin(helper);
+    await expect(begin(helper)).rejects.toThrow('RATE_LIMITED');
   });
 
   it('labels an admin upload as the team’s, and practice papers as team made', async () => {
@@ -151,13 +147,13 @@ describe('uploading', () => {
   });
 
   it('accepts a title with no Latin letters', async () => {
-    await submit(teacher, { title: 'اردو نوٹس' });
+    await submit(helper, { title: 'اردو نوٹس' });
   });
 });
 
 describe('review', () => {
   it('publishes once, records who did it, and refuses a second decision', async () => {
-    const id = await submit(teacher);
+    const id = await submit(helper);
     await review(admin, id, 'approve');
     expect((await material(id)).status).toBe('published');
     await expect(review(admin, id, 'reject', 'other')).rejects.toThrow('ALREADY_REVIEWED');
@@ -171,17 +167,17 @@ describe('review', () => {
   });
 
   it('needs a reason to reject, and shows it to the uploader only', async () => {
-    const id = await submit(teacher);
+    const id = await submit(helper);
     await expect(review(admin, id, 'reject')).rejects.toThrow('REASON_REQUIRED');
     await review(admin, id, 'reject', 'unreadable');
-    const mine = await queryAs(db, teacher, `select review_reason from my_submissions()`);
+    const mine = await queryAs(db, helper, `select review_reason from my_submissions()`);
     expect(mine.rows).toEqual([{ review_reason: 'unreadable' }]);
     expect((await queryAs(db, student, `select * from my_submissions()`)).rows).toEqual([]);
   });
 
   it('is closed to everyone but admins', async () => {
-    const id = await submit(teacher);
-    for (const user of [teacher, student]) {
+    const id = await submit(helper);
+    for (const user of [helper, student]) {
       await expect(review(user, id, 'approve')).rejects.toThrow('NOT_ALLOWED');
       await expect(queryAs(db, user, `select * from review_queue()`)).rejects.toThrow(
         'NOT_ALLOWED',
@@ -196,7 +192,7 @@ describe('downloading', () => {
   const intent = () => crypto.randomUUID();
 
   it('is refused unless published, and stops when hidden', async () => {
-    const id = await submit(teacher);
+    const id = await submit(helper);
     const prepare = () => service('service_prepare_download', student, id, intent());
     await expect(prepare()).rejects.toThrow('MATERIAL_UNAVAILABLE');
     await review(admin, id, 'approve');
@@ -206,7 +202,7 @@ describe('downloading', () => {
   });
 
   it('is refused to a suspended account', async () => {
-    const id = await submit(teacher);
+    const id = await submit(helper);
     await review(admin, id, 'approve');
     await db.query(`update profiles set account_status = 'suspended' where id = $1`, [student]);
     await expect(service('service_prepare_download', student, id, intent())).rejects.toThrow(
@@ -215,7 +211,7 @@ describe('downloading', () => {
   });
 
   it('counts starts, not permissions, views or retries', async () => {
-    const id = await submit(teacher);
+    const id = await submit(helper);
     await review(admin, id, 'approve');
     const count = async () => Number((await material(id)).download_count);
     const first = intent();
@@ -233,10 +229,10 @@ describe('downloading', () => {
 
     await service('service_download_started', student, intent());
     const other = intent();
-    await service('service_prepare_download', teacher, id, other);
+    await service('service_prepare_download', helper, id, other);
     await service('service_download_started', student, other);
     expect(await count()).toBe(1);
-    await service('service_download_started', teacher, other);
+    await service('service_download_started', helper, other);
     expect(await count()).toBe(2);
   });
 });

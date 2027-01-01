@@ -1,4 +1,4 @@
-import { Award, Download, FileText, GraduationCap, Landmark, Users } from 'lucide-react';
+import { Award, Download, FileText, Landmark, Users } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
 import { Avatar } from '@/components/common/Avatar';
@@ -81,7 +81,6 @@ export function ContributorsPage() {
   const groups = (
     [
       ['institution', Landmark],
-      ['teacher', GraduationCap],
       ['student', Award],
     ] as const
   ).map(([type, icon]) => ({

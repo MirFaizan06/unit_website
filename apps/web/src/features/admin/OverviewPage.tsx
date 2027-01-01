@@ -11,7 +11,6 @@ import { AdminHeading } from './shared';
 const waiting = [
   { key: 'pending_review', to: '/admin/review' },
   { key: 'reports', to: '/admin/reports' },
-  { key: 'teachers_waiting', to: '/admin/people?filter=teachers_waiting' },
   { key: 'applications', to: '/admin/applications' },
   { key: 'institutions_waiting', to: '/admin/institutions' },
 ] as const;

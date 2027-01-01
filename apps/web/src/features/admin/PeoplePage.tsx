@@ -30,9 +30,6 @@ function PersonTags({ person }: { person: Person }) {
       {person.account_status === 'active' ? null : (
         <Tag tone="bad">{t(`admin.accountStatus.${person.account_status}`)}</Tag>
       )}
-      {person.activation_status === 'pending_activation' ? (
-        <Tag tone="wait">{t('admin.waiting')}</Tag>
-      ) : null}
       {person.can_upload ? <Tag tone="good">{t('admin.canUpload')}</Tag> : null}
       {person.is_verified ? <Tag tone="good">{t('admin.verified')}</Tag> : null}
     </span>
@@ -147,8 +144,6 @@ export function PersonPage() {
     />
   );
   const explain = {
-    activate: t('admin.explain.activate'),
-    deactivate: t('admin.explain.deactivate'),
     grant_upload: t('admin.explain.grant_upload'),
     revoke_upload: t('admin.explain.revoke_upload'),
     verify: t('admin.explain.verify'),
@@ -157,7 +152,7 @@ export function PersonPage() {
     unsuspend: t('admin.explain.unsuspend'),
   };
   const suspended = person.account_status === 'suspended';
-  const { activation_status: activation, account_type: type } = person;
+  const { account_type: type } = person;
   return (
     <div className="space-y-6">
       <div>
@@ -180,7 +175,6 @@ export function PersonPage() {
             [t('auth.email'), person.email],
             [t('admin.joined'), format.date(person.created_at)],
             [t('profile.bio'), person.bio],
-            [t('onboarding.teacherBio'), person.professional_bio],
             [t('admin.places'), person.places.join('\n')],
             [
               t('onboarding.semester'),
@@ -208,11 +202,6 @@ export function PersonPage() {
             action('unsuspend', false)
           ) : (
             <>
-              {type === 'teacher'
-                ? activation === 'active'
-                  ? action('deactivate', true)
-                  : action('activate', false)
-                : null}
               {type === 'student'
                 ? person.can_upload
                   ? action('revoke_upload', true)

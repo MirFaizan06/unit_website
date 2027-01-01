@@ -198,9 +198,9 @@ export const en = {
     who: 'How will you use this?',
     student: 'I am a student',
     studentText: 'Find, save and request material.',
-    teacher: 'I am a teacher',
-    teacherText: 'Everything a student can do. You can upload once an admin approves you.',
-    fixed: 'You cannot switch between student and teacher later.',
+    institution: 'We are a university or college',
+    institutionText: 'Share material in the name of your institution, after we check who you are.',
+    fixed: 'This cannot be changed later.',
     semester: 'Semester',
     chooseSemester: 'Choose your semester',
     semesterNumber: 'Semester {{number}}',
@@ -208,14 +208,12 @@ export const en = {
     subjectsHint: 'Add the ones you know. You can leave the rest and fill them in later.',
     chooseSubject: 'Choose a subject',
     searchSubject: 'Search subjects',
-    teachSubjects: 'Subjects you teach here',
     addSubject: 'Add a subject',
     subjectRequired: 'Add at least one subject.',
     removeSubject: 'Remove {{name}}',
     placeNumber: 'College {{number}}',
     addPlace: 'Add another college',
     removePlace: 'Remove',
-    teacherBio: 'About your teaching',
     terms:
       'I will only share material I have the right to share, and I understand this is not an official university service.',
     termsRequired: 'Tick this box to continue.',
@@ -263,10 +261,7 @@ export const en = {
     about: 'About you',
     bio: 'Bio',
     studies: 'Your studies',
-    teaching: 'Where you teach',
     saved: 'Saved.',
-    teacherPending:
-      'An admin still needs to approve your teacher account before you can upload. You can use everything else now.',
   },
   files: {
     adTitle: 'A short ad first',
@@ -442,7 +437,7 @@ export const en = {
   people: {
     findTitle: 'Who are you looking for?',
     findText:
-      'Classmates and teachers who chose to be found will show here. Follow them to see what they publish.',
+      'Classmates and institutions that chose to be found will show here. Follow them to see what they publish.',
     intro: 'New material from people you follow, and new people to find.',
     verified: 'Checked by our team',
     follow: 'Follow',
@@ -531,8 +526,6 @@ export const en = {
       request_rejected: 'Your request “{{request}}” was not accepted. Open it to see why.',
       application_approved: 'You can now upload notes.',
       application_rejected: 'Your request to upload was not accepted.',
-      teacher_activated: 'Your teacher account is approved. You can now upload.',
-      teacher_deactivated: 'The approval of your teacher account was withdrawn.',
       institution_verified: 'Your institution is verified. You can now upload in its name.',
       institution_rejected: 'Your registration was not accepted. Open it to see why.',
       institution_revoked: 'Your verification was withdrawn. Open it to see why.',
@@ -607,7 +600,6 @@ export const en = {
     counts: {
       pending_review: 'Uploads to review',
       reports: 'Open reports',
-      teachers_waiting: 'Teachers waiting for approval',
       applications: 'Students asking to upload',
       institutions_waiting: 'Institutions waiting for a check',
     },
@@ -617,15 +609,13 @@ export const en = {
     show: 'Show',
     filters: {
       all: 'Everything',
-      teachers_waiting: 'Teachers waiting',
-      teachers: 'Teachers',
+      institutions: 'Universities and colleges',
       uploaders: 'Can upload',
       suspended: 'Suspended',
       admins: 'Admins',
     },
     types: {
       student: 'Student',
-      teacher: 'Teacher',
       admin: 'Admin',
       institution: 'University or college',
     },
@@ -640,13 +630,11 @@ export const en = {
     noPersonTitle: 'This person was not found',
     noPersonText: 'The account may have been deleted.',
     joined: 'Joined',
-    places: 'Studies or teaches at',
+    places: 'Place',
     uploads: 'Uploads',
     suspendedFor: 'Suspended because',
     history: 'Suspensions',
     changes: {
-      activate: 'Approve teacher',
-      deactivate: 'Withdraw approval',
       grant_upload: 'Allow uploads',
       revoke_upload: 'Stop uploads',
       verify: 'Mark as verified',
@@ -656,8 +644,6 @@ export const en = {
     },
     materialChanges: { hide: 'Hide', remove: 'Remove', restore: 'Publish again' },
     explain: {
-      activate: 'This teacher can then upload notes for review.',
-      deactivate: 'This teacher can no longer upload. Published material stays.',
       grant_upload: 'This student can then upload notes for review.',
       revoke_upload: 'This student can no longer upload. Published material stays.',
       verify: 'A verified mark will show that you checked who this is.',
@@ -722,8 +708,6 @@ export const en = {
       material_remove: 'Material removed',
       material_restore: 'Material published again',
       material_edit: 'Material details corrected',
-      user_activate: 'Teacher approved',
-      user_deactivate: 'Teacher approval withdrawn',
       user_verify: 'Marked as verified',
       user_unverify: 'Verification removed',
       user_grant_upload: 'Uploads allowed',
@@ -796,8 +780,6 @@ export const en = {
     ownAccount:
       'You are signed in with a personal account. An institution needs its own account, with another email address.',
     signOutFirst: 'Sign out and register',
-    registering: 'Registering a university or college?',
-    notInstitution: 'I am a student or a teacher',
     formTitle: 'Your institution',
     formIntro:
       'We use these details to check your registration. Only our admins see your name, position and message.',
@@ -834,7 +816,7 @@ export const en = {
   contributors: {
     title: 'Thank you',
     intro:
-      'These teachers and students share their work here for free. Every download is someone they helped.',
+      'These students and institutions share their work here for free. Every download is someone they helped.',
     totals: { people: 'People', papers: 'Papers and notes', downloads: 'Downloads' },
     subjects: 'Subjects',
     shared: 'Shared: {{number}}',
@@ -843,10 +825,6 @@ export const en = {
       institution: {
         title: 'Universities and colleges',
         text: 'Thank you for sharing with students in your own name.',
-      },
-      teacher: {
-        title: 'Our teachers',
-        text: 'Thank you for giving your time and your notes beyond the classroom.',
       },
       student: {
         title: 'Our student contributors',
@@ -885,7 +863,7 @@ export const en = {
   },
   home: {
     thanksTitle: 'Made by people who share',
-    thanksText: 'Teachers and students put their work here so others can study with it.',
+    thanksText: 'Students and institutions put their work here so others can study with it.',
     thanksLink: 'Meet the contributors',
     join: 'Create a free account',
     toFeed: 'Go to your feed',
@@ -929,7 +907,7 @@ export const en = {
       },
       notes: {
         name: 'Notes',
-        text: 'From teachers and students',
+        text: 'From students and institutions',
       },
       model: {
         name: 'Model papers',

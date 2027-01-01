@@ -52,18 +52,21 @@ const saveStudent = (input: Student = {}) =>
       input.major ?? null,
     ],
   );
-const saveTeacher = (places: unknown, terms = true) =>
-  queryAs(db, user, `select save_teacher_profile(p_places => $1, p_accept_terms => $2)`, [
-    JSON.stringify(places),
-    terms,
-  ]);
+const saveInstitution = () =>
+  queryAs(
+    db,
+    user,
+    `select save_institution_profile(p_kind => 'college', p_university_id => $1,
+      p_college_id => $2, p_contact_name => 'Asha', p_contact_role => 'Principal',
+      p_authorised => true, p_accept_terms => true)`,
+    [university, college],
+  );
 type Account = {
   account_type: string | null;
   onboarded: boolean | null;
   can_upload: boolean;
   is_verified: boolean;
   student: { college_name: string | null; semester: number; slots: object } | null;
-  teacher: { activation_status: string; verification_status: string; places: object[] } | null;
 };
 const account = async () =>
   (await queryAs<{ a: Account }>(db, user, `select my_account() a`)).rows[0]!.a;
@@ -194,56 +197,16 @@ describe('student onboarding', () => {
   });
 });
 
-describe('teacher onboarding', () => {
-  const place = () => ({
-    university_id: university,
-    college_id: college,
-    subject_ids: subjects.slice(0, 2),
-  });
-
-  it('starts pending, with no upload permission', async () => {
-    await saveTeacher([place(), { ...place(), college_id: null, college_other: 'Unlisted' }]);
-    const saved = await account();
-    expect(saved).toMatchObject({ account_type: 'teacher', onboarded: true, can_upload: false });
-    expect(saved.teacher).toMatchObject({ activation_status: 'pending_activation' });
-    expect(saved.teacher?.places).toHaveLength(2);
-  });
-
-  it.each<[string, () => unknown]>([
-    ['PLACE_REQUIRED', () => []],
-    ['PLACE_REQUIRED', () => ({})],
-    ['SUBJECT_REQUIRED', () => [{ ...place(), subject_ids: [] }]],
-    ['SUBJECT_INVALID', () => [{ ...place(), subject_ids: [college] }]],
-    ['UNIVERSITY_REQUIRED', () => [{ ...place(), university_id: null }]],
-  ])('refuses with %s', async (code, places) => {
-    await expect(saveTeacher(places())).rejects.toThrow(code);
-  });
-
-  it('removes the tick when a verified teacher changes college, not when nothing changed', async () => {
-    await saveTeacher([place()]);
-    await db.query(
-      `update teacher_profiles set activation_status = 'active', verification_status = 'verified' where user_id = $1`,
-      [user],
-    );
-    await db.query(`update profiles set is_verified = true where id = $1`, [user]);
-    await saveTeacher([place()]);
-    expect((await account()).is_verified).toBe(true);
-    await saveTeacher([{ ...place(), college_id: null, college_other: 'Moved' }]);
-    const saved = await account();
-    expect(saved.is_verified).toBe(false);
-    expect(saved.teacher).toMatchObject({
-      activation_status: 'active',
-      verification_status: 'pending',
-    });
-  });
-});
-
 describe('account type', () => {
   it('cannot be changed after it is chosen', async () => {
     await saveStudent();
+    await expect(saveInstitution()).rejects.toThrow('ACCOUNT_TYPE_FIXED');
+  });
+
+  it('can no longer be teacher', async () => {
     await expect(
-      saveTeacher([{ university_id: university, college_id: college, subject_ids: subjects }]),
-    ).rejects.toThrow('ACCOUNT_TYPE_FIXED');
+      db.query(`update profiles set account_type = 'teacher' where id = $1`, [user]),
+    ).rejects.toThrow(/check constraint/);
   });
 
   it('cannot be claimed directly, and admin is refused inside the function too', async () => {

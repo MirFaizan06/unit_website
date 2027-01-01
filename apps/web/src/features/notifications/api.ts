@@ -12,8 +12,6 @@ const notification = z.object({
     'request_rejected',
     'application_approved',
     'application_rejected',
-    'teacher_activated',
-    'teacher_deactivated',
     'institution_verified',
     'institution_rejected',
     'institution_revoked',

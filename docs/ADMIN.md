@@ -11,8 +11,10 @@ Open Admin. The overview shows what is waiting.
    - a scanned textbook or paid course material
    - a paper from an exam that has not finished
    - anything that asks you to click a link, enable something or enter a password
-3. **People, teachers waiting.** Check that the person teaches there, for example on the college's
-   website, before approving. Mark someone as verified only when you are certain who they are.
+3. **Institutions.** A university or college that wants to upload in its own name waits here. Find its
+   phone number or email address on its own website, not in the registration, and ask there whether
+   this person acts for it. Verify only after a clear yes. An address such as Gmail proves nothing.
+   **Home page list** on the same page decides which names visitors see on the home page.
 
 Files are checked for size and for being a real PDF. They are **not** scanned for viruses, so a
 person looking at each file is the protection. Open files in the browser, not in a PDF program.

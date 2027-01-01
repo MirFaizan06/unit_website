@@ -4,7 +4,7 @@ import { createDatabase, demoSql, queryAs, seedSql } from './database';
 
 let db: PGlite;
 let admin: string;
-let teacher: string;
+let helper: string;
 let student: string;
 let subject: string;
 
@@ -52,9 +52,8 @@ beforeAll(async () => {
 }, 60_000);
 beforeEach(async () => {
   admin = await person('admin');
-  teacher = await person('teacher');
+  helper = await person('student');
   student = await person('student');
-  await db.query(`insert into teacher_profiles (user_id) values ($1)`, [teacher]);
 });
 
 it('closes every admin function to everyone else', async () => {
@@ -68,7 +67,7 @@ it('closes every admin function to everyone else', async () => {
   await db.query(`update profiles set account_status = 'suspended' where id = $1`, [suspended]);
   for (const { name, args } of rows) {
     const nulls = Array.from({ length: args }, () => null);
-    for (const user of [student, teacher, suspended]) {
+    for (const user of [student, helper, suspended]) {
       await expect(call(user, name, ...nulls), name).rejects.toThrow('NOT_ALLOWED');
     }
     await expect(call(null, name, ...nulls), name).rejects.toThrow(/permission denied/);
@@ -92,34 +91,34 @@ it('gives browsers no direct way into the new tables or the audit log', async ()
 });
 
 describe('people', () => {
-  it('activates a teacher, and takes uploading away again', async () => {
-    expect(await canUpload(teacher)).toBe(false);
-    await change('activate', teacher, null);
-    expect(await canUpload(teacher)).toBe(true);
-    await expect(change('deactivate', teacher, ' ')).rejects.toThrow('REASON_REQUIRED');
-    await change('deactivate', teacher);
-    expect(await canUpload(teacher)).toBe(false);
+  it('lets a student upload, and takes it away again', async () => {
+    expect(await canUpload(helper)).toBe(false);
+    await change('grant_upload', helper, null);
+    expect(await canUpload(helper)).toBe(true);
+    await expect(change('revoke_upload', helper, ' ')).rejects.toThrow('REASON_REQUIRED');
+    await change('revoke_upload', helper);
+    expect(await canUpload(helper)).toBe(false);
     expect(await lastAudit()).toMatchObject({
-      action: 'user.deactivate',
+      action: 'user.revoke_upload',
       admin: 'admin',
       metadata: { reason: 'because' },
     });
   });
 
   it('suspends with a reason the person can read, and keeps the history', async () => {
-    await change('activate', teacher, null);
-    await change('suspend', teacher, 'Uploaded private papers');
-    expect(await canUpload(teacher)).toBe(false);
-    const own = await queryAs(db, teacher, `select status_reason from profiles where id = $1`, [
-      teacher,
+    await change('grant_upload', helper, null);
+    await change('suspend', helper, 'Uploaded private papers');
+    expect(await canUpload(helper)).toBe(false);
+    const own = await queryAs(db, helper, `select status_reason from profiles where id = $1`, [
+      helper,
     ]);
     expect(own.rows).toEqual([{ status_reason: 'Uploaded private papers' }]);
-    await change('unsuspend', teacher, null);
-    expect(await canUpload(teacher)).toBe(true);
+    await change('unsuspend', helper, null);
+    expect(await canUpload(helper)).toBe(true);
     const [row] = await call<{ admin_user: { history: unknown[]; status_reason: null } }>(
       admin,
       'admin_user',
-      teacher,
+      helper,
     );
     expect(row?.admin_user.history).toHaveLength(2);
     expect(row?.admin_user.status_reason).toBeNull();
@@ -127,10 +126,11 @@ describe('people', () => {
 
   it('refuses changes that make no sense, and changes to yourself', async () => {
     await expect(change('suspend', admin)).rejects.toThrow('NOT_YOURSELF');
+    const institution = await person('institution');
     for (const [what, user] of [
-      ['activate', student],
-      ['grant_upload', teacher],
-      ['unsuspend', teacher],
+      ['grant_upload', institution],
+      ['verify', institution],
+      ['unsuspend', helper],
       ['verify', student],
       ['make_admin', student],
     ] as const) {
@@ -189,7 +189,7 @@ describe('contributor applications', () => {
   });
 
   it('is for students, with a real reason and subject', async () => {
-    await expect(apply(teacher)).rejects.toThrow('NOT_ALLOWED');
+    await expect(apply(await person('institution'))).rejects.toThrow('NOT_ALLOWED');
     await expect(apply(student, 'please')).rejects.toThrow('DETAILS_INVALID');
     await expect(apply(student, reason, [])).rejects.toThrow('DETAILS_INVALID');
     await expect(apply(student, reason, [student])).rejects.toThrow('SUBJECT_INVALID');
@@ -208,7 +208,7 @@ describe('reports', () => {
     const material = await published();
     await report(student, material);
     await report(student, material);
-    await report(teacher, material, 'misleading');
+    await report(helper, material, 'misleading');
     const ids = await openIds(material);
     expect(ids).toHaveLength(2);
     await call(admin, 'admin_resolve_report', ids[0], true, 'Seen');

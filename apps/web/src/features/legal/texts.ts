@@ -17,7 +17,7 @@ export const legalTexts: Record<Locale, Record<LegalPageName, LegalText>> = {
           title: 'What we keep about you',
           points: [
             'Your name, email address and password. The password is stored only in scrambled form, so nobody here can read it.',
-            'Students: university, college, course, semester and subjects. Teachers: where and what they teach.',
+            'Students: university, college, course, semester and subjects. Universities and colleges: the institution, its website, the name and position of the person who registered it, and what they write to help us check it.',
             'What you do here: uploads, downloads, saved material, likes, follows, blocks, requests, reports, applications to upload, material you send to someone, and the days you were active, which count towards badges.',
             'A bio, if you write one.',
             'We do not ask for your date of birth, phone number or home address, and we do not keep what you search for.',
@@ -36,9 +36,10 @@ export const legalTexts: Record<Locale, Record<LegalPageName, LegalText>> = {
           title: 'Who can see it',
           points: [
             'Your profile is private until you make it public. A public profile shows your name, bio, university, badges and published material to signed-in members. Your email, semester and subjects are never shown there.',
-            'If something you upload is published, your name is shown with it and on the contributors page, also to visitors who are not signed in. The contributors page also says whether you are a student or a teacher, and counts your published material and its downloads.',
+            'If something you upload is published, your name is shown with it and on the contributors page, also to visitors who are not signed in. The contributors page also says whether you are a student or an institution, and counts your published material and its downloads.',
             'When you send material to someone, or follow someone, they can see your name.',
             'Admins can see your profile and studies, and part of your email address. Their changes are logged.',
+            'When we have verified a university or college, its name is shown to everyone as a member, and its profile is open to signed-in members until it chooses otherwise. Only admins see who registered it and the full email address, and they may write to that address to check the registration.',
             'We hand information to an authority only when the law requires it.',
           ],
         },
@@ -218,7 +219,7 @@ export const legalTexts: Record<Locale, Record<LegalPageName, LegalText>> = {
           title: 'ہم آپ کے بارے میں کیا رکھتے ہیں',
           points: [
             'آپ کا نام، ای میل اور پاس ورڈ۔ پاس ورڈ ایسی شکل میں محفوظ ہوتا ہے کہ یہاں کوئی اسے پڑھ نہیں سکتا۔',
-            'طلبہ: یونیورسٹی، کالج، کورس، سمسٹر اور مضامین۔ اساتذہ: وہ کہاں اور کیا پڑھاتے ہیں۔',
+            'طلبہ: یونیورسٹی، کالج، کورس، سمسٹر اور مضامین۔ یونیورسٹیاں اور کالج: ادارہ، اس کی ویب سائٹ، رجسٹر کرنے والے کا نام اور عہدہ، اور جانچ میں مدد کے لیے لکھی گئی بات۔',
             'یہاں آپ کی سرگرمی: اپ لوڈ، ڈاؤن لوڈ، محفوظ مواد، پسند، فالو، بلاک، درخواستیں، شکایات، اپ لوڈ کی اجازت کی درخواست، کسی کو بھیجا گیا مواد، اور وہ دن جب آپ نے سائٹ استعمال کی، جو بیج کے لیے گنے جاتے ہیں۔',
             'آپ کا تعارف، اگر آپ لکھیں۔',
             'ہم تاریخِ پیدائش، فون نمبر یا گھر کا پتہ نہیں مانگتے، اور یہ محفوظ نہیں کرتے کہ آپ نے کیا تلاش کیا۔',
@@ -237,9 +238,10 @@ export const legalTexts: Record<Locale, Record<LegalPageName, LegalText>> = {
           title: 'اسے کون دیکھ سکتا ہے',
           points: [
             'آپ کا پروفائل نجی رہتا ہے جب تک آپ خود اسے عام نہ کریں۔ عام پروفائل میں سائن اِن ارکان کو آپ کا نام، تعارف، یونیورسٹی، بیج اور شائع شدہ مواد نظر آتا ہے۔ ای میل، سمسٹر اور مضامین وہاں کبھی نہیں دکھائے جاتے۔',
-            'اگر آپ کا اپ لوڈ شائع ہو جائے تو اس کے ساتھ اور معاونین کے صفحے پر آپ کا نام سب کو نظر آتا ہے، ان کو بھی جو سائن اِن نہیں۔ معاونین کے صفحے پر یہ بھی لکھا ہوتا ہے کہ آپ طالب علم ہیں یا استاد، اور آپ کے شائع شدہ مواد اور اس کے ڈاؤن لوڈ کی تعداد۔',
+            'اگر آپ کا اپ لوڈ شائع ہو جائے تو اس کے ساتھ اور معاونین کے صفحے پر آپ کا نام سب کو نظر آتا ہے، ان کو بھی جو سائن اِن نہیں۔ معاونین کے صفحے پر یہ بھی لکھا ہوتا ہے کہ آپ طالب علم ہیں یا ادارہ، اور آپ کے شائع شدہ مواد اور اس کے ڈاؤن لوڈ کی تعداد۔',
             'جب آپ کسی کو مواد بھیجتے یا فالو کرتے ہیں تو اسے آپ کا نام نظر آ سکتا ہے۔',
             'ایڈمن آپ کا پروفائل، تعلیمی معلومات اور ای میل کا کچھ حصہ دیکھ سکتے ہیں۔ ان کی تبدیلیوں کا ریکارڈ رکھا جاتا ہے۔',
+            'کسی یونیورسٹی یا کالج کی تصدیق کے بعد اس کا نام رکن کے طور پر سب کو نظر آتا ہے، اور اس کا پروفائل سائن اِن ارکان دیکھ سکتے ہیں جب تک ادارہ اسے بند نہ کرے۔ اسے رجسٹر کرنے والے کا نام اور پورا ای میل پتہ صرف ایڈمن دیکھتے ہیں، اور جانچ کے لیے اس پتے پر لکھ سکتے ہیں۔',
             'ہم کسی سرکاری ادارے کو معلومات صرف تب دیتے ہیں جب قانون اس کا تقاضا کرے۔',
           ],
         },

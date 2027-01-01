@@ -45,9 +45,8 @@ export function useAdminAction() {
 
 const overview = z.object({
   pending_review: z.coerce.number(),
-  teachers_waiting: z.coerce.number(),
   applications: z.coerce.number(),
-  institutions_waiting: z.coerce.number().default(0),
+  institutions_waiting: z.coerce.number(),
   reports: z.coerce.number(),
   published: z.coerce.number(),
   contributors: z.coerce.number(),
@@ -57,23 +56,20 @@ export const useOverview = () => useAdminQuery('admin_overview', {}, overview);
 
 export const peopleFilters = [
   'all',
-  'teachers_waiting',
-  'teachers',
+  'institutions',
   'uploaders',
   'suspended',
   'admins',
 ] as const;
 export type PeopleFilter = (typeof peopleFilters)[number];
-const accountType = z.enum(['student', 'teacher', 'admin', 'institution']).nullable();
+const accountType = z.enum(['student', 'institution', 'admin']).nullable();
 const accountStatus = z.enum(['active', 'suspended', 'deleted']);
-const activation = z.enum(['pending_activation', 'active', 'inactive', 'suspended']).nullable();
 const person = z.object({
   id: z.string(),
   display_name: z.string(),
   email: z.string().nullable(),
   account_type: accountType,
   account_status: accountStatus,
-  activation_status: activation,
   is_verified: z.boolean(),
   can_upload: z.boolean(),
   created_at: z.string(),
@@ -81,7 +77,6 @@ const person = z.object({
 export type Person = z.infer<typeof person>;
 const personDetail = person.extend({
   bio: z.string().nullable(),
-  professional_bio: z.string().nullable(),
   status_reason: z.string().nullable(),
   semester: z.number().nullable(),
   places: z.array(z.string()),

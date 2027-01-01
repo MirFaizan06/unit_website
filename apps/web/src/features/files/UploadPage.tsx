@@ -1,11 +1,8 @@
-import { Upload } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
-import { EmptyState } from '@/components/common/EmptyState';
 import { Notice } from '@/components/common/Notice';
 import { PageHeader } from '@/components/common/PageHeader';
 import { PageLoading } from '@/components/common/PageLoading';
-import { Button } from '@/components/ui/button';
 import { useAccount } from '@/features/auth/context';
 import { ContributorApplication } from '@/features/community/ContributorApplication';
 import { InstitutionStatus } from '@/features/institutions/InstitutionStatus';
@@ -89,21 +86,6 @@ export function UploadPage() {
   }
   if (!account.can_upload && account.institution) {
     return <InstitutionStatus institution={account.institution} />;
-  }
-  if (!account.can_upload) {
-    return (
-      <EmptyState
-        icon={Upload}
-        page
-        title={t('files.noAccessTitle')}
-        text={t('profile.teacherPending')}
-        action={
-          <Button asChild>
-            <Link to="/explore">{t('home.browseAll')}</Link>
-          </Button>
-        }
-      />
-    );
   }
   return (
     <div className="max-w-2xl space-y-10">

@@ -4,7 +4,7 @@ import { createDatabase, demoSql, queryAs, seedSql } from './database';
 
 let db: PGlite;
 let admin: string;
-let teacher: string;
+let other: string;
 let student: string;
 let target: Record<
   'id' | 'slug' | 'university_id' | 'college_id' | 'subject_id' | 'semester',
@@ -54,7 +54,7 @@ beforeAll(async () => {
 
 beforeEach(async () => {
   admin = await person('admin');
-  teacher = await person('teacher');
+  other = await person('student');
   student = await person('student');
   await db.query(
     `insert into student_academic_profiles (user_id, university_id, college_id, semester,
@@ -156,17 +156,11 @@ describe('feed', () => {
     await db.query(`update materials set status = 'published' where id = $1`, [second!.id]);
   });
 
-  it('follows what a teacher teaches, and leaves out their own uploads', async () => {
-    expect(await feed(teacher)).toEqual([]);
-    await db.query(`insert into teacher_profiles (user_id) values ($1)`, [teacher]);
-    await db.query(
-      `insert into teacher_subjects (teacher_id, university_id, subject_id) values ($1, $2, $3)`,
-      [teacher, target.university_id, target.subject_id],
-    );
-    const before = await feed(teacher);
-    expect(before[0]!.reasons).toEqual(['subject', 'university']);
-    await db.query(`update materials set uploader_id = $1 where id = $2`, [teacher, before[0]!.id]);
-    expect((await feed(teacher)).map((row) => row.id)).not.toContain(before[0]!.id);
+  it('leaves out their own uploads', async () => {
+    const first = (await feed(student))[0]!.id;
+    await db.query(`update materials set uploader_id = $1 where id = $2`, [student, first]);
+    expect((await feed(student)).map((row) => row.id)).not.toContain(first);
+    await db.query(`update materials set uploader_id = null where id = $1`, [first]);
   });
 });
 
@@ -177,12 +171,10 @@ describe('saved material', () => {
     await call(student, 'set_saved', target.id, true);
     await call(student, 'set_saved', target.id, true);
     expect(await saved(student)).toEqual([target.id]);
-    expect(await saved(teacher)).toEqual([]);
+    expect(await saved(other)).toEqual([]);
     await db.query(`update materials set status = 'hidden' where id = $1`, [target.id]);
     expect(await saved(student)).toEqual([]);
-    await expect(call(teacher, 'set_saved', target.id, true)).rejects.toThrow(
-      'MATERIAL_UNAVAILABLE',
-    );
+    await expect(call(other, 'set_saved', target.id, true)).rejects.toThrow('MATERIAL_UNAVAILABLE');
     await db.query(`update materials set status = 'published' where id = $1`, [target.id]);
     await call(student, 'set_saved', target.id, false);
     expect(await saved(student)).toEqual([]);
@@ -212,7 +204,7 @@ describe('requests', () => {
 
   it('shows others what is missing, but not who asked or what they wrote', async () => {
     const id = await ask(student);
-    const seen = (await list(teacher, 'open')).find((row) => row.id === id)!;
+    const seen = (await list(other, 'open')).find((row) => row.id === id)!;
     expect(seen).toMatchObject({ mine: false, details: null });
     expect(Object.keys(seen).join()).not.toMatch(/requester/);
     expect((await list(student, 'mine'))[0]).toMatchObject({ id, details: 'Roll 42 asked me' });
@@ -232,7 +224,7 @@ describe('requests', () => {
     const id = await ask(student);
     const answer = (user: string, slug: string) =>
       call(user, 'resolve_request', id, 'fulfilled', slug, null);
-    await expect(answer(teacher, target.slug)).rejects.toThrow('NOT_ALLOWED');
+    await expect(answer(other, target.slug)).rejects.toThrow('NOT_ALLOWED');
     const { rows } = await db.query<{ slug: string }>(
       `select slug from materials where status = 'published' and subject_id <> $1 limit 1`,
       [target.subject_id],
@@ -253,14 +245,14 @@ describe('requests', () => {
     await expect(resolve(student, 'rejected', 'x')).rejects.toThrow('NOT_ALLOWED');
     await expect(resolve(admin, 'rejected')).rejects.toThrow('REASON_REQUIRED');
     await resolve(student, 'closed');
-    expect((await list(teacher, 'open')).map((row) => row.id)).not.toContain(id);
+    expect((await list(other, 'open')).map((row) => row.id)).not.toContain(id);
   });
 
   it('points out what already exists', async () => {
     await ask(student);
     const [row] = await call<{
       request_suggestions: { materials: { slug: string }[]; requests: unknown[] };
-    }>(teacher, 'request_suggestions', target.university_id, target.subject_id, target.semester);
+    }>(other, 'request_suggestions', target.university_id, target.subject_id, target.semester);
     expect(row!.request_suggestions.materials.map((item) => item.slug)).toContain(target.slug);
     expect(row!.request_suggestions.requests.length).toBeGreaterThan(0);
   });

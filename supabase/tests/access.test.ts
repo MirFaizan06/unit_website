@@ -17,20 +17,18 @@ const id = (name: string) => ids[name]!;
 beforeAll(async () => {
   db = await createDatabase();
   await db.exec(seedSql());
-  for (const name of ['asha', 'bilal', 'teacher', 'admin', 'suspended', 'open']) await signUp(name);
+  for (const name of ['asha', 'bilal', 'helper', 'admin', 'suspended', 'open']) await signUp(name);
   await signUp('forger', { account_type: 'admin', role: 'admin', is_verified: true });
   await db.query(`update profiles set account_type = 'student' where id = any($1)`, [
-    [id('asha'), id('bilal'), id('suspended'), id('open')],
+    [id('asha'), id('bilal'), id('suspended'), id('open'), id('helper')],
   ]);
   await db.query(`update profiles set account_type = 'admin' where id = $1`, [id('admin')]);
-  await db.query(`update profiles set account_type = 'teacher' where id = $1`, [id('teacher')]);
   await db.query(`update profiles set is_public = true where id = any($1)`, [
     [id('open'), id('suspended')],
   ]);
   await db.query(`update profiles set account_status = 'suspended' where id = $1`, [
     id('suspended'),
   ]);
-  await db.query(`insert into teacher_profiles (user_id) values ($1)`, [id('teacher')]);
   await db.query(
     `insert into student_academic_profiles (user_id, semester) values ($1, 1), ($2, 3)`,
     [id('asha'), id('bilal')],
@@ -84,13 +82,13 @@ describe('protected profile fields', () => {
 
   it.each([
     `insert into user_capabilities (user_id, capability) values (auth.uid(), 'upload')`,
-    `insert into teacher_profiles (user_id, activation_status) values (auth.uid(), 'active')`,
-    `update teacher_profiles set activation_status = 'active'`,
+    `insert into institution_profiles (user_id, status) values (auth.uid(), 'verified')`,
+    `update institution_profiles set status = 'verified'`,
     `update student_academic_profiles set semester = 2`,
     `insert into profiles (id, display_name) values (gen_random_uuid(), 'x')`,
     `delete from profiles`,
   ])('direct write is refused: %s', async (sql) => {
-    await expect(queryAs(db, id('teacher'), sql)).rejects.toThrow(/permission denied/);
+    await expect(queryAs(db, id('helper'), sql)).rejects.toThrow(/permission denied/);
   });
 });
 
@@ -135,14 +133,6 @@ describe('upload permission', () => {
         `select (my_account() ->> 'can_upload')::boolean can_upload`,
       )
     ).rows[0]?.can_upload;
-
-  it('follows teacher activation, and stops as soon as it is withdrawn', async () => {
-    expect(await canUpload('teacher')).toBe(false);
-    await db.query(`update teacher_profiles set activation_status = 'active'`);
-    expect(await canUpload('teacher')).toBe(true);
-    await db.query(`update teacher_profiles set activation_status = 'suspended'`);
-    expect(await canUpload('teacher')).toBe(false);
-  });
 
   it('follows a student grant, and stops when it is revoked', async () => {
     expect(await canUpload('bilal')).toBe(false);

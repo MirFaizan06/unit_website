@@ -25,22 +25,3 @@ export async function saveStudentProfile(input: StudentInput) {
   });
   if (error) throw error;
 }
-
-export type TeacherInput = {
-  places: { place: Place; subjectIds: string[] }[];
-  bio: string;
-  acceptTerms: boolean;
-};
-
-export async function saveTeacherProfile(input: TeacherInput) {
-  const { error } = await requireSupabase().rpc('save_teacher_profile', {
-    p_places: input.places.map(({ place, subjectIds }) => ({
-      university_id: place.universityId,
-      ...collegeColumns(place),
-      subject_ids: subjectIds,
-    })),
-    p_bio: input.bio,
-    p_accept_terms: input.acceptTerms,
-  });
-  if (error) throw error;
-}

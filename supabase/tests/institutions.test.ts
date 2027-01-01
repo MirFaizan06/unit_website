@@ -141,8 +141,8 @@ describe('registering', () => {
     expect((await home()).colleges.find((item) => item.name === collegeName)?.member).toBe(false);
   });
 
-  it('keeps students and teachers what they are', async () => {
-    for (const type of ['student', 'teacher', 'admin']) {
+  it('keeps students and admins what they are', async () => {
+    for (const type of ['student', 'admin']) {
       await expect(register(await person(type)), type).rejects.toThrow('ACCOUNT_TYPE_FIXED');
     }
     await register(account);

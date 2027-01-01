@@ -1,4 +1,4 @@
-/** Where someone studies or teaches. */
+/** Where someone studies. */
 export type Place = {
   universityId: string | null;
   college:

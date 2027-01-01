@@ -34,7 +34,7 @@ const accountSchema = z.object({
   id: z.string(),
   display_name: z.string(),
   bio: z.string().nullable(),
-  account_type: z.enum(['student', 'teacher', 'admin', 'institution']).nullable(),
+  account_type: z.enum(['student', 'institution', 'admin']).nullable(),
   account_status: z.enum(['active', 'suspended', 'deleted']),
   is_verified: z.boolean(),
   is_public: z.boolean(),
@@ -53,19 +53,7 @@ const accountSchema = z.object({
       slots: z.partialRecord(z.enum(slotCodes), z.string()),
     })
     .nullable(),
-  teacher: z
-    .object({
-      activation_status: z.enum(['pending_activation', 'active', 'inactive', 'suspended']),
-      verification_status: z.enum(['not_verified', 'pending', 'verified', 'revoked']),
-      bio: z.string().nullable(),
-      places: z
-        .array(place.extend({ subject_ids: z.array(z.string()) }))
-        .nullable()
-        .transform((value) => value ?? []),
-    })
-    .nullable(),
-  // Missing while the database is older than the app.
-  institution: institution.nullish().transform((value) => value ?? null),
+  institution: institution.nullable(),
 });
 export type Account = z.infer<typeof accountSchema>;
 

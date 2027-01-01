@@ -51,7 +51,7 @@ beforeAll(async () => {
   await db.exec(demoSql());
   await db.query(`update materials set uploader_id = null`);
   open = await person('Asha', 'student', true);
-  hidden = await person('Bilal', 'teacher', false);
+  hidden = await person('Bilal', 'institution', false);
   await publish(open, 'Asha', 1);
   await publish(hidden, 'Bilal', 2);
 }, 60_000);

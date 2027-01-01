@@ -52,7 +52,8 @@ Netlify works the same way with `netlify.toml`. For Cloudflare Workers, fill in 
 
 - [ ] Sign up with a new address, confirm the email, finish the profile.
 - [ ] Reset a password.
-- [ ] As a teacher: upload a PDF. As admin: open it, approve it. As a student: download it.
+- [ ] Register an institution with a second address. As admin: verify it in Admin, Institutions. As the
+      institution: upload a PDF. As admin: open it, approve it. As a student: download it.
 - [ ] Rename a picture to `.pdf` and upload it. It must be refused.
 - [ ] Open a material signed out. The page shows, the download asks to sign in.
 - [ ] Send a material link in WhatsApp. The preview shows its title.

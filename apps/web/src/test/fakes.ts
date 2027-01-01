@@ -23,7 +23,6 @@ export const studentAccount: Account = {
     major_name: 'Botany',
     slots: {},
   },
-  teacher: null,
   institution: null,
 };
 export const newAccount: Account = {
