@@ -6,7 +6,8 @@ import { i18n } from '@/i18n';
 window.scrollTo = vi.fn();
 // Patient enough for a busy computer. A passing test is no slower.
 configure({ asyncUtilTimeout: 8000 });
-// jsdom has no layout, so it lacks these. The searchable dropdown calls both.
+// jsdom has no layout, so it lacks these. The dropdowns call them.
+Element.prototype.hasPointerCapture = () => false;
 Element.prototype.scrollIntoView = () => undefined;
 globalThis.ResizeObserver = class {
   observe() {}

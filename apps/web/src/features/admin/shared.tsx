@@ -8,6 +8,7 @@ import { controlClass, Field } from '@/components/forms/Field';
 import { Button } from '@/components/ui/button';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { cn } from '@/lib/utils';
+import { Select } from '@/components/ui/select';
 
 export function AdminHeading({ title, text }: { title: string; text?: string }) {
   usePageTitle(title);
@@ -99,19 +100,13 @@ export function ReasonAction({
       {options ? (
         <Field label={t('files.reason')}>
           {(props) => (
-            <select
+            <Select
               {...props}
-              className={controlClass}
+              groups={[{ options: options.map((item) => ({ id: item.value, name: item.label })) }]}
               value={option}
-              onChange={(event) => setOption(event.target.value)}
-            >
-              <option value="">{t('files.chooseReason')}</option>
-              {options.map((item) => (
-                <option key={item.value} value={item.value}>
-                  {item.label}
-                </option>
-              ))}
-            </select>
+              onSelect={setOption}
+              placeholder={t('files.chooseReason')}
+            />
           )}
         </Field>
       ) : null}

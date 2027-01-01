@@ -5,6 +5,7 @@ import { Link, useNavigate } from 'react-router';
 import { Avatar } from '@/components/common/Avatar';
 import { EmptyState } from '@/components/common/EmptyState';
 import { Button } from '@/components/ui/button';
+import { Combobox } from '@/components/ui/combobox';
 import { brand } from '@/config/brand';
 import { isConnected } from '@/features/auth/api';
 import { useAuth } from '@/features/auth/context';
@@ -30,15 +31,16 @@ function HeroSearch() {
   const { t } = useTranslation();
   const navigate = useNavigate();
   const universities = useUniversities();
+  const [university, setUniversity] = useState<string | null>(null);
+  const chosen = universities.data?.find((item) => item.slug === university)?.name;
 
   function handleSearch(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
     const wanted = new URLSearchParams();
-    for (const name of ['q', 'university']) {
-      const value = String(form.get(name) ?? '').trim();
-      if (value) wanted.set(name, value);
-    }
+    const q = String(form.get('q') ?? '').trim();
+    if (q) wanted.set('q', q);
+    if (university) wanted.set('university', university);
     void navigate(wanted.size > 0 ? `/explore?${wanted}` : '/explore');
   }
   const pill = 'h-12 min-w-0 rounded-full border-0 bg-card text-[0.9375rem] text-foreground';
@@ -53,19 +55,21 @@ function HeroSearch() {
         placeholder={t('common.search')}
         className={cn(pill, 'flex-1 px-5 text-start placeholder:text-muted-foreground')}
       />
-      <select
-        name="university"
-        defaultValue=""
-        aria-label={t('place.university')}
-        className={cn(pill, 'w-28 truncate ps-4 font-semibold sm:w-36')}
-      >
-        <option value="">{t('place.university')}</option>
-        {universities.data?.map((item) => (
-          <option key={item.id} value={item.slug}>
-            {item.name}
-          </option>
-        ))}
-      </select>
+      <Combobox
+        aria-label={[t('place.university'), chosen].filter(Boolean).join(': ')}
+        className={cn(pill, 'w-28 shrink-0 ps-4 pe-3 font-semibold min-[22rem]:w-34 sm:w-40')}
+        groups={[
+          {
+            options: (universities.data ?? []).map((item) => ({ id: item.slug, name: item.name })),
+          },
+        ]}
+        value={university}
+        placeholder={t('place.university')}
+        searchPlaceholder={t('place.searchUniversity')}
+        clearLabel={t('catalogue.any')}
+        onSelect={setUniversity}
+        onClear={() => setUniversity(null)}
+      />
       <Button type="submit" variant="dark" className="max-sm:size-12 max-sm:px-0">
         <Search aria-hidden className="sm:hidden" />
         <span className="max-sm:sr-only">{t('common.search')}</span>

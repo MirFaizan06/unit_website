@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button';
 import { errorKey } from '@/features/auth/errors';
 import { TypeBadge } from '@/features/catalogue/TypeBadge';
 import { usePageTitle } from '@/hooks/usePageTitle';
+import { Select } from '@/components/ui/select';
 import {
   fetchReviewFile,
   reviewMaterial,
@@ -145,19 +146,20 @@ function ReviewItem({ item, onDone }: { item: WaitingMaterial; onDone: (text: st
         <div className="mt-5 grid gap-4 border-t pt-5 sm:grid-cols-2">
           <Field label={t('files.reason')} hint={t('files.reasonHint')}>
             {(props) => (
-              <select
+              <Select
                 {...props}
-                className={controlClass}
+                groups={[
+                  {
+                    options: reviewReasons.map((item) => ({
+                      id: item,
+                      name: t(`files.reasons.${item}`),
+                    })),
+                  },
+                ]}
                 value={reason}
-                onChange={(event) => setReason(event.target.value as ReviewReason | '')}
-              >
-                <option value="">{t('files.chooseReason')}</option>
-                {reviewReasons.map((value) => (
-                  <option key={value} value={value}>
-                    {t(`files.reasons.${value}`)}
-                  </option>
-                ))}
-              </select>
+                onSelect={(id) => setReason(id as ReviewReason | '')}
+                placeholder={t('files.chooseReason')}
+              />
             )}
           </Field>
           <Field label={t('files.note')} hint={t('forms.optional')}>

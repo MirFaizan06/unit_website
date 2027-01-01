@@ -4,10 +4,11 @@ import { Link, useParams, useSearchParams } from 'react-router';
 import { EmptyState } from '@/components/common/EmptyState';
 import { Notice } from '@/components/common/Notice';
 import { PageLoading } from '@/components/common/PageLoading';
-import { controlClass, Field, TextField } from '@/components/forms/Field';
+import { Field, TextField } from '@/components/forms/Field';
 import { Button } from '@/components/ui/button';
 import { useAccount } from '@/features/auth/context';
 import { useFormat } from '@/features/files/format';
+import { Select } from '@/components/ui/select';
 import {
   peopleFilters,
   useAdminAction,
@@ -66,18 +67,19 @@ export function PeoplePage() {
         />
         <Field label={t('admin.show')}>
           {(props) => (
-            <select
+            <Select
               {...props}
-              className={controlClass}
+              groups={[
+                {
+                  options: peopleFilters.map((item) => ({
+                    id: item,
+                    name: t(`admin.filters.${item}`),
+                  })),
+                },
+              ]}
               value={filter}
-              onChange={(event) => update('filter', event.target.value)}
-            >
-              {peopleFilters.map((item) => (
-                <option key={item} value={item}>
-                  {t(`admin.filters.${item}`)}
-                </option>
-              ))}
-            </select>
+              onSelect={(id) => update('filter', id)}
+            />
           )}
         </Field>
       </div>

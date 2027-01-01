@@ -1,10 +1,11 @@
 import { useState, type SubmitEvent } from 'react';
 import { useTranslation } from 'react-i18next';
-import { controlClass, Field, TextField } from '@/components/forms/Field';
+import { Field, TextField } from '@/components/forms/Field';
 import { Button } from '@/components/ui/button';
 import { Combobox } from '@/components/ui/combobox';
 import { matchesSearch } from '@/features/taxonomy/search';
 import { useUniversities } from '@/features/taxonomy/api';
+import { Select } from '@/components/ui/select';
 import {
   listTables,
   useAdminAction,
@@ -184,21 +185,22 @@ export function ListsPage() {
       <div className="mb-5 grid gap-4 sm:grid-cols-[14rem_minmax(0,1fr)]">
         <Field label={t('admin.list')}>
           {(props) => (
-            <select
+            <Select
               {...props}
-              className={controlClass}
+              groups={[
+                {
+                  options: (Object.keys(listTables) as ListKind[]).map((item) => ({
+                    id: item,
+                    name: t(`admin.kinds.${item}`),
+                  })),
+                },
+              ]}
               value={kind}
-              onChange={(event) => {
-                setKind(event.target.value as ListKind);
+              onSelect={(id) => {
+                setKind(id as ListKind);
                 setOpen(null);
               }}
-            >
-              {(Object.keys(listTables) as ListKind[]).map((item) => (
-                <option key={item} value={item}>
-                  {t(`admin.kinds.${item}`)}
-                </option>
-              ))}
-            </select>
+            />
           )}
         </Field>
         <TextField

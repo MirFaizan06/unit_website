@@ -8,6 +8,7 @@ import { useAuth } from '@/features/auth/context';
 import { errorKey } from '@/features/auth/errors';
 import { requireSupabase } from '@/lib/supabase';
 import { cn } from '@/lib/utils';
+import { Select } from '@/components/ui/select';
 
 const reasons = [
   'wrong_details',
@@ -64,19 +65,15 @@ export function ReportForm({ materialId }: { materialId: string }) {
       </div>
       <Field label={t('report.what')}>
         {(props) => (
-          <select
+          <Select
             {...props}
-            className={controlClass}
+            groups={[
+              { options: reasons.map((item) => ({ id: item, name: t(`report.reasons.${item}`) })) },
+            ]}
             value={reason}
-            onChange={(event) => setReason(event.target.value)}
-          >
-            <option value="">{t('files.chooseReason')}</option>
-            {reasons.map((value) => (
-              <option key={value} value={value}>
-                {t(`report.reasons.${value}`)}
-              </option>
-            ))}
-          </select>
+            onSelect={setReason}
+            placeholder={t('files.chooseReason')}
+          />
         )}
       </Field>
       <Field label={t('report.details')} hint={t('forms.optional')}>

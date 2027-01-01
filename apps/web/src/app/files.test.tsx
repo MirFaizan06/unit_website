@@ -6,6 +6,7 @@ import type * as authApi from '@/features/auth/api';
 import { runAdStep } from '@/features/files/adGate';
 import { en } from '@/i18n/en';
 import { studentAccount } from '@/test/fakes';
+import { choose } from '@/test/choose';
 import { Providers } from './Providers';
 import { routes } from './routes';
 
@@ -265,11 +266,13 @@ describe('upload page', () => {
     await user.click(screen.getByRole('checkbox', { name: en.catalogue.wholeUniversity }));
     await user.click(screen.getByRole('combobox', { name: en.catalogue.subject }));
     await user.click(await screen.findByRole('option', { name: 'Botany' }));
-    await user.selectOptions(screen.getByLabelText(en.onboarding.semester), '3');
+    await choose(screen.getByLabelText(en.onboarding.semester), 'Semester 3');
     await user.click(screen.getByRole('checkbox', { name: en.files.permission }));
     await user.click(screen.getByRole('button', { name: en.files.submit }));
     expect(await screen.findByText(en.files.sent)).toBeInTheDocument();
     expect(paths()).toEqual(['uploads/prepare', 'uploads/complete']);
+    // The next file is often for the same course.
+    expect(screen.getByLabelText(en.onboarding.semester)).toHaveTextContent('Semester 3');
     expect(sentFiles).toEqual([file]);
     expect(calls[0]?.body).toMatchObject({
       contentType: 'application/pdf',
@@ -335,9 +338,9 @@ describe('review page', () => {
     await userEvent.click(await screen.findByRole('button', { name: en.files.reject }));
     const send = screen.getByRole('button', { name: en.files.confirmReject });
     expect(send).toBeDisabled();
-    await userEvent.selectOptions(
+    await choose(
       screen.getByRole('combobox', { name: en.files.reason }),
-      'unreadable',
+      en.files.reasons.unreadable,
     );
     await userEvent.click(send);
     await waitFor(() =>
