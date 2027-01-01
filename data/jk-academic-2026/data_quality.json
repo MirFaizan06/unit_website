@@ -1,0 +1,43 @@
+{
+  "dataset_status": "research_seed_not_certified_complete",
+  "as_of": "2026-12-26",
+  "target_academic_session": "2026-27",
+  "geography": "Union Territory of Jammu and Kashmir; Ladakh excluded",
+  "coverage_summary": {
+    "government_college_directory_entries": 140,
+    "division_counts_in_directorate_browse": {
+      "Jammu Division": 70,
+      "Kashmir Division": 70
+    },
+    "additional_special_institutions": 10,
+    "universities_and_awarding_bodies": 14,
+    "verified_relationship_rows": 18,
+    "regional_subject_catalogue_entries": 69,
+    "total_unique_institution_records": 150
+  },
+  "known_gaps": [
+    "No exhaustive AISHE institution export for J&K was captured in this run.",
+    "Non-government affiliated college names are not fully enumerated in this package; University of Jammu CDC reports 82 non-government affiliated colleges but the summary page does not list all names.",
+    "Professional/standalone institutions across all regulators (AICTE, NMC, DCI, PCI, INC, BCI, COA, NCTE, NCISM, etc.) are not exhaustively inventoried.",
+    "Most individual institution profiles have not yet been extracted, so district, address, AISHE code, official URL, stream/programme offerings and exact subject lists remain null or empty.",
+    "Regional subject catalogue does not prove that any given subject is offered by every college.",
+    "Semester-wise syllabus maps are not populated because they require current university/college syllabus PDFs and programme-specific curriculum regulations.",
+    "Current affiliation of many colleges is not asserted where only historical or partial evidence was available.",
+    "Autonomy is session-bounded and must be checked against the UGC validity dates and institution notices."
+  ],
+  "count_discrepancies": {
+    "directorate_course_browse": "70 colleges per division",
+    "older_directorate_directory_snapshot": "72 Jammu and 73 Kashmir reported in earlier page snapshot",
+    "handling": "Do not reconcile by inventing or silently dropping entries. Treat current browse list as the 2026-27 browse snapshot and queue count differences for source review."
+  },
+  "recommended_next_ingestion": [
+    "Download full AISHE HEI dataset/export for Jammu and Kashmir and reconcile AISHE codes.",
+    "Extract the full Directorate college directory profiles individually and enrich every record.",
+    "Import current University of Jammu CDC affiliated college lists (government and non-government).",
+    "Import University of Kashmir affiliated college list, including private/professional colleges.",
+    "Verify Cluster University constituent relationships and current cohort transition rules from both universities.",
+    "Import UGC autonomous college records and validity windows for J&K.",
+    "Enumerate all universities and standalone institutions from UGC/AISHE and regulator directories.",
+    "Import approved 2026-27 programmes and syllabi per institution, then normalize stream/subject/semester offerings."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "academic_session": "2026-27",
+  "offerings": [
+    {
+      "id": "cluj-pg-med",
+      "institution_id": "cluster-univ-jammu",
+      "programme_name": "M.Ed.",
+      "level": "postgraduate",
+      "duration_years": 2,
+      "source_ids": [
+        "SRC-CLUJ-PROGRAMMES-2026"
+      ],
+      "verification_status": "official_2026_admission_page"
+    },
+    {
+      "id": "cluj-integrated-physics",
+      "institution_id": "cluster-univ-jammu",
+      "programme_name": "Five-Year Integrated UG-PG in Physics",
+      "level": "integrated",
+      "duration_years": 5,
+      "subject": "Physics",
+      "source_ids": [
+        "SRC-CLUJ-PROGRAMMES-2026"
+      ],
+      "verification_status": "official_2026_admission_page"
+    },
+    {
+      "id": "cluj-integrated-chemistry",
+      "institution_id": "cluster-univ-jammu",
+      "programme_name": "Five-Year Integrated UG-PG in Chemistry",
+      "level": "integrated",
+      "duration_years": 5,
+      "subject": "Chemistry",
+      "source_ids": [
+        "SRC-CLUJ-PROGRAMMES-2026"
+      ],
+      "verification_status": "official_2026_admission_page"
+    },
+    {
+      "id": "cluj-dyd",
+      "institution_id": "cluster-univ-jammu",
+      "programme_name": "Design Your Degree (DYD)",
+      "level": "undergraduate",
+      "duration_years": 4,
+      "source_ids": [
+        "SRC-CLUJ-PROGRAMMES-2026"
+      ],
+      "verification_status": "official_2026_admission_page"
+    },
+    {
+      "id": "cluj-itep-ba-bed",
+      "institution_id": "cluster-univ-jammu",
+      "programme_name": "B.A.-B.Ed. Foundational Stage (ITEP)",
+      "level": "integrated_teacher_education",
+      "duration_years": 4,
+      "source_ids": [
+        "SRC-CLUJ-PROGRAMMES-2026"
+      ],
+      "verification_status": "official_2026_admission_page"
+    },
+    {
+      "id": "cluj-integrated-bed-med",
+      "institution_id": "cluster-univ-jammu",
+      "programme_name": "Three-Year Integrated B.Ed.-M.Ed.",
+      "level": "integrated_teacher_education",
+      "duration_years": 3,
+      "source_ids": [
+        "SRC-CLUJ-PROGRAMMES-2026"
+      ],
+      "verification_status": "official_2026_admission_page"
+    }
+  ],
+  "note": "Only programme rows directly visible in the cited 2026 admission page are included. This is not a complete university or constituent-college offering catalogue."
+}

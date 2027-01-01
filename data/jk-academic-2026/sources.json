@@ -1,0 +1,174 @@
+{
+  "sources": [
+    {
+      "id": "SRC-JK-DIR-COURSES-2026",
+      "publisher": "Directorate of Colleges, Higher Education Department, Government of Jammu and Kashmir",
+      "title": "Explore Courses & Colleges, Academic Session 2026–27",
+      "url": "https://www.directorcollegesjk.in/authusers/CourseListPublic.aspx?AspxAutoDetectCookieSupport=1",
+      "accessed_on": "2026-12-26",
+      "supports": [
+        "government_degree_college_directory",
+        "regional_course_and_subject_catalog",
+        "academic_session_2026_27"
+      ],
+      "limitations": [
+        "Directory page lists 70 colleges per division in its current browse view; counts differ from other directory snapshots.",
+        "The page's course browse list is a regional catalogue and must not be interpreted as every listed subject being offered by every college.",
+        "Individual course availability must be checked on each college profile."
+      ],
+      "confidence": "official_primary"
+    },
+    {
+      "id": "SRC-JK-DIR-PROFILES",
+      "publisher": "Directorate of Colleges, Higher Education Department, Government of Jammu and Kashmir",
+      "title": "College Directory and individual college profiles",
+      "url": "https://www.directorcollegesjk.in/authusers/collegeprofilepublic.aspx?AspxAutoDetectCookieSupport=1",
+      "accessed_on": "2026-12-26",
+      "supports": [
+        "college_profile_metadata",
+        "some_major_minor_offerings",
+        "some_university_relationships",
+        "AISHE_codes_when_published"
+      ],
+      "limitations": [
+        "The directory page was indexed but not fully extractable in this research run; per-college records require profile-by-profile verification."
+      ],
+      "confidence": "official_primary"
+    },
+    {
+      "id": "SRC-JK-ADMISSIONS-2026",
+      "publisher": "Directorate of Colleges, Higher Education Department, Government of Jammu and Kashmir",
+      "title": "Centralised Admission Portal, 2026–27",
+      "url": "https://www.jkadmissions.in/",
+      "accessed_on": "2026-12-26",
+      "supports": [
+        "2026_27_participating_universities_and_autonomous_colleges",
+        "district_wise_admission_participation"
+      ],
+      "limitations": [
+        "District-wise counts are not a full institution census; participating list is narrower than all higher education institutions."
+      ],
+      "confidence": "official_primary"
+    },
+    {
+      "id": "SRC-AISHE-DIRECTORY",
+      "publisher": "Ministry of Education, Government of India / AISHE",
+      "title": "Higher Education Institution Directory",
+      "url": "https://dashboard.aishe.gov.in/hedirectory",
+      "accessed_on": "2026-12-26",
+      "supports": [
+        "institution_type_taxonomy",
+        "university_college_standalone_categories"
+      ],
+      "limitations": [
+        "A complete downloadable J&K extract was not captured in this package; use AISHE live directory for authoritative national census and AISHE IDs."
+      ],
+      "confidence": "official_primary"
+    },
+    {
+      "id": "SRC-UGC-AUTONOMOUS",
+      "publisher": "University Grants Commission",
+      "title": "Autonomous Colleges List",
+      "url": "https://www.ugc.gov.in/colleges/Autonomous_Colleges_list",
+      "accessed_on": "2026-12-26",
+      "supports": [
+        "autonomous_college_status",
+        "autonomy_validity",
+        "affiliating_university_as_reported_by_UGC"
+      ],
+      "limitations": [
+        "UGC list includes historical validity periods; expired or future validity must be evaluated against current session and college-specific notices."
+      ],
+      "confidence": "official_primary"
+    },
+    {
+      "id": "SRC-KU-AFFILIATED",
+      "publisher": "University of Kashmir",
+      "title": "Colleges under the jurisdiction of University of Kashmir",
+      "url": "https://www.kashmiruniversity.ac.in/Colleges.aspx",
+      "accessed_on": "2026-12-26",
+      "supports": [
+        "kashmir_university_affiliated_colleges"
+      ],
+      "limitations": [
+        "Public page extraction returned a partial district list in this research run; do not infer omitted colleges are unaffiliated."
+      ],
+      "confidence": "official_primary"
+    },
+    {
+      "id": "SRC-CUS-CONSTITUENTS",
+      "publisher": "Cluster University of Srinagar",
+      "title": "About Cluster University of Srinagar / constituent colleges",
+      "url": "https://www.cusrinagar.edu.in/Home/AboutCUS",
+      "accessed_on": "2026-12-26",
+      "supports": [
+        "five_constituent_colleges",
+        "independent_degree_awarding_university_relationship",
+        "legacy_transition_note"
+      ],
+      "limitations": [
+        "The page contains historical transition context; verify current cohort-specific awarder/affiliation rules before student-facing use."
+      ],
+      "confidence": "official_primary"
+    },
+    {
+      "id": "SRC-JU-COLLEGES-2024",
+      "publisher": "University of Jammu, College Development Council",
+      "title": "List of Government Colleges affiliated to University of Jammu (2024–25 PDF)",
+      "url": "https://jammuuniversity.ac.in/sites/default/files/inline-files/NEWLIST2024-25%20%28Affiliated%20Colleges%29.pdf",
+      "accessed_on": "2026-12-26",
+      "supports": [
+        "government_and_professional_college_inventory_snapshot",
+        "streams_and_selected_courses_snapshot"
+      ],
+      "limitations": [
+        "2024–25 snapshot is not sufficient to assert 2026–27 current affiliation; use as historical evidence only until reconciled with current profile."
+      ],
+      "confidence": "official_primary_historical"
+    },
+    {
+      "id": "SRC-JU-CDC",
+      "publisher": "University of Jammu, College Development Council",
+      "title": "College Development Council and affiliated college totals",
+      "url": "https://www.jammuuniversity.ac.in/college-development-council",
+      "accessed_on": "2026-12-26",
+      "supports": [
+        "government_and_non_government_affiliated_college_category_counts"
+      ],
+      "limitations": [
+        "Summary totals do not enumerate all institution names in the captured page."
+      ],
+      "confidence": "official_primary"
+    },
+    {
+      "id": "SRC-CLUSTER-ACT",
+      "publisher": "Government of Jammu and Kashmir",
+      "title": "Cluster Universities Act, 2016",
+      "url": "https://enyayasarathi.jk.gov.in/jklawData/StaActs/Cluster%20Universities%20Act%2C%202016.pdf",
+      "accessed_on": "2026-12-26",
+      "supports": [
+        "constituent_college_legal_relationships_for_both_cluster_universities",
+        "phased_deaffiliation_and_transition_context"
+      ],
+      "limitations": [
+        "Act establishes legal framework; current student cohort and current affiliation still need operational verification."
+      ],
+      "confidence": "official_primary"
+    },
+    {
+      "id": "SRC-CLUJ-PROGRAMMES-2026",
+      "publisher": "Cluster University of Jammu",
+      "title": "CLUJET 2026 Programme Information",
+      "url": "https://admissions.clujammu.ac.in/programmes.php",
+      "accessed_on": "2026-12-26",
+      "supports": [
+        "selected_2026_programme_names_and_durations",
+        "current_admission_programme_categories"
+      ],
+      "limitations": [
+        "Captured page exposes selected programmes and does not provide a complete college-by-college subject/semester catalogue."
+      ],
+      "confidence": "official_primary"
+    }
+  ]
+}

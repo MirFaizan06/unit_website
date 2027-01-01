@@ -1,0 +1,19 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "academic-files",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "r2_buckets": [{ "binding": "BUCKET", "bucket_name": "academic-resources-app" }],
+  // Requests one person may make in a minute. The database has daily and hourly limits as well.
+  "ratelimits": [
+    { "name": "REQUESTS", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } },
+  ],
+  // Not secret. Set the secrets with "npx wrangler secret put NAME":
+  //   SUPABASE_SECRET_KEY, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY
+  "vars": {
+    "SUPABASE_URL": "https://raybdekvzplomdlukxgb.supabase.co",
+    "R2_ACCOUNT_ID": "676f68f809f059385b015f884e4e1140",
+    "R2_BUCKET_NAME": "academic-resources-app",
+    "APP_ALLOWED_ORIGINS": "http://localhost:5173,https://academic-resource-platform-eta.vercel.app",
+  },
+}

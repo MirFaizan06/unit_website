@@ -1,0 +1,5385 @@
+{
+  "institutions": [
+    {
+      "id": "jk-jammu-gcw-bhagwati-nagar",
+      "name": "GCW Bhagwati Nagar",
+      "display_name": "GCW Bhagwati Nagar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gcw-gandhi-nagar",
+      "name": "GCW Gandhi Nagar",
+      "display_name": "GCW Gandhi Nagar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gcw-kathua",
+      "name": "GCW Kathua",
+      "display_name": "GCW Kathua",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gcw-parade",
+      "name": "Government College for Women, Parade Ground, Jammu",
+      "display_name": "Government College for Women, Parade Ground, Jammu",
+      "institution_category": "college",
+      "institution_type": "autonomous_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "UGC_autonomy_validity_listed_to_2026_27",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-DIR-PROFILES",
+        "SRC-JK-ADMISSIONS-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      },
+      "notes": "UGC autonomy list records University of Jammu affiliation and autonomy validity through 2026–27; confirm current renewal."
+    },
+    {
+      "id": "jk-jammu-gcw-udhampur",
+      "name": "GCW Udhampur",
+      "display_name": "GCW Udhampur",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-akhnoor",
+      "name": "GDC Akhnoor",
+      "display_name": "GDC Akhnoor",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-bani",
+      "name": "GDC Bani",
+      "display_name": "GDC Bani",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-banihal",
+      "name": "GDC Banihal",
+      "display_name": "GDC Banihal",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-basholi",
+      "name": "GDC Basholi",
+      "display_name": "GDC Basholi",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-batote",
+      "name": "GDC Batote",
+      "display_name": "GDC Batote",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-bhaderwah",
+      "name": "GDC Bhaderwah",
+      "display_name": "GDC Bhaderwah",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-billawar",
+      "name": "GDC Billawar",
+      "display_name": "GDC Billawar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-bishnah",
+      "name": "GDC Bishnah",
+      "display_name": "GDC Bishnah",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-budhal",
+      "name": "GDC Budhal",
+      "display_name": "GDC Budhal",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-chatroo",
+      "name": "GDC Chatroo",
+      "display_name": "GDC Chatroo",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-chenani",
+      "name": "GDC Chenani",
+      "display_name": "GDC Chenani",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-darhal",
+      "name": "GDC Darhal",
+      "display_name": "GDC Darhal",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-dharmari",
+      "name": "GDC Dharmari",
+      "display_name": "GDC Dharmari",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-doda",
+      "name": "GDC Doda",
+      "display_name": "GDC Doda",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-doongi",
+      "name": "GDC Doongi",
+      "display_name": "GDC Doongi",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-dudu-basatgarh",
+      "name": "GDC Dudu Basatgarh",
+      "display_name": "GDC Dudu Basatgarh",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-ghagwal",
+      "name": "GDC Ghagwal",
+      "display_name": "GDC Ghagwal",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-gool",
+      "name": "GDC Gool",
+      "display_name": "GDC Gool",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-hiranagar",
+      "name": "GDC Hiranagar",
+      "display_name": "GDC Hiranagar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-jindrah",
+      "name": "GDC Jindrah",
+      "display_name": "GDC Jindrah",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-jourian",
+      "name": "GDC Jourian",
+      "display_name": "GDC Jourian",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-kalakote",
+      "name": "GDC Kalakote",
+      "display_name": "GDC Kalakote",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-kastigarh",
+      "name": "GDC Kastigarh",
+      "display_name": "GDC Kastigarh",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-katra",
+      "name": "GDC Katra",
+      "display_name": "GDC Katra",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-khour",
+      "name": "GDC Khour",
+      "display_name": "GDC Khour",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-kilhotran",
+      "name": "GDC Kilhotran",
+      "display_name": "GDC Kilhotran",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-kishtwar",
+      "name": "GDC Kishtwar",
+      "display_name": "GDC Kishtwar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-kotranka",
+      "name": "GDC Kotranka",
+      "display_name": "GDC Kotranka",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-kunjwani",
+      "name": "GDC Kunjwani",
+      "display_name": "GDC Kunjwani",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-mahanpur",
+      "name": "GDC Mahanpur",
+      "display_name": "GDC Mahanpur",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-mahore",
+      "name": "GDC Mahore",
+      "display_name": "GDC Mahore",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-majalta",
+      "name": "GDC Majalta",
+      "display_name": "GDC Majalta",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-mandi",
+      "name": "GDC Mandi",
+      "display_name": "GDC Mandi",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-marh",
+      "name": "GDC Marh",
+      "display_name": "GDC Marh",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-marheen",
+      "name": "GDC Marheen",
+      "display_name": "GDC Marheen",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-marwah",
+      "name": "GDC Marwah",
+      "display_name": "GDC Marwah",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-mendhar",
+      "name": "GDC Mendhar",
+      "display_name": "GDC Mendhar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-nagrota",
+      "name": "GDC Nagrota",
+      "display_name": "GDC Nagrota",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-neeli-nallah",
+      "name": "GDC Neeli Nallah",
+      "display_name": "GDC Neeli Nallah",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-noweshra",
+      "name": "GDC Noweshra",
+      "display_name": "GDC Noweshra",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-padder",
+      "name": "GDC Padder",
+      "display_name": "GDC Padder",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-paloura",
+      "name": "GDC Paloura",
+      "display_name": "GDC Paloura",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-poonch",
+      "name": "GDC Poonch",
+      "display_name": "GDC Poonch",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-pouni",
+      "name": "GDC Pouni",
+      "display_name": "GDC Pouni",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-purmandal",
+      "name": "GDC Purmandal",
+      "display_name": "GDC Purmandal",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-rs-pura",
+      "name": "GDC RS Pura",
+      "display_name": "GDC RS Pura",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-rajouri",
+      "name": "GDC Rajouri",
+      "display_name": "GDC Rajouri",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-ramban",
+      "name": "GDC Ramban",
+      "display_name": "GDC Ramban",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-ramgarh",
+      "name": "GDC Ramgarh",
+      "display_name": "GDC Ramgarh",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-ramkote",
+      "name": "GDC Ramkote",
+      "display_name": "GDC Ramkote",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-ramnagar",
+      "name": "GDC Ramnagar",
+      "display_name": "GDC Ramnagar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-reasi",
+      "name": "GDC Reasi",
+      "display_name": "GDC Reasi",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-samba",
+      "name": "GDC Samba",
+      "display_name": "GDC Samba",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-sidhra",
+      "name": "GDC Sidhra",
+      "display_name": "GDC Sidhra",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-sunderbani",
+      "name": "GDC Sunderbani",
+      "display_name": "GDC Sunderbani",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-surankote",
+      "name": "GDC Surankote",
+      "display_name": "GDC Surankote",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-thanamandi",
+      "name": "GDC Thanamandi",
+      "display_name": "GDC Thanamandi",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-thathri",
+      "name": "GDC Thathri",
+      "display_name": "GDC Thathri",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-ukhral",
+      "name": "GDC Ukhral",
+      "display_name": "GDC Ukhral",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdc-vijaypur",
+      "name": "GDC Vijaypur",
+      "display_name": "GDC Vijaypur",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdcb-kathua",
+      "name": "GDCB Kathua",
+      "display_name": "GDCB Kathua",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gdcb-udhampur",
+      "name": "GDCB Udhampur",
+      "display_name": "GDCB Udhampur",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-ggm-science-college",
+      "name": "GGM Science College",
+      "display_name": "GGM Science College",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gmam-college",
+      "name": "GMAM College",
+      "display_name": "GMAM College",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-spmr-college",
+      "name": "SPMR College",
+      "display_name": "SPMR College",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-amar-singh-college",
+      "name": "Amar Singh College",
+      "display_name": "Amar Singh College",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gcoe-srinagar",
+      "name": "GCOE Srinagar",
+      "display_name": "GCOE Srinagar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gcw-anantnag",
+      "name": "GCW Anantnag",
+      "display_name": "GCW Anantnag",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gcw-baramulla",
+      "name": "GCW Baramulla",
+      "display_name": "GCW Baramulla",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gcw-kupwara",
+      "name": "GCW Kupwara",
+      "display_name": "GCW Kupwara",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gcw-ma-road-srinagar",
+      "name": "GCW MA Road Srinagar",
+      "display_name": "GCW MA Road Srinagar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gcw-nawakadal",
+      "name": "GCW Nawakadal",
+      "display_name": "GCW Nawakadal",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gcw-pulwama",
+      "name": "GCW Pulwama",
+      "display_name": "GCW Pulwama",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gcw-sopore",
+      "name": "GCW Sopore",
+      "display_name": "GCW Sopore",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-aishmuqam",
+      "name": "GDC Aishmuqam",
+      "display_name": "GDC Aishmuqam",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-ajas",
+      "name": "GDC Ajas",
+      "display_name": "GDC Ajas",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-awantipora",
+      "name": "GDC Awantipora",
+      "display_name": "GDC Awantipora",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-bandipora",
+      "name": "GDC Bandipora",
+      "display_name": "GDC Bandipora",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-beerwah",
+      "name": "GDC Beerwah",
+      "display_name": "GDC Beerwah",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-bemina",
+      "name": "GDC Bemina",
+      "display_name": "GDC Bemina",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-bijbehara",
+      "name": "GDC Bijbehara",
+      "display_name": "GDC Bijbehara",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-bomai",
+      "name": "GDC Bomai",
+      "display_name": "GDC Bomai",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-boniyar",
+      "name": "GDC Boniyar",
+      "display_name": "GDC Boniyar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-budgam",
+      "name": "GDC Budgam",
+      "display_name": "GDC Budgam",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-chadoora",
+      "name": "GDC Chadoora",
+      "display_name": "GDC Chadoora",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-charisharief",
+      "name": "GDC Charisharief",
+      "display_name": "GDC Charisharief",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-dh-pora",
+      "name": "GDC DH Pora",
+      "display_name": "GDC DH Pora",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-dangiwacha",
+      "name": "GDC Dangiwacha",
+      "display_name": "GDC Dangiwacha",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-dooru",
+      "name": "GDC Dooru",
+      "display_name": "GDC Dooru",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-eidgah",
+      "name": "GDC Eidgah",
+      "display_name": "GDC Eidgah",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-frisal",
+      "name": "GDC Frisal",
+      "display_name": "GDC Frisal",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-ganderbal",
+      "name": "GDC Ganderbal",
+      "display_name": "GDC Ganderbal",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-gurez",
+      "name": "GDC Gurez",
+      "display_name": "GDC Gurez",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-hadipora",
+      "name": "GDC Hadipora",
+      "display_name": "GDC Hadipora",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-hajin",
+      "name": "GDC Hajin",
+      "display_name": "GDC Hajin",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-handwara",
+      "name": "GDC Handwara",
+      "display_name": "GDC Handwara",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-hyderpora",
+      "name": "GDC Hyderpora",
+      "display_name": "GDC Hyderpora",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-kangan",
+      "name": "GDC Kangan",
+      "display_name": "GDC Kangan",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-khansahib",
+      "name": "GDC Khansahib",
+      "display_name": "GDC Khansahib",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-kilam",
+      "name": "GDC Kilam",
+      "display_name": "GDC Kilam",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-kokernag",
+      "name": "GDC Kokernag",
+      "display_name": "GDC Kokernag",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-kralpora",
+      "name": "GDC Kralpora",
+      "display_name": "GDC Kralpora",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-kreeri",
+      "name": "GDC Kreeri",
+      "display_name": "GDC Kreeri",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-kulgam",
+      "name": "GDC Kulgam",
+      "display_name": "GDC Kulgam",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-langate",
+      "name": "GDC Langate",
+      "display_name": "GDC Langate",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-larnoo",
+      "name": "GDC Larnoo",
+      "display_name": "GDC Larnoo",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-magam",
+      "name": "GDC Magam",
+      "display_name": "GDC Magam",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-mattan",
+      "name": "GDC Mattan",
+      "display_name": "GDC Mattan",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-pampore",
+      "name": "GDC Pampore",
+      "display_name": "GDC Pampore",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-pattan",
+      "name": "GDC Pattan",
+      "display_name": "GDC Pattan",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-qazigund",
+      "name": "GDC Qazigund",
+      "display_name": "GDC Qazigund",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-rajpora",
+      "name": "GDC Rajpora",
+      "display_name": "GDC Rajpora",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-shopian",
+      "name": "GDC Shopian",
+      "display_name": "GDC Shopian",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-sogam",
+      "name": "GDC Sogam",
+      "display_name": "GDC Sogam",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-soibugh",
+      "name": "GDC Soibugh",
+      "display_name": "GDC Soibugh",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-sumbal",
+      "name": "GDC Sumbal",
+      "display_name": "GDC Sumbal",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-tanghdar",
+      "name": "GDC Tanghdar",
+      "display_name": "GDC Tanghdar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-tangmarg",
+      "name": "GDC Tangmarg",
+      "display_name": "GDC Tangmarg",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-tral",
+      "name": "GDC Tral",
+      "display_name": "GDC Tral",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-tulail",
+      "name": "GDC Tulail",
+      "display_name": "GDC Tulail",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-uri",
+      "name": "GDC Uri",
+      "display_name": "GDC Uri",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-uttersoo",
+      "name": "GDC Uttersoo",
+      "display_name": "GDC Uttersoo",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-verinag",
+      "name": "GDC Verinag",
+      "display_name": "GDC Verinag",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-vilgam",
+      "name": "GDC Vilgam",
+      "display_name": "GDC Vilgam",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdc-zainapora",
+      "name": "GDC Zainapora",
+      "display_name": "GDC Zainapora",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdcb-anantnag",
+      "name": "GDCB Anantnag",
+      "display_name": "GDCB Anantnag",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdcb-baramulla",
+      "name": "Government Degree College (Autonomous), Baramulla",
+      "display_name": "Government Degree College (Autonomous), Baramulla",
+      "institution_category": "college",
+      "institution_type": "autonomous_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "autonomous_confirmed",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-DIR-PROFILES",
+        "SRC-JK-ADMISSIONS-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      },
+      "notes": "Autonomous status/profile and University of Kashmir relationship are supported by UGC and Directorate profile sources; current session validity should be checked."
+    },
+    {
+      "id": "jk-kashmir-gdcb-kupwara",
+      "name": "GDCB Kupwara",
+      "display_name": "GDCB Kupwara",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdcb-pulwama",
+      "name": "GDCB Pulwama",
+      "display_name": "GDCB Pulwama",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gdcb-sopore",
+      "name": "GDCB Sopore",
+      "display_name": "GDCB Sopore",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-gandhi-college-srinagar",
+      "name": "Gandhi College Srinagar",
+      "display_name": "Gandhi College Srinagar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-islamia-college-srinagar",
+      "name": "Islamia College of Science and Commerce, Srinagar",
+      "display_name": "Islamia College of Science and Commerce, Srinagar",
+      "institution_category": "college",
+      "institution_type": "autonomous_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "autonomous_confirmed_in_2026_prospectus",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-DIR-PROFILES",
+        "SRC-JK-ADMISSIONS-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      },
+      "notes": "Identified as autonomous degree college in University of Kashmir Prospectus 2026; current degree-awarder/affiliation relationship requires confirmation."
+    },
+    {
+      "id": "jk-kashmir-sp-college-srinagar",
+      "name": "SP College Srinagar",
+      "display_name": "SP College Srinagar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-swc-zakura",
+      "name": "SWC Zakura",
+      "display_name": "SWC Zakura",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-kashmir-vishwa-bharti-srinagar",
+      "name": "Vishwa Bharti Srinagar",
+      "display_name": "Vishwa Bharti Srinagar",
+      "institution_category": "college",
+      "institution_type": "government_degree_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "unknown_pending_UGC_and_profile_check",
+      "constituent_status": "unknown_pending_profile_check",
+      "affiliation_status": "unverified",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_directory_listing"
+      ],
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "data_quality": {
+        "name": "official_directory_listing",
+        "region": "official_directory_listing",
+        "district": "not_extracted",
+        "ownership": "directory_context_government_college_listing",
+        "affiliation": "not_assigned_without per-college current evidence",
+        "streams": "not_assigned_at_institution_level",
+        "courses": "not_extracted_per_profile"
+      }
+    },
+    {
+      "id": "jk-jammu-gcet",
+      "name": "Government College of Engineering and Technology, Jammu",
+      "display_name": "Government College of Engineering and Technology, Jammu",
+      "institution_category": "college",
+      "institution_type": "government_professional_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "not_applicable_or_unverified",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "University of Jammu affiliation shown in 2024-25 source; current mapping needs verification",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-jammu-gmc-jammu",
+      "name": "Government Medical College, Jammu",
+      "display_name": "Government Medical College, Jammu",
+      "institution_category": "college",
+      "institution_type": "government_medical_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "not_applicable_or_unverified",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "University of Jammu historical listing; current degree-awarder/regulator mapping needs verification",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-jammu-gmc-rajouri",
+      "name": "Government Medical College, Rajouri",
+      "display_name": "Government Medical College, Rajouri",
+      "institution_category": "college",
+      "institution_type": "government_medical_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "not_applicable_or_unverified",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "University of Jammu historical listing; current mapping needs verification",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-jammu-gmc-kathua",
+      "name": "Government Medical College, Kathua",
+      "display_name": "Government Medical College, Kathua",
+      "institution_category": "college",
+      "institution_type": "government_medical_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "not_applicable_or_unverified",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "University of Jammu historical listing; current mapping needs verification",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-jammu-gmc-doda",
+      "name": "Government Medical College, Doda",
+      "display_name": "Government Medical College, Doda",
+      "institution_category": "college",
+      "institution_type": "government_medical_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "not_applicable_or_unverified",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "University of Jammu historical listing; current mapping needs verification",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-jammu-gmc-udhampur",
+      "name": "Government Medical College, Udhampur",
+      "display_name": "Government Medical College, Udhampur",
+      "institution_category": "college",
+      "institution_type": "government_medical_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "not_applicable_or_unverified",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "University of Jammu historical listing; current mapping needs verification",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-jammu-igdc",
+      "name": "Government Indira Gandhi Dental College, Jammu",
+      "display_name": "Government Indira Gandhi Dental College, Jammu",
+      "institution_category": "college",
+      "institution_type": "government_dental_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "not_applicable_or_unverified",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "University of Jammu historical listing; current mapping needs verification",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-jammu-ayurveda",
+      "name": "Government Ayurvedic Medical College, Jammu",
+      "display_name": "Government Ayurvedic Medical College, Jammu",
+      "institution_category": "college",
+      "institution_type": "government_professional_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "not_applicable_or_unverified",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "University of Jammu historical listing; current mapping needs verification",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-jammu-school-architecture",
+      "name": "School of Architecture, GCET Jammu",
+      "display_name": "School of Architecture, GCET Jammu",
+      "institution_category": "college",
+      "institution_type": "government_professional_college",
+      "ownership": "not_verified",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "not_applicable_or_unverified",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "University of Jammu historical listing; current mapping needs verification",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-srinagar-nit",
+      "name": "National Institute of Technology Srinagar",
+      "display_name": "National Institute of Technology Srinagar",
+      "institution_category": "standalone",
+      "institution_type": "institute_of_national_importance",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "not_applicable_or_unverified",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "Degree awarding status and programme authority require institution-level validation",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-srinagar-islamia",
+      "name": "Islamia College of Science and Commerce, Srinagar",
+      "display_name": "Islamia College of Science and Commerce, Srinagar",
+      "institution_category": "college",
+      "institution_type": "autonomous_college",
+      "ownership": "not_verified",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "autonomous_confirmed",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "Autonomous status shown in 2026 prospectus; degree-awarder/affiliation relationship requires current confirmation",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-baramulla-gdcb",
+      "name": "Government Degree College (Autonomous), Baramulla",
+      "display_name": "Government Degree College (Autonomous), Baramulla",
+      "institution_category": "college",
+      "institution_type": "autonomous_college",
+      "ownership": "government",
+      "region": "Kashmir Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "autonomous_confirmed",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED"
+      ],
+      "notes": "Autonomous profile and UGC list; affiliation to University of Kashmir shown in UGC source",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    },
+    {
+      "id": "jk-jammu-gcw-parade",
+      "name": "Government College for Women, Parade Ground, Jammu",
+      "display_name": "Government College for Women, Parade Ground, Jammu",
+      "institution_category": "college",
+      "institution_type": "autonomous_college",
+      "ownership": "government",
+      "region": "Jammu Division",
+      "district": null,
+      "address": null,
+      "aishe_code": null,
+      "official_website": null,
+      "autonomous_status": "UGC_autonomy_validity_listed_to_2026_27",
+      "constituent_status": "not_verified",
+      "affiliation_status": "historical_or_partial_evidence_needs_current_check",
+      "degree_awarding_university_id": null,
+      "streams_offered": [],
+      "programmes_offered": [],
+      "subjects_offered": [],
+      "academic_sessions_verified": [
+        "2026-27_or_latest_source_snapshot"
+      ],
+      "source_ids": [
+        "SRC-JU-COLLEGES-2024",
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026",
+        "SRC-KU-AFFILIATED",
+        "SRC-JK-DIR-PROFILES"
+      ],
+      "notes": "UGC autonomy list records University of Jammu affiliation and autonomy validity through 2026–27; confirm current renewal.",
+      "data_quality": {
+        "name": "official_source",
+        "institution_type": "official_source_or_directory_profile",
+        "affiliation": "not_safe_to_assert_as_current_without per-institution verification",
+        "streams": "not fully extracted"
+      }
+    }
+  ]
+}

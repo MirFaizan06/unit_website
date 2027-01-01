@@ -1,0 +1,129 @@
+{
+  "streams": [
+    {
+      "id": "stream-arts-humanities",
+      "name": "Arts and Humanities",
+      "category": "academic_stream",
+      "subjects": [
+        "Arabic",
+        "Dogri",
+        "English",
+        "Hindi",
+        "Kashmiri",
+        "Persian",
+        "Philosophy",
+        "Sanskrit",
+        "Urdu",
+        "History",
+        "Political Science",
+        "Public Administration",
+        "Islamic Studies",
+        "Music",
+        "Education"
+      ]
+    },
+    {
+      "id": "stream-social-sciences",
+      "name": "Social Sciences",
+      "category": "academic_stream",
+      "subjects": [
+        "Economics",
+        "Geography",
+        "Psychology",
+        "Sociology",
+        "Social Work",
+        "Anthropology",
+        "Disaster Management"
+      ]
+    },
+    {
+      "id": "stream-science",
+      "name": "Science",
+      "category": "academic_stream",
+      "subjects": [
+        "Botany",
+        "Chemistry",
+        "Physics",
+        "Mathematics",
+        "Statistics",
+        "Zoology",
+        "Biochemistry",
+        "Clinical Biochemistry",
+        "Biotechnology",
+        "Bioresources",
+        "Environmental Science",
+        "Geology",
+        "Electronics",
+        "Fisheries",
+        "Food Science and Technology",
+        "Sericulture",
+        "Water Management",
+        "Nanoscience and Nanotechnology"
+      ]
+    },
+    {
+      "id": "stream-commerce-management",
+      "name": "Commerce and Management",
+      "category": "academic_stream",
+      "subjects": [
+        "Commerce",
+        "Accounting and Taxation",
+        "Finance",
+        "Business Administration",
+        "BBA (General)",
+        "BBA (Financial Management)",
+        "BBA (Marketing Management)",
+        "Tourism and Travel Management"
+      ]
+    },
+    {
+      "id": "stream-computing",
+      "name": "IT and Computing",
+      "category": "academic_stream",
+      "subjects": [
+        "Computer Applications",
+        "Information Technology",
+        "Library and Information Science"
+      ]
+    },
+    {
+      "id": "stream-education",
+      "name": "Education and Physical Education",
+      "category": "academic_stream",
+      "subjects": [
+        "Education",
+        "Physical Education"
+      ]
+    },
+    {
+      "id": "stream-professional",
+      "name": "Professional and Applied",
+      "category": "professional_stream",
+      "subjects": [
+        "Engineering",
+        "Medicine",
+        "Dentistry",
+        "Nursing",
+        "Pharmacy",
+        "Law",
+        "Architecture",
+        "Ayurveda",
+        "Paramedical Sciences",
+        "Physiotherapy",
+        "Teacher Education"
+      ]
+    },
+    {
+      "id": "stream-other",
+      "name": "Other / Interdisciplinary",
+      "category": "academic_stream",
+      "subjects": [
+        "Home Science",
+        "Mass Communication",
+        "Public Administration",
+        "Librarian / Library Information Sciences",
+        "Dyd"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "subjects": [
+    {
+      "id": "subj-arabic",
+      "name": "Arabic",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-dogri",
+      "name": "Dogri",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-english",
+      "name": "English",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-hindi",
+      "name": "Hindi",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-kashmiri",
+      "name": "Kashmiri",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-persian",
+      "name": "Persian",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-philosophy",
+      "name": "Philosophy",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-sanskrit",
+      "name": "Sanskrit",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-urdu",
+      "name": "Urdu",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-history",
+      "name": "History",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-political-science",
+      "name": "Political Science",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-public-administration",
+      "name": "Public Administration",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-islamic-studies",
+      "name": "Islamic Studies",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-music",
+      "name": "Music",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-education",
+      "name": "Education",
+      "stream_id": "stream-arts-humanities",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-economics",
+      "name": "Economics",
+      "stream_id": "stream-social-sciences",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-geography",
+      "name": "Geography",
+      "stream_id": "stream-social-sciences",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-psychology",
+      "name": "Psychology",
+      "stream_id": "stream-social-sciences",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-sociology",
+      "name": "Sociology",
+      "stream_id": "stream-social-sciences",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-social-work",
+      "name": "Social Work",
+      "stream_id": "stream-social-sciences",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-anthropology",
+      "name": "Anthropology",
+      "stream_id": "stream-social-sciences",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-disaster-management",
+      "name": "Disaster Management",
+      "stream_id": "stream-social-sciences",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-botany",
+      "name": "Botany",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-chemistry",
+      "name": "Chemistry",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-physics",
+      "name": "Physics",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-mathematics",
+      "name": "Mathematics",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-statistics",
+      "name": "Statistics",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-zoology",
+      "name": "Zoology",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-biochemistry",
+      "name": "Biochemistry",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-clinical-biochemistry",
+      "name": "Clinical Biochemistry",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-biotechnology",
+      "name": "Biotechnology",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-bioresources",
+      "name": "Bioresources",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-environmental-science",
+      "name": "Environmental Science",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-geology",
+      "name": "Geology",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-electronics",
+      "name": "Electronics",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-fisheries",
+      "name": "Fisheries",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-food-science-and-technology",
+      "name": "Food Science and Technology",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-sericulture",
+      "name": "Sericulture",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-water-management",
+      "name": "Water Management",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-nanoscience-and-nanotechnology",
+      "name": "Nanoscience and Nanotechnology",
+      "stream_id": "stream-science",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-commerce",
+      "name": "Commerce",
+      "stream_id": "stream-commerce-management",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-accounting-and-taxation",
+      "name": "Accounting and Taxation",
+      "stream_id": "stream-commerce-management",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-finance",
+      "name": "Finance",
+      "stream_id": "stream-commerce-management",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-business-administration",
+      "name": "Business Administration",
+      "stream_id": "stream-commerce-management",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-bba-general",
+      "name": "BBA (General)",
+      "stream_id": "stream-commerce-management",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-bba-financial-management",
+      "name": "BBA (Financial Management)",
+      "stream_id": "stream-commerce-management",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-bba-marketing-management",
+      "name": "BBA (Marketing Management)",
+      "stream_id": "stream-commerce-management",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-tourism-and-travel-management",
+      "name": "Tourism and Travel Management",
+      "stream_id": "stream-commerce-management",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-computer-applications",
+      "name": "Computer Applications",
+      "stream_id": "stream-computing",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-information-technology",
+      "name": "Information Technology",
+      "stream_id": "stream-computing",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-library-and-information-science",
+      "name": "Library and Information Science",
+      "stream_id": "stream-computing",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-education",
+      "name": "Education",
+      "stream_id": "stream-education",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-physical-education",
+      "name": "Physical Education",
+      "stream_id": "stream-education",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-engineering",
+      "name": "Engineering",
+      "stream_id": "stream-professional",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-medicine",
+      "name": "Medicine",
+      "stream_id": "stream-professional",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-dentistry",
+      "name": "Dentistry",
+      "stream_id": "stream-professional",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-nursing",
+      "name": "Nursing",
+      "stream_id": "stream-professional",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-pharmacy",
+      "name": "Pharmacy",
+      "stream_id": "stream-professional",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-law",
+      "name": "Law",
+      "stream_id": "stream-professional",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-architecture",
+      "name": "Architecture",
+      "stream_id": "stream-professional",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-ayurveda",
+      "name": "Ayurveda",
+      "stream_id": "stream-professional",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-paramedical-sciences",
+      "name": "Paramedical Sciences",
+      "stream_id": "stream-professional",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-physiotherapy",
+      "name": "Physiotherapy",
+      "stream_id": "stream-professional",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-teacher-education",
+      "name": "Teacher Education",
+      "stream_id": "stream-professional",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-home-science",
+      "name": "Home Science",
+      "stream_id": "stream-other",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-mass-communication",
+      "name": "Mass Communication",
+      "stream_id": "stream-other",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-public-administration",
+      "name": "Public Administration",
+      "stream_id": "stream-other",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-librarian-library-information-sciences",
+      "name": "Librarian / Library Information Sciences",
+      "stream_id": "stream-other",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    },
+    {
+      "id": "subj-dyd",
+      "name": "Dyd",
+      "stream_id": "stream-other",
+      "availability_scope": "regional_course_catalogue_not_per_college",
+      "source_ids": [
+        "SRC-JK-DIR-COURSES-2026"
+      ],
+      "verified_for_2026_27_as_catalogue_term": true,
+      "college_offerings_verified": false
+    }
+  ]
+}

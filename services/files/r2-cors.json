@@ -1,0 +1,12 @@
+{
+  "rules": [
+    {
+      "allowed": {
+        "origins": ["http://localhost:5173", "https://academic-resource-platform-eta.vercel.app"],
+        "methods": ["PUT", "GET"],
+        "headers": ["content-type", "if-none-match"]
+      },
+      "maxAgeSeconds": 3600
+    }
+  ]
+}

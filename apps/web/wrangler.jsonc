@@ -1,0 +1,15 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "academic-web",
+  "main": "server/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // Everything else is served as a plain file, which does not count as a Worker request.
+    "run_worker_first": ["/materials/*", "/universities/*", "/colleges/*", "/sitemap.xml"],
+  },
+  // Public values, the same ones as in .env.local.
+  "vars": { "SUPABASE_URL": "", "SUPABASE_ANON_KEY": "", "APP_URL": "" },
+}

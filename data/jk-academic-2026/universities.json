@@ -1,0 +1,257 @@
+{
+  "universities": [
+    {
+      "id": "univ-kashmir",
+      "name": "University of Kashmir",
+      "institution_type": "state_public_university",
+      "city_or_locality": "Srinagar",
+      "region": "Kashmir Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://www.kashmiruniversity.ac.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "univ-jammu",
+      "name": "University of Jammu",
+      "institution_type": "state_public_university",
+      "city_or_locality": "Jammu",
+      "region": "Jammu Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://www.jammuuniversity.ac.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "cluster-univ-srinagar",
+      "name": "Cluster University of Srinagar",
+      "institution_type": "state_public_university",
+      "city_or_locality": "Srinagar",
+      "region": "Kashmir Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://www.cusrinagar.edu.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "cluster-univ-jammu",
+      "name": "Cluster University of Jammu",
+      "institution_type": "state_public_university",
+      "city_or_locality": "Jammu",
+      "region": "Jammu Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://www.clujammu.ac.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY",
+        "SRC-CLUJ-PROGRAMMES-2026"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "skuast-k",
+      "name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir",
+      "institution_type": "state_public_university",
+      "city_or_locality": "Srinagar",
+      "region": "Kashmir Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://skuastkashmir.ac.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "skuast-j",
+      "name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu",
+      "institution_type": "state_public_university",
+      "city_or_locality": "Jammu",
+      "region": "Jammu Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://www.skuast.org/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "central-univ-kashmir",
+      "name": "Central University of Kashmir",
+      "institution_type": "central_university",
+      "city_or_locality": "Ganderbal",
+      "region": "Kashmir Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://www.cukashmir.ac.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "central-univ-jammu",
+      "name": "Central University of Jammu",
+      "institution_type": "central_university",
+      "city_or_locality": "Rahya-Suchani, Samba",
+      "region": "Jammu Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://www.cujammu.ac.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "iust",
+      "name": "Islamic University of Science and Technology",
+      "institution_type": "state_public_university",
+      "city_or_locality": "Awantipora",
+      "region": "Kashmir Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://www.iust.ac.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "bgsbu",
+      "name": "Baba Ghulam Shah Badshah University",
+      "institution_type": "state_public_university",
+      "city_or_locality": "Rajouri",
+      "region": "Jammu Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://www.bgsbu.ac.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "smvdu",
+      "name": "Shri Mata Vaishno Devi University",
+      "institution_type": "state_public_university",
+      "city_or_locality": "Katra",
+      "region": "Jammu Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://www.smvdu.ac.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "jammu-kashmir-technical-university",
+      "name": "Jammu and Kashmir Technical University",
+      "institution_type": "state_public_university",
+      "city_or_locality": "Kashmir/Jammu",
+      "region": "Jammu and Kashmir",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://www.jktechnicaluniversity.ac.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "nit-srinagar",
+      "name": "National Institute of Technology Srinagar",
+      "institution_type": "institute_of_national_importance",
+      "city_or_locality": "Srinagar",
+      "region": "Kashmir Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://nitsri.ac.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    },
+    {
+      "id": "iiim-jammu",
+      "name": "Indian Institute of Integrative Medicine",
+      "institution_type": "research_institute",
+      "city_or_locality": "Jammu",
+      "region": "Jammu Division",
+      "state_or_ut": "Jammu and Kashmir",
+      "official_website": "https://iiim.res.in/",
+      "status": "listed_candidate_verify_current_UGC_AISHE",
+      "source_ids": [
+        "SRC-AISHE-DIRECTORY"
+      ],
+      "data_quality": {
+        "recognition_status": "not_rechecked_in_this_export",
+        "address": "partial_or_city_level",
+        "courses": "not_applicable_here"
+      }
+    }
+  ]
+}

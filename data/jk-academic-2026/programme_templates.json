@@ -1,0 +1,37 @@
+{
+  "programme_templates": [
+    {
+      "id": "fyugp-4-year",
+      "name": "Four-Year Undergraduate Programme (FYUGP)",
+      "level": "undergraduate",
+      "nominal_duration_years": 4,
+      "semester_count": 8,
+      "curriculum_framework": "NEP 2020",
+      "status": "framework_reference_only",
+      "semester_subjects": [],
+      "note": "Do not populate exact semester subjects from generic assumptions. Import the university/college-specific approved syllabus and academic regulations."
+    },
+    {
+      "id": "integrated-5-year",
+      "name": "Five-Year Integrated Postgraduate Programme",
+      "level": "integrated",
+      "nominal_duration_years": 5,
+      "semester_count": 10,
+      "curriculum_framework": "NEP 2020 / institution-specific",
+      "status": "framework_reference_only",
+      "semester_subjects": [],
+      "note": "Programme existence and exact subjects are institution-specific; the CUS source describes integrated programmes but not a universal semester map."
+    },
+    {
+      "id": "bachelor-3-year-legacy",
+      "name": "Legacy Three-Year Bachelor Programme",
+      "level": "undergraduate",
+      "nominal_duration_years": 3,
+      "semester_count": 6,
+      "curriculum_framework": "legacy / transition cohort",
+      "status": "historical_or_cohort_dependent",
+      "semester_subjects": [],
+      "note": "Retain only for legacy cohorts and historical records; do not offer as a universal current programme."
+    }
+  ]
+}

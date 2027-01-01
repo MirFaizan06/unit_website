@@ -1,0 +1,254 @@
+{
+  "relationships": [
+    {
+      "id": "rel-0001",
+      "institution_id": "jk-kashmir-amar-singh-college",
+      "university_id": "cluster-univ-srinagar",
+      "relationship_type": "constituent_college",
+      "status": "current_relationship_from_cluster_university_act_and_CUS_profile",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CUS-CONSTITUENTS",
+        "SRC-CLUSTER-ACT"
+      ],
+      "notes": "CUS describes these five as constituent colleges; confirm cohort-specific degree-awarder in current prospectus."
+    },
+    {
+      "id": "rel-0002",
+      "institution_id": "jk-kashmir-sp-college-srinagar",
+      "university_id": "cluster-univ-srinagar",
+      "relationship_type": "constituent_college",
+      "status": "current_relationship_from_cluster_university_act_and_CUS_profile",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CUS-CONSTITUENTS",
+        "SRC-CLUSTER-ACT"
+      ],
+      "notes": "CUS describes these five as constituent colleges; confirm cohort-specific degree-awarder in current prospectus."
+    },
+    {
+      "id": "rel-0003",
+      "institution_id": "jk-kashmir-gcw-ma-road-srinagar",
+      "university_id": "cluster-univ-srinagar",
+      "relationship_type": "constituent_college",
+      "status": "current_relationship_from_cluster_university_act_and_CUS_profile",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CUS-CONSTITUENTS",
+        "SRC-CLUSTER-ACT"
+      ],
+      "notes": "CUS describes these five as constituent colleges; confirm cohort-specific degree-awarder in current prospectus."
+    },
+    {
+      "id": "rel-0004",
+      "institution_id": "jk-kashmir-gdc-bemina",
+      "university_id": "cluster-univ-srinagar",
+      "relationship_type": "constituent_college",
+      "status": "current_relationship_from_cluster_university_act_and_CUS_profile",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CUS-CONSTITUENTS",
+        "SRC-CLUSTER-ACT"
+      ],
+      "notes": "CUS describes these five as constituent colleges; confirm cohort-specific degree-awarder in current prospectus."
+    },
+    {
+      "id": "rel-0005",
+      "institution_id": "jk-kashmir-gcoe-srinagar",
+      "university_id": "cluster-univ-srinagar",
+      "relationship_type": "constituent_college",
+      "status": "current_relationship_from_cluster_university_act_and_CUS_profile",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CUS-CONSTITUENTS",
+        "SRC-CLUSTER-ACT"
+      ],
+      "notes": "CUS describes these five as constituent colleges; confirm cohort-specific degree-awarder in current prospectus."
+    },
+    {
+      "id": "rel-0006",
+      "institution_id": "jk-jammu-ggm-science-college",
+      "university_id": "cluster-univ-jammu",
+      "relationship_type": "constituent_college",
+      "status": "legal_constituent_relationship_current_status_to_reconfirm",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CLUSTER-ACT",
+        "SRC-JK-DIR-PROFILES"
+      ],
+      "notes": "Cluster Universities Act names these constituent colleges. Current profile confirmation still required."
+    },
+    {
+      "id": "rel-0007",
+      "institution_id": "jk-jammu-spmr-college",
+      "university_id": "cluster-univ-jammu",
+      "relationship_type": "constituent_college",
+      "status": "legal_constituent_relationship_current_status_to_reconfirm",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CLUSTER-ACT",
+        "SRC-JK-DIR-PROFILES"
+      ],
+      "notes": "Cluster Universities Act names these constituent colleges. Current profile confirmation still required."
+    },
+    {
+      "id": "rel-0008",
+      "institution_id": "jk-jammu-gmam-college",
+      "university_id": "cluster-univ-jammu",
+      "relationship_type": "constituent_college",
+      "status": "legal_constituent_relationship_current_status_to_reconfirm",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CLUSTER-ACT",
+        "SRC-JK-DIR-PROFILES"
+      ],
+      "notes": "Cluster Universities Act names these constituent colleges. Current profile confirmation still required."
+    },
+    {
+      "id": "rel-0009",
+      "institution_id": "jk-jammu-gcw-gandhi-nagar",
+      "university_id": "cluster-univ-jammu",
+      "relationship_type": "constituent_college",
+      "status": "legal_constituent_relationship_current_status_to_reconfirm",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CLUSTER-ACT",
+        "SRC-JK-DIR-PROFILES"
+      ],
+      "notes": "Cluster Universities Act names these constituent colleges. Current profile confirmation still required."
+    },
+    {
+      "id": "rel-0010",
+      "institution_id": "jk-jammu-gcoe-jammu",
+      "university_id": "cluster-univ-jammu",
+      "relationship_type": "constituent_college",
+      "status": "legal_constituent_relationship_current_status_to_reconfirm",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CLUSTER-ACT"
+      ],
+      "notes": "Named in Cluster Universities Act; institution may be listed under a different abbreviation in the directory."
+    },
+    {
+      "id": "rel-0011",
+      "institution_id": "jk-kashmir-gdcb-baramulla",
+      "university_id": "univ-kashmir",
+      "relationship_type": "autonomous_college_affiliated_to",
+      "status": "UGC_affiliation_and_autonomy_listing",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-DIR-PROFILES"
+      ],
+      "notes": "Autonomy does not mean unaffiliated; current 2026-27 relationship should be reconfirmed against the latest prospectus."
+    },
+    {
+      "id": "rel-0012",
+      "institution_id": "jk-kashmir-islamia-college-srinagar",
+      "university_id": "univ-kashmir",
+      "relationship_type": "autonomous_college_affiliated_to",
+      "status": "2026_prospectus_identifies_autonomous; degree_awarder_relationship_needs_confirmation",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-UGC-AUTONOMOUS",
+        "SRC-JK-ADMISSIONS-2026"
+      ],
+      "notes": "Keep as autonomous institution; do not merge with University of Kashmir."
+    },
+    {
+      "id": "rel-0013",
+      "institution_id": "jk-jammu-gcw-parade",
+      "university_id": "univ-jammu",
+      "relationship_type": "autonomous_college_affiliated_to",
+      "status": "UGC_autonomy_validity_listed_to_2026_27",
+      "valid_from": null,
+      "valid_to": null,
+      "source_ids": [
+        "SRC-UGC-AUTONOMOUS"
+      ],
+      "notes": "Verify current affiliation/degree-awarder after autonomy renewal."
+    },
+    {
+      "id": "rel-0014",
+      "institution_id": "jk-kashmir-amar-singh-college",
+      "university_id": "univ-kashmir",
+      "relationship_type": "legacy_cohort_affiliation",
+      "status": "historical_transition_only",
+      "valid_from": "2016-07-08",
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CUS-CONSTITUENTS",
+        "SRC-CLUSTER-ACT"
+      ],
+      "notes": "Cluster University source describes phased de-affiliation; retain only for legacy student cohorts when supported by admission year."
+    },
+    {
+      "id": "rel-0015",
+      "institution_id": "jk-kashmir-sp-college-srinagar",
+      "university_id": "univ-kashmir",
+      "relationship_type": "legacy_cohort_affiliation",
+      "status": "historical_transition_only",
+      "valid_from": "2016-07-08",
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CUS-CONSTITUENTS",
+        "SRC-CLUSTER-ACT"
+      ],
+      "notes": "Cluster University source describes phased de-affiliation; retain only for legacy student cohorts when supported by admission year."
+    },
+    {
+      "id": "rel-0016",
+      "institution_id": "jk-kashmir-gcw-ma-road-srinagar",
+      "university_id": "univ-kashmir",
+      "relationship_type": "legacy_cohort_affiliation",
+      "status": "historical_transition_only",
+      "valid_from": "2016-07-08",
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CUS-CONSTITUENTS",
+        "SRC-CLUSTER-ACT"
+      ],
+      "notes": "Cluster University source describes phased de-affiliation; retain only for legacy student cohorts when supported by admission year."
+    },
+    {
+      "id": "rel-0017",
+      "institution_id": "jk-kashmir-gdc-bemina",
+      "university_id": "univ-kashmir",
+      "relationship_type": "legacy_cohort_affiliation",
+      "status": "historical_transition_only",
+      "valid_from": "2016-07-08",
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CUS-CONSTITUENTS",
+        "SRC-CLUSTER-ACT"
+      ],
+      "notes": "Cluster University source describes phased de-affiliation; retain only for legacy student cohorts when supported by admission year."
+    },
+    {
+      "id": "rel-0018",
+      "institution_id": "jk-kashmir-gcoe-srinagar",
+      "university_id": "univ-kashmir",
+      "relationship_type": "legacy_cohort_affiliation",
+      "status": "historical_transition_only",
+      "valid_from": "2016-07-08",
+      "valid_to": null,
+      "source_ids": [
+        "SRC-CUS-CONSTITUENTS",
+        "SRC-CLUSTER-ACT"
+      ],
+      "notes": "Cluster University source describes phased de-affiliation; retain only for legacy student cohorts when supported by admission year."
+    }
+  ]
+}

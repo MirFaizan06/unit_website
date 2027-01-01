@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+!.env.devlocal
+*.log
+.wrangler/
+supabase/.temp/
+playwright-report/
+test-results/
+.vercel/
+.netlify/

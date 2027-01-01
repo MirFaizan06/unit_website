@@ -1,0 +1,26 @@
+{
+  "dataset_name": "Jammu and Kashmir Academic Master Dataset",
+  "dataset_version": "0.1.0-research-seed",
+  "generated_on": "2026-12-26",
+  "target_academic_session": "2026-27",
+  "geographic_scope": "Union Territory of Jammu and Kashmir (Ladakh excluded)",
+  "institution_scope": "Comprehensive target; current export is a verified-source starter registry, not exhaustive census",
+  "data_depth": "Institutions, universities, affiliation relationship model, regional stream/subject catalogue, programme templates and admin data governance",
+  "files": [
+    "manifest.json",
+    "universities.json",
+    "institutions.json",
+    "affiliations.json",
+    "streams.json",
+    "subjects.json",
+    "programme_templates.json",
+    "sources.json",
+    "data_quality.json",
+    "admin_data_management.json",
+    "README.md",
+    "CLAUDE_IMPLEMENTATION_PROMPT.md",
+    "CLAUDE_INCREMENTAL_ADMIN_PROMPT.md",
+    "programme_offerings.json"
+  ],
+  "important": "Do not present this export as 100% complete. Use data_quality.json and per-record data_quality fields."
+}

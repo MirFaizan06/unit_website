@@ -1,0 +1,237 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+/* The UNIT design: white pages, ink text, one strong orange and a soft peach.
+   Colours are named by job, so a dark theme can be added later by redefining
+   these variables without touching components. */
+:root {
+  --background: #ffffff;
+  --foreground: #1d1610;
+  --card: #ffffff;
+  --card-foreground: #1d1610;
+  --popover: #ffffff;
+  --popover-foreground: #1d1610;
+  --brand: #ff6a13; /* always under ink text: white on it is too faint */
+  --primary: #a84200; /* orange for small text and icons on white */
+  --action: #ff6a13;
+  --primary-foreground: #1d1610;
+  --primary-soft: #fff3eb;
+  --secondary: #fff3eb;
+  --secondary-foreground: #1d1610;
+  --muted: #f0e6df;
+  --muted-foreground: #6f625a;
+  --accent: #fff3eb;
+  --accent-foreground: #1d1610;
+  --border: #f0e6df;
+  --input: #d9cabf;
+  --ring: #1d1610;
+  --success: #127a53;
+  --success-soft: #e8f5ef;
+  --warning: #a84200;
+  --warning-soft: #fff3eb;
+  --destructive: #b3261e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-brand: var(--brand);
+  --color-primary: var(--primary);
+  --color-action: var(--action);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-destructive: var(--destructive);
+  --radius-sm: 0.5rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 0.75rem; /* buttons and fields */
+  --radius-2xl: 1.25rem; /* cards */
+  --radius-3xl: 1.5rem; /* panels and dialogs */
+  /* Tailwind's size classes carry their own line height, which would clip Nastaliq. */
+  --text-xl--line-height: var(--leading-title);
+  --text-2xl--line-height: var(--leading-title);
+  --text-3xl--line-height: var(--leading-title);
+  --text-4xl--line-height: var(--leading-title);
+  --text-5xl--line-height: var(--leading-title);
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-title);
+}
+
+:root {
+  --font-body: 'Bricolage Grotesque Variable', 'Noto Naskh Arabic Variable', system-ui, sans-serif;
+  --font-title: var(--font-body);
+  --leading-title: 1.15;
+}
+
+/* Naskh keeps dense controls readable; Nastaliq is used for headings, where it
+   has the extra line height it needs. */
+:root:lang(ur) {
+  --font-title: 'Noto Nastaliq Urdu Variable', 'Noto Naskh Arabic Variable', serif;
+  --leading-title: 2;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    min-height: 100dvh;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-body);
+    line-height: 1.5;
+  }
+  :lang(ur) body {
+    line-height: 1.85;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-title);
+    line-height: var(--leading-title);
+    text-wrap: balance;
+  }
+  /* dir="auto" reads an empty field as left to right, which scrambles an Urdu hint. */
+  input[dir='auto']:placeholder-shown {
+    direction: inherit;
+    unicode-bidi: normal;
+  }
+  /* One arrow for every list, at the end of the field in both directions. */
+  select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d1610' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-position: right 0.9rem center;
+    background-repeat: no-repeat;
+    background-size: 1.1rem;
+    padding-inline-end: 2.6rem !important;
+  }
+  [dir='rtl'] select {
+    background-position: left 0.9rem center;
+  }
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 3px;
+  }
+}
+
+/* The width every page shares, so titles always start at the same line. */
+@utility wrap {
+  width: 100%;
+  max-width: 70rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+/* Sizes of the three big headings. Nastaliq is taller, and its letters must stay joined. */
+@utility title-hero {
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: max(1.04, var(--leading-title) - 0.11);
+  &:lang(ur) {
+    font-size: clamp(1.75rem, 4.5vw, 3rem);
+    letter-spacing: 0;
+  }
+}
+@utility title-page {
+  font-size: clamp(2.125rem, 6vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: max(1.04, var(--leading-title) - 0.11);
+  &:lang(ur) {
+    font-size: clamp(1.625rem, 4.5vw, 2.5rem);
+    letter-spacing: 0;
+  }
+}
+@utility title-section {
+  font-size: clamp(1.625rem, 3vw, 2.125rem);
+  font-weight: 800;
+  line-height: var(--leading-title);
+  &:lang(ur) {
+    font-size: clamp(1.375rem, 2.5vw, 1.75rem);
+  }
+}
+/* The white card used everywhere. */
+@utility surface {
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: var(--card);
+}
+/* A card that can be opened steps forward, in the reading direction. */
+@utility lift {
+  transition:
+    transform 150ms,
+    border-color 150ms;
+  &:hover {
+    transform: translateX(4px);
+    border-color: var(--brand);
+  }
+  [dir='rtl'] &:hover {
+    transform: translateX(-4px);
+  }
+}
+/* The small peach square that holds an icon. */
+@utility tile {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.875rem;
+  background: var(--primary-soft);
+  color: var(--foreground);
+}
+/* Something still open: nothing here yet, or a place waiting for people. */
+@utility dashed {
+  border: 2px dashed var(--brand);
+  border-radius: 1.5rem;
+}
+
+@keyframes pop {
+  40% {
+    transform: scale(1.35);
+  }
+}
+.pop {
+  animation: pop 220ms ease-out;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+.page-enter {
+  animation: page-enter 180ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
