@@ -6,6 +6,7 @@ import type * as authApi from '@/features/auth/api';
 import { materialSlug } from '@/features/requests/api';
 import { en } from '@/i18n/en';
 import { studentAccount } from '@/test/fakes';
+import { choose } from '@/test/choose';
 import { Providers } from './Providers';
 import { routes } from './routes';
 
@@ -281,7 +282,7 @@ describe('requests', () => {
     expect(await screen.findByText(en.forms.fixErrors)).toBeInTheDocument();
     expect(rpc).not.toHaveBeenCalledWith('create_request', expect.anything());
 
-    await userEvent.selectOptions(screen.getByLabelText(en.catalogue.type), 'pyq');
+    await choose(screen.getByLabelText(en.catalogue.type), en.types.pyq);
     await userEvent.click(screen.getByRole('combobox', { name: en.catalogue.subject }));
     await userEvent.click(await screen.findByRole('option', { name: 'Botany' }));
     expect(await screen.findByRole('link', { name: 'Paper 7' })).toHaveAttribute(

@@ -1,8 +1,10 @@
 import { useTranslation } from 'react-i18next';
 import { Notice } from '@/components/common/Notice';
-import { controlClass, Field } from '@/components/forms/Field';
+import { Field } from '@/components/forms/Field';
 import { Combobox } from '@/components/ui/combobox';
 import { useColleges, useSubjects, useUniversities, type Named } from '@/features/taxonomy/api';
+import { Select } from '@/components/ui/select';
+import { useSemesters } from '@/features/taxonomy/useSemesters';
 import { materialTypes } from './api';
 import { readFilters, writeFilters, type Filters } from './filters';
 
@@ -13,6 +15,7 @@ type FilterFieldsProps = { filters: Filters; onChange: (changes: Partial<Filters
 
 export function FilterFields({ filters, onChange }: FilterFieldsProps) {
   const { t } = useTranslation();
+  const semesters = useSemesters();
   const universities = useUniversities();
   const subjects = useSubjects();
   const university = universities.data?.find((item) => item.slug === filters.university);
@@ -91,53 +94,40 @@ export function FilterFields({ filters, onChange }: FilterFieldsProps) {
       </Field>
       <Field label={t('onboarding.semester')}>
         {(props) => (
-          <select
+          <Select
             {...props}
-            className={controlClass}
-            value={filters.semester ?? ''}
-            onChange={(event) => pick('semester', event.target.value)}
-          >
-            <option value="">{t('catalogue.any')}</option>
-            {Array.from({ length: 10 }, (_, index) => index + 1).map((number) => (
-              <option key={number} value={number}>
-                {t('onboarding.semesterNumber', { number })}
-              </option>
-            ))}
-          </select>
+            groups={semesters}
+            value={String(filters.semester ?? '')}
+            onSelect={(id) => pick('semester', id)}
+            placeholder={t('catalogue.any')}
+            clearLabel={t('catalogue.any')}
+          />
         )}
       </Field>
       <Field label={t('catalogue.type')}>
         {(props) => (
-          <select
+          <Select
             {...props}
-            className={controlClass}
+            groups={[
+              { options: materialTypes.map((item) => ({ id: item, name: t(`types.${item}`) })) },
+            ]}
             value={filters.type ?? ''}
-            onChange={(event) => pick('type', event.target.value)}
-          >
-            <option value="">{t('catalogue.any')}</option>
-            {materialTypes.map((type) => (
-              <option key={type} value={type}>
-                {t(`types.${type}`)}
-              </option>
-            ))}
-          </select>
+            onSelect={(id) => pick('type', id)}
+            placeholder={t('catalogue.any')}
+            clearLabel={t('catalogue.any')}
+          />
         )}
       </Field>
       <Field label={t('catalogue.year')}>
         {(props) => (
-          <select
+          <Select
             {...props}
-            className={controlClass}
-            value={filters.year ?? ''}
-            onChange={(event) => pick('year', event.target.value)}
-          >
-            <option value="">{t('catalogue.any')}</option>
-            {years.map((year) => (
-              <option key={year} value={year}>
-                {year}
-              </option>
-            ))}
-          </select>
+            groups={[{ options: years.map((year) => ({ id: String(year), name: String(year) })) }]}
+            value={String(filters.year ?? '')}
+            onSelect={(id) => pick('year', id)}
+            placeholder={t('catalogue.any')}
+            clearLabel={t('catalogue.any')}
+          />
         )}
       </Field>
     </div>

@@ -10,6 +10,8 @@ import { useSubjects } from '@/features/taxonomy/api';
 import type { Place } from '@/features/taxonomy/place';
 import { PlacePicker } from '@/features/taxonomy/PlacePicker';
 import { cn } from '@/lib/utils';
+import { Select } from '@/components/ui/select';
+import { useSemesters } from '@/features/taxonomy/useSemesters';
 import {
   materialStatuses,
   useAdminAction,
@@ -30,6 +32,7 @@ const tones = {
 
 function EditForm({ item, onClose }: { item: AdminMaterial; onClose: () => void }) {
   const { t } = useTranslation();
+  const semesters = useSemesters();
   const subjects = useSubjects();
   const { pending, failure, run } = useAdminAction();
   const [place, setPlace] = useState<Place>({
@@ -95,18 +98,12 @@ function EditForm({ item, onClose }: { item: AdminMaterial; onClose: () => void 
         </Field>
         <Field label={t('onboarding.semester')}>
           {(props) => (
-            <select
+            <Select
               {...props}
               name="semester"
-              className={controlClass}
-              defaultValue={item.semester}
-            >
-              {Array.from({ length: 10 }, (_, index) => index + 1).map((number) => (
-                <option key={number} value={number}>
-                  {t('onboarding.semesterNumber', { number })}
-                </option>
-              ))}
-            </select>
+              groups={semesters}
+              defaultValue={String(item.semester)}
+            />
           )}
         </Field>
         <TextField
@@ -249,19 +246,21 @@ export function MaterialsPage() {
         />
         <Field label={t('admin.show')}>
           {(props) => (
-            <select
+            <Select
               {...props}
-              className={controlClass}
+              groups={[
+                {
+                  options: materialStatuses.map((item) => ({
+                    id: item,
+                    name: t(`files.status.${item}`),
+                  })),
+                },
+              ]}
               value={status}
-              onChange={(event) => setStatus(event.target.value as MaterialStatus | '')}
-            >
-              <option value="">{t('admin.filters.all')}</option>
-              {materialStatuses.map((item) => (
-                <option key={item} value={item}>
-                  {t(`files.status.${item}`)}
-                </option>
-              ))}
-            </select>
+              onSelect={(id) => setStatus(id as MaterialStatus | '')}
+              placeholder={t('admin.filters.all')}
+              clearLabel={t('admin.filters.all')}
+            />
           )}
         </Field>
       </div>

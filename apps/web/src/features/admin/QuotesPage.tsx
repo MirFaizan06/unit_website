@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { useFormat } from '@/features/files/format';
 import { locales, type Locale } from '@/i18n/locales';
 import { cn } from '@/lib/utils';
+import { Select } from '@/components/ui/select';
 import { useAdminAction, useQuotes, type AdminQuote } from './api';
 import { AdminHeading, Failure, QueryList, Tag } from './shared';
 
@@ -51,18 +52,19 @@ function QuoteForm({ quote, onClose }: { quote: AdminQuote | null; onClose: () =
       <div className="grid gap-4 sm:grid-cols-2">
         <Field label={t('quotes.language')}>
           {(props) => (
-            <select
+            <Select
               {...props}
               name="language"
-              className={controlClass}
+              groups={[
+                {
+                  options: (Object.keys(locales) as Locale[]).map((item) => ({
+                    id: item,
+                    name: locales[item].label,
+                  })),
+                },
+              ]}
               defaultValue={quote?.language_code ?? 'en'}
-            >
-              {(Object.keys(locales) as Locale[]).map((code) => (
-                <option key={code} value={code}>
-                  {locales[code].label}
-                </option>
-              ))}
-            </select>
+            />
           )}
         </Field>
         <TextField

@@ -7,6 +7,7 @@ import type * as onboardingApi from '@/features/onboarding/api';
 import { en } from '@/i18n/en';
 import { ur } from '@/i18n/ur';
 import { newAccount, studentAccount } from '@/test/fakes';
+import { choose } from '@/test/choose';
 import { Providers } from './Providers';
 import { routes } from './routes';
 
@@ -289,24 +290,26 @@ describe('student onboarding', () => {
     await user.click(await option('Use “My Own College”'));
 
     const semester = screen.getByRole('combobox', { name: en.onboarding.semester });
-    await user.selectOptions(semester, '1');
+    await choose(semester, 'Semester 1');
     await user.click(screen.getByRole('combobox', { name: en.slots.VAC1 }));
     await user.click(await option('Botany'));
-    await user.selectOptions(semester, '4');
+    await choose(semester, 'Semester 4');
     expect(screen.queryByRole('combobox', { name: en.slots.VAC1 })).not.toBeInTheDocument();
     expect(screen.getByText(en.onboarding.papersLater)).toBeInTheDocument();
 
     const stream = screen.getByRole('combobox', { name: en.onboarding.stream });
     const major = screen.getByRole('combobox', { name: en.onboarding.major });
     expect(major).toBeDisabled();
-    expect(within(stream).getByRole('option', { name: 'Only Uni Two' })).toBeInTheDocument();
+    await user.click(stream);
+    expect(await option('Only Uni Two')).toBeInTheDocument();
+    await user.keyboard('{Escape}');
     // A master's course has no minor, VAC and so on to fill in.
-    await user.selectOptions(stream, 'MSc');
+    await choose(stream, 'MSc');
     expect(screen.queryByRole('combobox', { name: en.slots.MINOR })).not.toBeInTheDocument();
-    await user.selectOptions(stream, 'BSc');
+    await choose(stream, 'BSc');
     await waitFor(() => expect(major).toBeEnabled());
     // The one-major stream decides by itself, and its major is then no longer offered as minor.
-    await user.selectOptions(stream, 'BCA');
+    await choose(stream, 'BCA');
     await waitFor(() => expect(major).toHaveTextContent('Botany'));
     expect(major).toBeDisabled();
     await user.click(screen.getByRole('combobox', { name: en.slots.MINOR }));

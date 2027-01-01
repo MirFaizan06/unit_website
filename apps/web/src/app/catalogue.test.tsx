@@ -4,6 +4,7 @@ import { createMemoryRouter, RouterProvider } from 'react-router';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { readFilters, writeFilters } from '@/features/catalogue/filters';
 import { en } from '@/i18n/en';
+import { choose } from '@/test/choose';
 import { Providers } from './Providers';
 import { routes } from './routes';
 
@@ -139,7 +140,7 @@ describe('explore', () => {
     const user = userEvent.setup();
     const router = open('/explore?q=botany');
     await user.click(await screen.findByRole('button', { name: en.catalogue.filters }));
-    await user.selectOptions(screen.getByRole('combobox', { name: en.onboarding.semester }), '4');
+    await choose(screen.getByRole('combobox', { name: en.onboarding.semester }), 'Semester 4');
     expect(router.state.location.search).toBe('?q=botany&semester=4');
     await user.click(screen.getByRole('button', { name: en.catalogue.clear }));
     expect(router.state.location.search).toBe('?q=botany');

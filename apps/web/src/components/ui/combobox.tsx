@@ -4,6 +4,7 @@ import { Popover } from 'radix-ui';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { controlClass } from '@/components/forms/Field';
+import { menuClass, menuHeadingClass, menuItemClass } from '@/components/ui/menu';
 import { matchesSearch } from '@/features/taxonomy/search';
 import { cn } from '@/lib/utils';
 
@@ -26,6 +27,8 @@ type ComboboxProps = {
   onClear?: () => void;
   clearLabel?: string;
   disabled?: boolean;
+  className?: string;
+  'aria-label'?: string;
   'aria-invalid'?: boolean;
   'aria-describedby'?: string | undefined;
 };
@@ -42,6 +45,7 @@ export function Combobox({
   onClear,
   clearLabel,
   disabled = false,
+  className,
   ...trigger
 }: ComboboxProps) {
   const { t } = useTranslation();
@@ -75,7 +79,7 @@ export function Combobox({
           role="combobox"
           aria-expanded={open}
           disabled={disabled}
-          className={cn(controlClass, 'flex items-center justify-between gap-2')}
+          className={cn(controlClass, 'flex items-center justify-between gap-2', className)}
           {...trigger}
         >
           <span dir="auto" className={cn('truncate', !label && 'text-muted-foreground')}>
@@ -89,18 +93,23 @@ export function Combobox({
           align="start"
           sideOffset={4}
           collisionPadding={12}
-          className="z-50 w-(--radix-popover-trigger-width) min-w-64 rounded-[1.125rem] border-2 border-foreground bg-popover text-popover-foreground shadow-[0_16px_36px_#1d161040]"
+          onOpenAutoFocus={(event) => {
+            // On a phone the keyboard would cover the list, so it waits for a tap on the search.
+            if (!window.matchMedia?.('(pointer: coarse)').matches) return;
+            event.preventDefault();
+            (event.currentTarget as HTMLElement).focus();
+          }}
+          className={cn(menuClass, 'w-(--radix-popover-trigger-width) min-w-72 outline-none')}
         >
           <Command shouldFilter={false} label={searchPlaceholder}>
             <Command.Input
-              autoFocus
               dir="auto"
               value={search}
               onValueChange={setSearch}
               placeholder={searchPlaceholder}
               className="h-12 w-full border-b bg-transparent px-4 text-base outline-none placeholder:text-muted-foreground"
             />
-            <Command.List className="max-h-72 overflow-y-auto overscroll-contain p-2">
+            <Command.List className="max-h-[min(15.5rem,calc(var(--radix-popover-content-available-height)-3.5rem))] overflow-y-auto overscroll-contain p-1.5">
               {canUseTyped ? (
                 <Command.Item
                   value="typed"
@@ -108,7 +117,10 @@ export function Combobox({
                     onUseTyped(typed);
                     change(false);
                   }}
-                  className="cursor-pointer rounded-md px-3 py-2.5 font-medium text-primary data-[selected=true]:bg-primary-soft"
+                  className={cn(
+                    menuItemClass,
+                    'font-semibold text-primary data-[selected=true]:bg-primary-soft',
+                  )}
                 >
                   {typedLabel?.(typed) ?? typed}
                 </Command.Item>
@@ -120,7 +132,10 @@ export function Combobox({
                     onClear();
                     change(false);
                   }}
-                  className="flex min-h-11 cursor-pointer items-center rounded-md px-3 py-2 text-muted-foreground data-[selected=true]:bg-accent"
+                  className={cn(
+                    menuItemClass,
+                    'text-muted-foreground data-[selected=true]:bg-accent',
+                  )}
                 >
                   {clearLabel}
                 </Command.Item>
@@ -133,8 +148,11 @@ export function Combobox({
               {visible.map((group) => (
                 <Command.Group
                   key={group.heading ?? 'all'}
-                  heading={group.heading}
-                  className="[&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:pt-3 [&_[cmdk-group-heading]]:pb-1 [&_[cmdk-group-heading]]:text-sm [&_[cmdk-group-heading]]:text-muted-foreground"
+                  heading={
+                    group.heading ? (
+                      <div className={menuHeadingClass}>{group.heading}</div>
+                    ) : undefined
+                  }
                 >
                   {group.options.map((option) => (
                     <Command.Item
@@ -144,9 +162,11 @@ export function Combobox({
                         onSelect(option.id);
                         change(false);
                       }}
-                      className="flex min-h-11 cursor-pointer items-center justify-between gap-2 rounded-md px-3 py-2 data-[selected=true]:bg-accent"
+                      className={cn(menuItemClass, 'data-[selected=true]:bg-accent')}
                     >
-                      <bdi>{option.name}</bdi>
+                      <span>
+                        <bdi>{option.name}</bdi>
+                      </span>
                       {option.id === value ? (
                         <Check aria-hidden className="size-4 shrink-0 text-primary" />
                       ) : null}

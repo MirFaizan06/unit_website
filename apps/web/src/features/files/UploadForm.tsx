@@ -12,6 +12,8 @@ import { useSubjects } from '@/features/taxonomy/api';
 import { emptyPlace } from '@/features/taxonomy/place';
 import { PlacePicker } from '@/features/taxonomy/PlacePicker';
 import { cn } from '@/lib/utils';
+import { Select } from '@/components/ui/select';
+import { useSemesters } from '@/features/taxonomy/useSemesters';
 import { uploadMaterial } from './api';
 import { useFormat } from './format';
 
@@ -22,6 +24,7 @@ type UploadFormProps = { types: MaterialType[]; maxBytes: number };
 
 export function UploadForm({ types, maxBytes }: UploadFormProps) {
   const { t } = useTranslation();
+  const semesters = useSemesters();
   const format = useFormat();
   const queryClient = useQueryClient();
   const subjects = useSubjects();
@@ -139,19 +142,13 @@ export function UploadForm({ types, maxBytes }: UploadFormProps) {
       />
       <Field label={t('catalogue.type')} error={shown.type}>
         {(props) => (
-          <select
+          <Select
             {...props}
-            className={controlClass}
+            groups={[{ options: types.map((item) => ({ id: item, name: t(`types.${item}`) })) }]}
             value={type}
-            onChange={(event) => setType(event.target.value as MaterialType | '')}
-          >
-            <option value="">{t('files.chooseType')}</option>
-            {types.map((item) => (
-              <option key={item} value={item}>
-                {t(`types.${item}`)}
-              </option>
-            ))}
-          </select>
+            onSelect={(id) => setType(id as MaterialType | '')}
+            placeholder={t('files.chooseType')}
+          />
         )}
       </Field>
       {type && isPractice(type) ? (
@@ -179,19 +176,13 @@ export function UploadForm({ types, maxBytes }: UploadFormProps) {
         </Field>
         <Field label={t('onboarding.semester')} error={shown.semester}>
           {(props) => (
-            <select
+            <Select
               {...props}
-              className={controlClass}
-              value={semester ?? ''}
-              onChange={(event) => setSemester(Number(event.target.value) || null)}
-            >
-              <option value="">{t('files.chooseSemester')}</option>
-              {Array.from({ length: 10 }, (_, index) => index + 1).map((number) => (
-                <option key={number} value={number}>
-                  {t('onboarding.semesterNumber', { number })}
-                </option>
-              ))}
-            </select>
+              groups={semesters}
+              value={String(semester ?? '')}
+              onSelect={(id) => setSemester(Number(id) || null)}
+              placeholder={t('files.chooseSemester')}
+            />
           )}
         </Field>
         <TextField

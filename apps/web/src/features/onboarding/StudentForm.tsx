@@ -1,13 +1,15 @@
 import { useState, type SubmitEvent } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Notice } from '@/components/common/Notice';
-import { controlClass, Field } from '@/components/forms/Field';
+import { Field } from '@/components/forms/Field';
 import { Button } from '@/components/ui/button';
 import { Combobox } from '@/components/ui/combobox';
 import type { Account, SlotCode } from '@/features/auth/api';
 import { useMajors, useProgrammes, useSlotOptions, useSubjects } from '@/features/taxonomy/api';
 import { emptyPlace, placeFromSaved, type Place } from '@/features/taxonomy/place';
 import { PlacePicker } from '@/features/taxonomy/PlacePicker';
+import { Select } from '@/components/ui/select';
+import { useSemesters } from '@/features/taxonomy/useSemesters';
 import { saveStudentProfile } from './api';
 import { slotsForSemester } from './slots';
 import { TermsCheckbox } from './TermsCheckbox';
@@ -18,6 +20,7 @@ type StudentFormProps = { saved: Account['student']; onSaved?: () => void };
 
 export function StudentForm({ saved, onSaved }: StudentFormProps) {
   const { t } = useTranslation();
+  const semesters = useSemesters();
   const [place, setPlace] = useState<Place>(saved ? placeFromSaved(saved) : emptyPlace);
   const [semester, setSemester] = useState<number | null>(saved?.semester ?? null);
   // A programme's id, OTHER for a stream that is not listed, or empty until chosen.
@@ -113,34 +116,24 @@ export function StudentForm({ saved, onSaved }: StudentFormProps) {
           error={tried ? errors.stream : undefined}
         >
           {(props) => (
-            <select
+            <Select
               {...props}
-              className={controlClass}
+              groups={[
+                { options: general },
+                ...(local.length > 0
+                  ? [{ heading: t('onboarding.localStreams'), options: local }]
+                  : []),
+                { options: [{ id: OTHER, name: t('onboarding.otherStream') }] },
+              ]}
               value={stream}
-              onChange={(event) => {
-                setStream(event.target.value);
+              onSelect={(id) => {
+                setStream(id);
                 setChosenMajor(null);
               }}
-            >
-              <option value="">
-                {programmes.isPending ? t('common.loading') : t('onboarding.chooseStream')}
-              </option>
-              {general.map((item) => (
-                <option key={item.id} value={item.id}>
-                  {item.name}
-                </option>
-              ))}
-              {local.length > 0 ? (
-                <optgroup label={t('onboarding.localStreams')}>
-                  {local.map((item) => (
-                    <option key={item.id} value={item.id}>
-                      {item.name}
-                    </option>
-                  ))}
-                </optgroup>
-              ) : null}
-              <option value={OTHER}>{t('onboarding.otherStream')}</option>
-            </select>
+              placeholder={
+                programmes.isPending ? t('common.loading') : t('onboarding.chooseStream')
+              }
+            />
           )}
         </Field>
         <Field
@@ -179,19 +172,13 @@ export function StudentForm({ saved, onSaved }: StudentFormProps) {
       ) : null}
       <Field label={t('onboarding.semester')} error={tried ? errors.semester : undefined}>
         {(props) => (
-          <select
+          <Select
             {...props}
-            className={controlClass}
-            value={semester ?? ''}
-            onChange={(event) => setSemester(Number(event.target.value) || null)}
-          >
-            <option value="">{t('onboarding.chooseSemester')}</option>
-            {Array.from({ length: 10 }, (_, index) => index + 1).map((number) => (
-              <option key={number} value={number}>
-                {t('onboarding.semesterNumber', { number })}
-              </option>
-            ))}
-          </select>
+            groups={semesters}
+            value={String(semester ?? '')}
+            onSelect={(id) => setSemester(Number(id) || null)}
+            placeholder={t('onboarding.chooseSemester')}
+          />
         )}
       </Field>
       {active.length > 0 ? (
