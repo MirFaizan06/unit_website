@@ -346,7 +346,7 @@ describe('deciding', () => {
     expect(
       await value('select count(*)::int v from institution_profiles where user_id = $1', account),
     ).toBe(0);
-    expect((await home()).colleges.some((entry) => entry.member)).toBe(false);
+    expect((await home()).colleges).toContainEqual({ name: collegeName, member: false });
   });
 
   it('accepts a university that is not listed', async () => {
