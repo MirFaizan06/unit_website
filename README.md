@@ -57,6 +57,8 @@ The Supabase project must use asymmetric signing keys (JWT signing keys in its s
 is, add the variables from `.env.example`, and deploy. The values are public. The secret keys of the
 file service never belong there. A wrong value stops the build and says why.
 
+The live site is built by Vercel from this repository: every push to `main` puts that version live.
+
 Link previews and the sitemap run in `api/page.ts` on Vercel and `netlify/functions/page.ts` on
 Netlify. Both use `apps/web/server`. Cloudflare Workers (`apps/web/wrangler.jsonc`) still works too.
 
