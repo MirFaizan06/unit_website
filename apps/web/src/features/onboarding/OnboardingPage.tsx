@@ -30,7 +30,7 @@ export function OnboardingPage() {
             {t('onboarding.welcome')} <bdi>{account.display_name}</bdi>
           </>
         }
-        text={t('onboarding.intro')}
+        text={type === 'institution' ? undefined : t('onboarding.intro')}
       />
       <fieldset className="mt-8">
         <legend className="mb-3 font-medium">{t('onboarding.who')}</legend>

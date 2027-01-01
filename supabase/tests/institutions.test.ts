@@ -339,6 +339,16 @@ describe('deciding', () => {
     expect((await mine(second)).display_name).toBe(collegeName);
   });
 
+  it('takes the member mark away when a verified account deletes itself', async () => {
+    await register(account);
+    await decide(account, 'verify');
+    await call(account, 'delete_my_account', {});
+    expect(
+      await value('select count(*)::int v from institution_profiles where user_id = $1', account),
+    ).toBe(0);
+    expect((await home()).colleges.some((entry) => entry.member)).toBe(false);
+  });
+
   it('accepts a university that is not listed', async () => {
     await register(account, {
       p_kind: 'university',

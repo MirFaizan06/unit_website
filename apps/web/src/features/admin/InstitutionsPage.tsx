@@ -299,7 +299,9 @@ function HomeList() {
                   disabled={pending}
                   onChange={(event) => set([entry.id], event.target.checked)}
                 />
-                <bdi className="min-w-0 break-words">{entry.name}</bdi>
+                <span className="min-w-0 break-words">
+                  <bdi>{entry.name}</bdi>
+                </span>
               </label>
             </li>
           ))}

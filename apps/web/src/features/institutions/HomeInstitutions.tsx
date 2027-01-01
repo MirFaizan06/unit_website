@@ -39,7 +39,9 @@ function Names({
       >
         {(open ? items : items.slice(0, FIRST)).map((item) => (
           <li key={item.name} className="flex items-center justify-between gap-3 py-2.5">
-            <bdi className="min-w-0 leading-snug break-words">{item.name}</bdi>
+            <span className="min-w-0 leading-snug break-words">
+              <bdi>{item.name}</bdi>
+            </span>
             {item.member ? (
               <span className="flex shrink-0 items-center gap-1 text-sm font-semibold text-primary">
                 <BadgeCheck aria-hidden className="size-5" />

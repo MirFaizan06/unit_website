@@ -12,12 +12,12 @@ const linkClass =
 export function LegalLinks({ className }: { className?: string }) {
   const { t } = useTranslation();
   return (
-    <nav aria-label={t('legal.links')} className={cn('flex flex-wrap gap-x-5 text-sm', className)}>
+    <div className={cn('flex flex-wrap gap-x-5 text-sm', className)}>
       {legalPages.map((page) => (
         <Link key={page} to={`/${page}`} target="_blank" className={linkClass}>
           {t(`legal.${page}`)}
         </Link>
       ))}
-    </nav>
+    </div>
   );
 }
