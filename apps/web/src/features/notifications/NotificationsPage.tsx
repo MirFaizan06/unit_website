@@ -24,7 +24,7 @@ import { useMarkRead, useNotifications, type Notification } from './api';
 
 function look(type: Notification['type']): LucideIcon {
   if (type.startsWith('request')) return CircleHelp;
-  if (type.startsWith('teacher') || type.startsWith('application')) return ShieldCheck;
+  if (/^(teacher|application|institution)/.test(type)) return ShieldCheck;
   if (type === 'material_shared') return Send;
   if (type === 'badge_earned') return Award;
   if (type === 'announcement') return Megaphone;

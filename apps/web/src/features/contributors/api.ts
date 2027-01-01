@@ -6,7 +6,7 @@ const contributor = z.object({
   /** Present only when this viewer may open the profile. */
   id: z.string().nullable(),
   name: z.string(),
-  account_type: z.enum(['student', 'teacher']),
+  account_type: z.enum(['student', 'teacher', 'institution']),
   is_verified: z.boolean(),
   published: z.number(),
   downloads: z.number(),

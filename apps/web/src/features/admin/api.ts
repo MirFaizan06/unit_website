@@ -47,6 +47,7 @@ const overview = z.object({
   pending_review: z.coerce.number(),
   teachers_waiting: z.coerce.number(),
   applications: z.coerce.number(),
+  institutions_waiting: z.coerce.number().default(0),
   reports: z.coerce.number(),
   published: z.coerce.number(),
   contributors: z.coerce.number(),
@@ -63,7 +64,7 @@ export const peopleFilters = [
   'admins',
 ] as const;
 export type PeopleFilter = (typeof peopleFilters)[number];
-const accountType = z.enum(['student', 'teacher', 'admin']).nullable();
+const accountType = z.enum(['student', 'teacher', 'admin', 'institution']).nullable();
 const accountStatus = z.enum(['active', 'suspended', 'deleted']);
 const activation = z.enum(['pending_activation', 'active', 'inactive', 'suspended']).nullable();
 const person = z.object({
@@ -105,6 +106,44 @@ const application = z.object({
 });
 export type Application = z.infer<typeof application>;
 export const useApplications = () => useAdminQuery('admin_applications', {}, z.array(application));
+
+export const institutionStatuses = ['pending', 'verified', 'rejected', 'revoked'] as const;
+export type InstitutionStatus = (typeof institutionStatuses)[number];
+const registration = z.object({
+  id: z.string(),
+  kind: z.enum(['university', 'college']),
+  name: z.string(),
+  university_name: z.string().nullable(),
+  university_other: z.string().nullable(),
+  college_other: z.string().nullable(),
+  website: z.string().nullable(),
+  contact_name: z.string(),
+  contact_role: z.string(),
+  message: z.string().nullable(),
+  status: z.enum(institutionStatuses),
+  review_note: z.string().nullable(),
+  email: z.string().nullable(),
+  account_status: accountStatus,
+  uploads: z.coerce.number(),
+  updated_at: z.string(),
+});
+export type Registration = z.infer<typeof registration>;
+export const useRegistrations = (status: InstitutionStatus) =>
+  useAdminQuery('admin_institutions', { p_status: status }, z.array(registration));
+
+const homeEntry = z.object({
+  kind: z.enum(['university', 'college']),
+  id: z.string(),
+  name: z.string(),
+  on_home: z.boolean(),
+});
+export type HomeEntry = z.infer<typeof homeEntry>;
+export const useHomeList = () =>
+  useAdminQuery(
+    'admin_home_list',
+    {},
+    z.object({ shown: z.boolean(), entries: z.array(homeEntry) }),
+  );
 
 const reportReasons = [
   'wrong_details',

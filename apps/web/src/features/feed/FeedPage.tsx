@@ -179,7 +179,9 @@ export function FeedPage() {
   const { t } = useTranslation();
   const account = useAccount();
   const [params, setParams] = useSearchParams();
-  const latest = params.get('view') === 'latest';
+  // An institution has no course to match, so it only gets the newest material.
+  const institution = account.institution !== null;
+  const latest = institution || params.get('view') === 'latest';
   const type = materialTypes.find((item) => item === params.get('type')) ?? null;
   const { student } = account;
   const ownSemester = student !== null && params.get('semester') === 'mine';
@@ -250,17 +252,26 @@ export function FeedPage() {
         {account.account_type === 'teacher' && !account.can_upload ? (
           <Notice tone="warning">{t('profile.teacherPending')}</Notice>
         ) : null}
+        {institution && !account.can_upload ? (
+          <Notice tone="warning">
+            <Link to="/upload" className="font-semibold underline underline-offset-4">
+              {t('institutions.pendingTitle')}
+            </Link>
+          </Notice>
+        ) : null}
         <Quote />
         <div>
-          <ViewTabs
-            label={t('nav.feed')}
-            current={latest ? 'latest' : 'forYou'}
-            keep={['type', 'semester', 'college']}
-            views={[
-              { value: 'forYou', label: t('feed.forYou') },
-              { value: 'latest', label: t('feed.latest') },
-            ]}
-          />
+          {institution ? null : (
+            <ViewTabs
+              label={t('nav.feed')}
+              current={latest ? 'latest' : 'forYou'}
+              keep={['type', 'semester', 'college']}
+              views={[
+                { value: 'forYou', label: t('feed.forYou') },
+                { value: 'latest', label: t('feed.latest') },
+              ]}
+            />
+          )}
           <ChipGroup label={t('catalogue.filters')}>
             <Chip pressed={!type && !ownSemester && !ownCollege} onClick={showAll}>
               {t('feed.allTypes')}

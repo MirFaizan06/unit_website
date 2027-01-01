@@ -72,7 +72,9 @@ export function RequireAccount({ onboarding = false }: { onboarding?: boolean })
   }
   if (auth.account.account_status !== 'active') return <Suspended id={auth.account.id} />;
   if (!onboarding && !auth.account.onboarded) return <Navigate replace to="/onboarding" />;
-  if (onboarding && auth.account.onboarded) return <Navigate replace to="/feed" />;
+  if (onboarding && auth.account.onboarded) {
+    return <Navigate replace to={auth.account.institution ? '/upload' : '/feed'} />;
+  }
   return <Outlet />;
 }
 

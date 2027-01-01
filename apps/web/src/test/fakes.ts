@@ -24,6 +24,7 @@ export const studentAccount: Account = {
     slots: {},
   },
   teacher: null,
+  institution: null,
 };
 export const newAccount: Account = {
   ...studentAccount,

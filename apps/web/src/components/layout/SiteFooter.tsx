@@ -25,6 +25,7 @@ const groups = [
     title: 'footer.share',
     links: [
       { to: '/upload', label: 'contributors.join' },
+      { to: '/institutions', label: 'institutions.join' },
       { to: '/guidelines', label: 'legal.guidelines' },
       { to: '/profile', label: 'nav.profile' },
     ],

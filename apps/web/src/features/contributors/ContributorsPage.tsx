@@ -1,4 +1,4 @@
-import { Award, Download, FileText, GraduationCap, Users } from 'lucide-react';
+import { Award, Download, FileText, GraduationCap, Landmark, Users } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
 import { Avatar } from '@/components/common/Avatar';
@@ -80,6 +80,7 @@ export function ContributorsPage() {
   const { total, published, downloads, people } = query.data;
   const groups = (
     [
+      ['institution', Landmark],
       ['teacher', GraduationCap],
       ['student', Award],
     ] as const

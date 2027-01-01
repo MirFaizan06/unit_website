@@ -16,6 +16,7 @@ import { isPractice } from '@/features/catalogue/TypeBadge';
 import { UniversityList } from '@/features/catalogue/UniversityList';
 import { useContributors } from '@/features/contributors/api';
 import { useFormat } from '@/features/files/format';
+import { HomeInstitutions } from '@/features/institutions/HomeInstitutions';
 import { useUniversities } from '@/features/taxonomy/api';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { parseEnv } from '@/lib/env';
@@ -276,6 +277,8 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      {isConnected ? <HomeInstitutions /> : null}
 
       {isConnected ? <Recent /> : null}
 

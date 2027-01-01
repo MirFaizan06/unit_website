@@ -16,6 +16,7 @@ const tabs = [
   { to: '/admin/review', label: 'nav.review' },
   { to: '/admin/reports', label: 'admin.reports' },
   { to: '/admin/applications', label: 'admin.applications' },
+  { to: '/admin/institutions', label: 'admin.institutions' },
   { to: '/admin/people', label: 'admin.people' },
   { to: '/admin/materials', label: 'admin.materials' },
   { to: '/admin/lists', label: 'admin.lists' },

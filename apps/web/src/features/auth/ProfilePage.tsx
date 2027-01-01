@@ -8,6 +8,7 @@ import { PageHeader } from '@/components/common/PageHeader';
 import { controlClass, Field, TextField } from '@/components/forms/Field';
 import { useForm } from '@/components/forms/useForm';
 import { Button } from '@/components/ui/button';
+import { InstitutionForm } from '@/features/institutions/InstitutionForm';
 import { StudentForm } from '@/features/onboarding/StudentForm';
 import { TeacherForm } from '@/features/onboarding/TeacherForm';
 import { VisibilitySetting } from '@/features/people/VisibilitySetting';
@@ -32,6 +33,7 @@ export function ProfilePage() {
     await queryClient.invalidateQueries({ queryKey: ['account'] });
     setSaved('about');
   });
+  const verified = account.institution?.status === 'verified';
   const done = <Notice tone="success">{t('profile.saved')}</Notice>;
   return (
     <div className="max-w-3xl space-y-6">
@@ -73,6 +75,8 @@ export function ProfilePage() {
             autoComplete="name"
             defaultValue={account.display_name}
             label={t('auth.name')}
+            readOnly={verified}
+            hint={verified ? t('institutions.nameFixed') : undefined}
             error={message(form.errors.displayName)}
           />
           <Field
@@ -99,14 +103,22 @@ export function ProfilePage() {
         </form>
       </section>
 
-      <VisibilitySetting />
+      {account.institution && !verified ? null : <VisibilitySetting />}
 
       {account.account_type === 'admin' ? null : (
         <section className="surface p-5 sm:p-6">
           <h2 className="mb-5 text-2xl font-extrabold">
-            {t(account.teacher ? 'profile.teaching' : 'profile.studies')}
+            {t(
+              account.institution
+                ? 'institutions.profile'
+                : account.teacher
+                  ? 'profile.teaching'
+                  : 'profile.studies',
+            )}
           </h2>
-          {account.teacher ? (
+          {account.institution ? (
+            <InstitutionForm saved={account.institution} onSaved={() => setSaved('academic')} />
+          ) : account.teacher ? (
             <TeacherForm saved={account.teacher} onSaved={() => setSaved('academic')} />
           ) : (
             <StudentForm saved={account.student} onSaved={() => setSaved('academic')} />

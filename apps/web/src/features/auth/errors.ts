@@ -33,6 +33,7 @@ const knownMessages = {
   REASON_REQUIRED: 'errors.reasonRequired',
   SOURCE_REQUIRED: 'errors.sourceRequired',
   NAME_TAKEN: 'errors.nameTaken',
+  INSTITUTION_TAKEN: 'errors.institutionTaken',
   CHANGE_NOT_POSSIBLE: 'errors.changeNotPossible',
   ALREADY_REQUESTED: 'errors.alreadyRequested',
   ANSWER_INVALID: 'errors.answerInvalid',

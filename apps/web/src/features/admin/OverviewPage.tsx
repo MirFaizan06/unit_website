@@ -13,6 +13,7 @@ const waiting = [
   { key: 'reports', to: '/admin/reports' },
   { key: 'teachers_waiting', to: '/admin/people?filter=teachers_waiting' },
   { key: 'applications', to: '/admin/applications' },
+  { key: 'institutions_waiting', to: '/admin/institutions' },
 ] as const;
 
 export function OverviewPage() {

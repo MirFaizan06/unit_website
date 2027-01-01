@@ -12,7 +12,10 @@ export function useNavigation() {
     return {
       account,
       top: [{ to: '/', label: 'nav.home' }, ...always],
-      more: [{ to: '/contributors', label: 'nav.contributors' }],
+      more: [
+        { to: '/contributors', label: 'nav.contributors' },
+        { to: '/institutions', label: 'institutions.join' },
+      ],
     } as const;
   }
   return {

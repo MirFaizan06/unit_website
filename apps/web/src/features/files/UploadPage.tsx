@@ -8,6 +8,7 @@ import { PageLoading } from '@/components/common/PageLoading';
 import { Button } from '@/components/ui/button';
 import { useAccount } from '@/features/auth/context';
 import { ContributorApplication } from '@/features/community/ContributorApplication';
+import { InstitutionStatus } from '@/features/institutions/InstitutionStatus';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { cn } from '@/lib/utils';
 import { useSubmissions, useUploadOptions } from './api';
@@ -86,6 +87,9 @@ export function UploadPage() {
       </div>
     );
   }
+  if (!account.can_upload && account.institution) {
+    return <InstitutionStatus institution={account.institution} />;
+  }
   if (!account.can_upload) {
     return (
       <EmptyState
@@ -109,7 +113,11 @@ export function UploadPage() {
           {options.isError ? (
             <Notice tone="error">{t('errors.generic')}</Notice>
           ) : options.data ? (
-            <UploadForm types={options.data.types} maxBytes={options.data.max_bytes} />
+            <UploadForm
+              types={options.data.types}
+              maxBytes={options.data.max_bytes}
+              institution={account.institution}
+            />
           ) : (
             <PageLoading />
           )}

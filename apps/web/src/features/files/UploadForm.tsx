@@ -5,11 +5,12 @@ import { Notice } from '@/components/common/Notice';
 import { controlClass, Field, TextField } from '@/components/forms/Field';
 import { Button } from '@/components/ui/button';
 import { Combobox } from '@/components/ui/combobox';
+import type { Institution } from '@/features/auth/api';
 import { errorKey } from '@/features/auth/errors';
 import type { MaterialType } from '@/features/catalogue/api';
 import { isPractice } from '@/features/catalogue/TypeBadge';
 import { useSubjects } from '@/features/taxonomy/api';
-import { emptyPlace } from '@/features/taxonomy/place';
+import { emptyPlace, placeFromSaved, type Place } from '@/features/taxonomy/place';
 import { PlacePicker } from '@/features/taxonomy/PlacePicker';
 import { cn } from '@/lib/utils';
 import { uploadMaterial } from './api';
@@ -18,9 +19,14 @@ import { useFormat } from './format';
 const firstYear = 1950;
 const text = (form: FormData, name: string) => String(form.get(name) ?? '').trim();
 
-type UploadFormProps = { types: MaterialType[]; maxBytes: number };
+type UploadFormProps = {
+  types: MaterialType[];
+  maxBytes: number;
+  /** When given, everything is uploaded for this place and it cannot be changed. */
+  institution?: Institution | null;
+};
 
-export function UploadForm({ types, maxBytes }: UploadFormProps) {
+export function UploadForm({ types, maxBytes, institution = null }: UploadFormProps) {
   const { t } = useTranslation();
   const format = useFormat();
   const queryClient = useQueryClient();
@@ -28,7 +34,11 @@ export function UploadForm({ types, maxBytes }: UploadFormProps) {
   const [file, setFile] = useState<File | null>(null);
   const [title, setTitle] = useState('');
   const [type, setType] = useState<MaterialType | ''>(types.length === 1 ? (types[0] ?? '') : '');
-  const [place, setPlace] = useState(emptyPlace);
+  const [place, setPlace] = useState<Place>(
+    institution?.university_id
+      ? placeFromSaved({ ...institution, university_id: institution.university_id })
+      : emptyPlace,
+  );
   const [subjectId, setSubjectId] = useState<string | null>(null);
   const [semester, setSemester] = useState<number | null>(null);
   const [year, setYear] = useState('');
@@ -157,13 +167,20 @@ export function UploadForm({ types, maxBytes }: UploadFormProps) {
       {type && isPractice(type) ? (
         <Notice tone="warning">{t('catalogue.practiceNote')}</Notice>
       ) : null}
-      <PlacePicker
-        value={place}
-        onChange={setPlace}
-        errors={shown}
-        allowTyped={false}
-        campusLabel={t('catalogue.wholeUniversity')}
-      />
+      {institution ? (
+        <p className="rounded-xl bg-primary-soft px-4 py-3">
+          <span className="block text-sm text-muted-foreground">{t('institutions.uploadAs')}</span>
+          <bdi className="font-bold">{institution.name}</bdi>
+        </p>
+      ) : (
+        <PlacePicker
+          value={place}
+          onChange={setPlace}
+          errors={shown}
+          allowTyped={false}
+          campusLabel={t('catalogue.wholeUniversity')}
+        />
+      )}
       <div className="grid gap-6 sm:grid-cols-2">
         <Field label={t('catalogue.subject')} error={shown.subject}>
           {(props) => (

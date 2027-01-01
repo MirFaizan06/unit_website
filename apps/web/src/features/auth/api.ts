@@ -13,11 +13,28 @@ const place = z.object({
   college_name: z.string().nullable(),
 });
 
+const institution = z.object({
+  kind: z.enum(['university', 'college']),
+  status: z.enum(['pending', 'verified', 'rejected', 'revoked']),
+  review_note: z.string().nullable(),
+  name: z.string(),
+  university_id: z.string().nullable(),
+  university_other: z.string().nullable(),
+  university_name: z.string().nullable(),
+  college_id: z.string().nullable(),
+  college_other: z.string().nullable(),
+  website: z.string().nullable(),
+  contact_name: z.string(),
+  contact_role: z.string(),
+  message: z.string().nullable(),
+});
+export type Institution = z.infer<typeof institution>;
+
 const accountSchema = z.object({
   id: z.string(),
   display_name: z.string(),
   bio: z.string().nullable(),
-  account_type: z.enum(['student', 'teacher', 'admin']).nullable(),
+  account_type: z.enum(['student', 'teacher', 'admin', 'institution']).nullable(),
   account_status: z.enum(['active', 'suspended', 'deleted']),
   is_verified: z.boolean(),
   is_public: z.boolean(),
@@ -47,6 +64,8 @@ const accountSchema = z.object({
         .transform((value) => value ?? []),
     })
     .nullable(),
+  // Missing while the database is older than the app.
+  institution: institution.nullish().transform((value) => value ?? null),
 });
 export type Account = z.infer<typeof accountSchema>;
 
@@ -74,13 +93,18 @@ export async function signIn(email: string, password: string) {
 }
 
 /** Returns true when signed in straight away, false when an email must be confirmed first. */
-export async function signUp(displayName: string, email: string, password: string) {
+export async function signUp(
+  displayName: string,
+  email: string,
+  password: string,
+  next = '/onboarding',
+) {
   const { data, error } = await requireSupabase().auth.signUp({
     email,
     password,
     options: {
       data: { display_name: displayName },
-      emailRedirectTo: `${window.location.origin}/onboarding`,
+      emailRedirectTo: `${window.location.origin}${next}`,
     },
   });
   // Same answer for a taken address, so the form does not reveal who has an account.

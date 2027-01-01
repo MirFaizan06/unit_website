@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { Link, useSearchParams } from 'react-router';
 import { Avatar } from '@/components/common/Avatar';
 import { PageHeader } from '@/components/common/PageHeader';
 import { Button } from '@/components/ui/button';
 import { signOut } from '@/features/auth/api';
 import { useAccount } from '@/features/auth/context';
+import { InstitutionForm } from '@/features/institutions/InstitutionForm';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { cn } from '@/lib/utils';
 import { StudentForm } from './StudentForm';
@@ -12,11 +14,36 @@ import { TeacherForm } from './TeacherForm';
 
 const types = ['student', 'teacher'] as const;
 
+function InstitutionSetup() {
+  const { t } = useTranslation();
+  return (
+    <div className="max-w-2xl">
+      <PageHeader title={t('institutions.formTitle')} text={t('institutions.formIntro')} />
+      <div className="surface p-5 sm:p-7">
+        <InstitutionForm saved={null} />
+      </div>
+      <p className="mt-8">
+        <Link
+          to="/onboarding"
+          className="font-semibold underline underline-offset-4 hover:text-primary"
+        >
+          {t('institutions.notInstitution')}
+        </Link>
+      </p>
+      <Button variant="link" className="mt-4 px-0" onClick={() => void signOut()}>
+        {t('auth.signOut')}
+      </Button>
+    </div>
+  );
+}
+
 export function OnboardingPage() {
   const { t } = useTranslation();
   usePageTitle(t('onboarding.welcome').replace(/[,،]$/, ''));
   const account = useAccount();
+  const [params] = useSearchParams();
   const [type, setType] = useState<(typeof types)[number] | null>(null);
+  if (params.get('as') === 'institution') return <InstitutionSetup />;
   return (
     <div className="max-w-2xl">
       <PageHeader
@@ -62,7 +89,15 @@ export function OnboardingPage() {
           {type === 'student' ? <StudentForm saved={null} /> : <TeacherForm saved={null} />}
         </div>
       ) : null}
-      <Button variant="link" className="mt-8 px-0" onClick={() => void signOut()}>
+      <p className="mt-8">
+        <Link
+          to="/onboarding?as=institution"
+          className="font-semibold underline underline-offset-4 hover:text-primary"
+        >
+          {t('institutions.registering')}
+        </Link>
+      </p>
+      <Button variant="link" className="mt-4 px-0" onClick={() => void signOut()}>
         {t('auth.signOut')}
       </Button>
     </div>

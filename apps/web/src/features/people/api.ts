@@ -20,7 +20,7 @@ export const badgeCodes = [
 const person = z.object({
   id: z.string(),
   display_name: z.string(),
-  account_type: z.enum(['student', 'teacher', 'admin']),
+  account_type: z.enum(['student', 'teacher', 'admin', 'institution']),
   is_verified: z.boolean(),
   university_name: z.string().nullable(),
   following: z.boolean(),

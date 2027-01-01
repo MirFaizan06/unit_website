@@ -31,6 +31,7 @@ it('lets visitors read only the lists and the published catalogue', async () => 
     'check_request',
     'colleges_for_university',
     'contributors',
+    'home_institutions',
     'material_by_slug',
     'search_materials',
     'sitemap_paths',

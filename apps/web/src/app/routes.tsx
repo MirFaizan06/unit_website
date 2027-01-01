@@ -72,6 +72,12 @@ export const routes: RouteObject[] = [
                 .ContributorsPage,
             }),
           },
+          {
+            path: 'institutions',
+            lazy: async () => ({
+              Component: (await import('@/features/institutions/JoinPage')).JoinPage,
+            }),
+          },
           // The key gives each kind of page its own state when moving between them.
           {
             path: 'universities/:slug',
@@ -152,6 +158,13 @@ export const routes: RouteObject[] = [
                     path: 'applications',
                     lazy: async () => ({
                       Component: (await import('@/features/admin/QueuePages')).ApplicationsPage,
+                    }),
+                  },
+                  {
+                    path: 'institutions',
+                    lazy: async () => ({
+                      Component: (await import('@/features/admin/InstitutionsPage'))
+                        .InstitutionsPage,
                     }),
                   },
                   {

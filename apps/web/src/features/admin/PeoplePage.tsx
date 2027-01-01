@@ -163,6 +163,16 @@ export function PersonPage() {
       <div>
         <AdminHeading title={person.display_name} />
         <PersonTags person={person} />
+        {type === 'institution' ? (
+          <p className="mt-3">
+            <Link
+              to="/admin/institutions"
+              className="underline underline-offset-4 hover:text-primary"
+            >
+              {t('admin.institution.open')}
+            </Link>
+          </p>
+        ) : null}
       </div>
       <dl className="divide-y surface px-5">
         {(
@@ -208,7 +218,7 @@ export function PersonPage() {
                   ? action('revoke_upload', true)
                   : action('grant_upload', false)
                 : null}
-              {type === 'admin'
+              {type === 'admin' || type === 'institution'
                 ? null
                 : person.is_verified
                   ? action('unverify', true)
